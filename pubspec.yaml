@@ -1,0 +1,64 @@
+name: sb_relax_and_travel_seller
+description: "SB Relax And Travel Seller application."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+  equatable: ^2.0.5
+  get_it: ^9.2.1
+  go_router: ^18.0.1
+  dio: ^5.4.3
+  shared_preferences: ^2.2.3
+  flutter_secure_storage: ^11.2.0
+  flutter_screenutil: ^5.9.0
+  intl: ^0.20.2
+  talker_flutter: ^5.1.20
+  talker_dio_logger: ^5.1.20
+  file_picker: ^13.1.0
+  url_launcher: ^6.3.3
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  build_runner: ^2.4.11
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.4
+  very_good_analysis: ^11.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/
+    - assets/icons/add_hotel/
+    - assets/icons/auth/
+    - assets/icons/cars/
+    - assets/icons/home/
+    - assets/icons/hotels/
+    - assets/icons/nav/
+    - assets/icons/requests/
+    - assets/icons/more/
+  fonts:
+    # Open Sans (SIL OFL, see assets/fonts/open_sans/OFL.txt). The design's
+    # Segoe UI screens use it too: Segoe UI can't be bundled without a licence.
+    - family: OpenSans
+      fonts:
+        - asset: assets/fonts/open_sans/OpenSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/open_sans/OpenSans-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/open_sans/OpenSans-Bold.ttf
+          weight: 700

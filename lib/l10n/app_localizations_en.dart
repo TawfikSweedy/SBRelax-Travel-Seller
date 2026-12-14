@@ -1,0 +1,1966 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'app_localizations.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class AppLocalizationsEn extends AppLocalizations {
+  AppLocalizationsEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appTitle => 'Sb Relax And Travel Seller';
+
+  @override
+  String get retry => 'Retry';
+
+  @override
+  String get errorTitle => 'Something went wrong';
+
+  @override
+  String get requiredField => 'This field is required';
+
+  @override
+  String get searchPlaceholder => 'Search...';
+
+  @override
+  String get loadFailed => 'Failed to load data';
+
+  @override
+  String get unknown => 'Unknown';
+
+  @override
+  String get notAvailable => 'Not available';
+
+  @override
+  String get submit => 'Submit';
+
+  @override
+  String get routeErrorMessage => 'Unable to open this page.';
+
+  @override
+  String get tabHome => 'Home';
+
+  @override
+  String get tabOrders => 'Orders';
+
+  @override
+  String get tabMore => 'More';
+
+  @override
+  String get languageTitle => 'Language';
+
+  @override
+  String get languageEnglish => 'English';
+
+  @override
+  String get languageArabic => 'Arabic';
+
+  @override
+  String get signInTitle => 'Sign In';
+
+  @override
+  String get signInAgentSubtitle =>
+      'Welcome back! Sign in to manage your hotels, cars and requests.';
+
+  @override
+  String get signInManagerSubtitle =>
+      'Welcome back! Sign in to manage your company and agents.';
+
+  @override
+  String get roleAgent => 'Agent';
+
+  @override
+  String get roleManager => 'Manager';
+
+  @override
+  String get emailAddressLabel => 'Email Address';
+
+  @override
+  String get emailHint => 'name@domain.com';
+
+  @override
+  String get passwordLabel => 'Password';
+
+  @override
+  String get passwordHint => 'Enter your password';
+
+  @override
+  String get forgotPasswordLink => 'Forgot Password?';
+
+  @override
+  String get signInButton => 'Sign In';
+
+  @override
+  String get dontHaveAccount => 'Don’t have an account?';
+
+  @override
+  String get registerLink => 'Register';
+
+  @override
+  String get createAccountTitle => 'Create Account';
+
+  @override
+  String get createAccountSubtitle =>
+      'Register as an SB Relax agent to list your hotels and cars.';
+
+  @override
+  String get agentAccountBadge => 'Agent Account';
+
+  @override
+  String get firstNameLabel => 'First Name';
+
+  @override
+  String get firstNameHint => 'First Name';
+
+  @override
+  String get lastNameLabel => 'Last Name';
+
+  @override
+  String get lastNameHint => 'Last Name';
+
+  @override
+  String get companyNameLabel => 'Company Name';
+
+  @override
+  String get companyNameHint => 'Company Name';
+
+  @override
+  String get phoneNumberLabel => 'Phone Number';
+
+  @override
+  String get phoneNumberHint => 'Phone Number';
+
+  @override
+  String get confirmPasswordLabel => 'Confirm Password';
+
+  @override
+  String get confirmPasswordHint => 'Re-enter Password';
+
+  @override
+  String get createAccountButton => 'Create Account';
+
+  @override
+  String get alreadyHaveAccount => 'You have an account?';
+
+  @override
+  String get loginLink => 'Login';
+
+  @override
+  String get verifyEmailAppBarTitle => 'Verify Email';
+
+  @override
+  String get verifyYourEmailTitle => 'Verify Your Email';
+
+  @override
+  String verifyEmailSubtitle(String email) {
+    return 'Enter the 4-digit verification code sent to $email';
+  }
+
+  @override
+  String get verifyButton => 'Verify';
+
+  @override
+  String get didntReceiveCode => 'Didn\'t receive a code?';
+
+  @override
+  String get resendCodeLink => 'Resend Code';
+
+  @override
+  String resendAvailableIn(String time) {
+    return 'Resend available in $time';
+  }
+
+  @override
+  String get invalidVerificationCode =>
+      'Invalid code. Please check and try again.';
+
+  @override
+  String get otpResentSuccess => 'Verification code resent.';
+
+  @override
+  String get forgotPasswordAppBarTitle => 'Forgot Password';
+
+  @override
+  String get resetYourPasswordTitle => 'Reset your password';
+
+  @override
+  String get forgotPasswordSubtitle =>
+      'Enter the email linked to your account and we’ll send you a 4-digit code.';
+
+  @override
+  String get sendCodeButton => 'Send Code';
+
+  @override
+  String get backToSignIn => 'Back to Sign In';
+
+  @override
+  String get verifyCodeAppBarTitle => 'Verify Code';
+
+  @override
+  String get checkYourEmailTitle => 'Check your email';
+
+  @override
+  String get newPasswordAppBarTitle => 'New Password';
+
+  @override
+  String get createNewPasswordTitle => 'Create a new password';
+
+  @override
+  String get newPasswordLabel => 'New Password';
+
+  @override
+  String get newPasswordHint => 'Enter new password';
+
+  @override
+  String get confirmNewPasswordHint => 'Re-enter new password';
+
+  @override
+  String get updatePasswordButton => 'Update Password';
+
+  @override
+  String get passwordUpdatedTitle => 'Password updated';
+
+  @override
+  String get passwordUpdatedSubtitle =>
+      'Your password was changed successfully. Sign in with your new password.';
+
+  @override
+  String get invalidEmailError => 'Please enter a valid email address.';
+
+  @override
+  String get passwordTooShortError => 'Password must be at least 6 characters.';
+
+  @override
+  String get passwordsDoNotMatchError => 'Passwords do not match.';
+
+  @override
+  String get tabHotels => 'Hotels';
+
+  @override
+  String get tabCars => 'Cars';
+
+  @override
+  String get tabRequests => 'Requests';
+
+  @override
+  String get signOutButton => 'Sign Out';
+
+  @override
+  String get brandNameUpper => 'SB RELAX';
+
+  @override
+  String get agentWorkspaceLabel => 'AGENT WORKSPACE';
+
+  @override
+  String get liveAgentSystem => 'Live Agent System';
+
+  @override
+  String get verifiedPartnerAccount => 'Verified Partner Account';
+
+  @override
+  String welcomeBackName(String name) {
+    return 'Welcome back, $name';
+  }
+
+  @override
+  String get homeHeroSubtitle =>
+      'Real-time overview of your hotels, vehicles, bookings, and approval decisions across the SB Relax network.';
+
+  @override
+  String get addHotelButton => 'Add Hotel';
+
+  @override
+  String get addCarButton => 'Add Car';
+
+  @override
+  String get carRentalActivityLabel => 'CAR RENTAL ACTIVITY';
+
+  @override
+  String get fleetSummaryTitle => 'Fleet & Rental Request Summary';
+
+  @override
+  String get fleetSummarySubtitle =>
+      'Every figure is calculated from your account’s vehicles and real customer requests only.';
+
+  @override
+  String get manageCarRequestsButton => 'Manage Car Requests';
+
+  @override
+  String get totalVehiclesMini => 'Total vehicles';
+
+  @override
+  String get approvedVehiclesMini => 'Approved vehicles';
+
+  @override
+  String get rentalRequestsMini => 'Rental requests';
+
+  @override
+  String get needReviewMini => 'Need review';
+
+  @override
+  String get confirmedCompletedMini => 'Confirmed / completed';
+
+  @override
+  String get confirmedValueMini => 'Confirmed request value';
+
+  @override
+  String get statTotalVehicles => 'Total Vehicles';
+
+  @override
+  String get statApprovedVehicles => 'Approved Vehicles';
+
+  @override
+  String get statTotalHotels => 'Total Hotels';
+
+  @override
+  String get statApprovedStays => 'Approved Stays';
+
+  @override
+  String get statUnderReview => 'Under Review';
+
+  @override
+  String get statCustomerViews => 'Customer Views';
+
+  @override
+  String get statGuestReviews => 'Guest Reviews';
+
+  @override
+  String get statArchived => 'Archived';
+
+  @override
+  String get agentProfileVerificationTitle => 'Agent Profile & Verification';
+
+  @override
+  String get statusActive => 'Active';
+
+  @override
+  String get statusInactive => 'Inactive';
+
+  @override
+  String get fullNameLabel => 'Full Name';
+
+  @override
+  String get memberSinceLabel => 'Member Since';
+
+  @override
+  String get portfolioReadinessTitle => 'Portfolio Readiness';
+
+  @override
+  String get portfolioReadinessSubtitle =>
+      'Percentage of your submitted stays currently approved and visible to customers.';
+
+  @override
+  String get liveStaysLabel => 'Live Stays';
+
+  @override
+  String get pendingLabel => 'Pending';
+
+  @override
+  String get totalLabel => 'Total';
+
+  @override
+  String get goToManageHotelsButton => 'Go to Manage Hotels';
+
+  @override
+  String get recentHotelListingsTitle => 'Recent Hotel Listings';
+
+  @override
+  String get recentHotelListingsSubtitle =>
+      'Latest stays submitted or updated by your account.';
+
+  @override
+  String get viewAllStays => 'View All Stays';
+
+  @override
+  String get noRecentListings => 'No recent hotel listings yet.';
+
+  @override
+  String get statusApproved => 'Approved';
+
+  @override
+  String get statusUnderReview => 'Under Review';
+
+  @override
+  String get statusRejected => 'Rejected';
+
+  @override
+  String get administrationNotePrefix => 'Administration note:';
+
+  @override
+  String get manageHotelsTitle => 'Manage Hotels';
+
+  @override
+  String get hotelsPortfolioTab => 'Manage Hotel Portfolio';
+
+  @override
+  String get hotelsInventoryTab => 'Live Room Inventory & Stock';
+
+  @override
+  String get liveSyncTag => 'Live Sync';
+
+  @override
+  String get hotelsPortfolioSubtitle =>
+      'Full control of your hotel records, photos, amenities, pricing, and live approval status.';
+
+  @override
+  String get addNewHotelButton => 'Add New Hotel';
+
+  @override
+  String get hotelsSearchHint => 'Search by name, city or reference...';
+
+  @override
+  String get filterAll => 'All';
+
+  @override
+  String get statusSubmitted => 'Submitted';
+
+  @override
+  String get statusArchived => 'Archived';
+
+  @override
+  String get editButton => 'Edit';
+
+  @override
+  String get viewDetailsButton => 'View Details';
+
+  @override
+  String get restoreButton => 'Restore';
+
+  @override
+  String priceUsd(String price) {
+    return '$price USD';
+  }
+
+  @override
+  String get noHotelsTitle => 'No hotels yet';
+
+  @override
+  String get noHotelsMessage =>
+      'Add your first hotel and it will appear here after submission for review.';
+
+  @override
+  String get noMatchingHotelsTitle => 'No matching hotels';
+
+  @override
+  String get noMatchingHotelsMessage =>
+      'Try a different search term or status filter.';
+
+  @override
+  String get roomInventoryManagerTitle => 'Room Inventory Manager';
+
+  @override
+  String get roomInventoryManagerSubtitle =>
+      'Update available room counts across your hotels without triggering a re-review cycle';
+
+  @override
+  String inventoryHotelsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Hotels',
+      one: '1 Hotel',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String inventoryTotalRoomsCount(int count) {
+    return '$count Total Rooms';
+  }
+
+  @override
+  String get inventoryInfoNote =>
+      'The system checks peak committed rooms on every upcoming night and prevents reducing inventory below them. Redistributing rooms while keeping the hotel total unchanged applies immediately; changing the hotel total requires admin review.';
+
+  @override
+  String get liveBadge => 'Live';
+
+  @override
+  String bookedTonight(int count) {
+    return 'Booked tonight: $count';
+  }
+
+  @override
+  String roomsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Rooms',
+      one: '1 Room',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get totalRoomsLabel => 'Total rooms';
+
+  @override
+  String get saveInventoryButton => 'Save Inventory';
+
+  @override
+  String get noInventoryTitle => 'No room inventory yet';
+
+  @override
+  String get noInventoryMessage =>
+      'Room types from your hotels will appear here once they are added.';
+
+  @override
+  String get inventorySavedMessage => 'Room inventory saved.';
+
+  @override
+  String get hotelRestoredMessage => 'Hotel restored and sent for review.';
+
+  @override
+  String get hotelDeletedMessage => 'Hotel removed.';
+
+  @override
+  String get comingSoonMessage => 'Coming soon.';
+
+  @override
+  String get detailsTitle => 'Details';
+
+  @override
+  String get deleteHotelButton => 'Delete Hotel';
+
+  @override
+  String get perNightSuffix => ' / Night';
+
+  @override
+  String get viewReviewsLink => 'View';
+
+  @override
+  String get popularFacilitiesTitle => 'Most Popular Facilities';
+
+  @override
+  String get locationTitle => 'Location';
+
+  @override
+  String get descriptionTitle => 'Description';
+
+  @override
+  String get seeMore => 'See more';
+
+  @override
+  String get seeLess => 'See less';
+
+  @override
+  String get editListingButton => 'Edit Listing';
+
+  @override
+  String get galleryMoreLabel => 'More';
+
+  @override
+  String get removeHotelTitle => 'Remove Hotel';
+
+  @override
+  String get removeHotelMessage =>
+      'Are you sure you want to remove this hotel? This action can\'t be undone.';
+
+  @override
+  String get cancelButton => 'Cancel';
+
+  @override
+  String get confirmButton => 'Confirm';
+
+  @override
+  String get manageVehiclesTitle => 'Manage Vehicles';
+
+  @override
+  String get fleetManagementLabel => 'FLEET MANAGEMENT';
+
+  @override
+  String get myVehiclesTitle => 'My Vehicles';
+
+  @override
+  String get myVehiclesSubtitle =>
+      'Every vehicle you submitted and its current approval status.';
+
+  @override
+  String get addVehicleButton => 'Add Vehicle';
+
+  @override
+  String get statTotal => 'Total';
+
+  @override
+  String get statPending => 'Pending';
+
+  @override
+  String get filterAllStatuses => 'All statuses';
+
+  @override
+  String get carsSearchHint => 'Search by model, city or reference...';
+
+  @override
+  String vehiclesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count vehicles',
+      one: '1 vehicle',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get noVehiclesTitle => 'No vehicles found';
+
+  @override
+  String get noVehiclesMessage =>
+      'Add your first vehicle or change the filters.';
+
+  @override
+  String seatsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Seats',
+      one: '1 Seat',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get transmissionAutomatic => 'Automatic';
+
+  @override
+  String get transmissionManual => 'Manual';
+
+  @override
+  String get fuelPetrol => 'Petrol';
+
+  @override
+  String get fuelDiesel => 'Diesel';
+
+  @override
+  String get fuelHybrid => 'Hybrid';
+
+  @override
+  String get fuelElectric => 'Electric';
+
+  @override
+  String get perDaySuffix => ' / Day';
+
+  @override
+  String get supplierInfoTitle => 'Supplier Info';
+
+  @override
+  String get deleteCarButton => 'Delete Car';
+
+  @override
+  String get removeCarTitle => 'Remove Car';
+
+  @override
+  String get removeCarMessage =>
+      'Are you sure you want to remove this car? This action can\'t be undone.';
+
+  @override
+  String get carDeletedMessage => 'Car removed.';
+
+  @override
+  String get carRestoredMessage => 'Car restored and sent for review.';
+
+  @override
+  String get airConditioningFeature => 'Air conditioning';
+
+  @override
+  String checkedBagsFeature(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count checked bags',
+      one: '1 checked bag',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String mileagePerRentalFeature(int km) {
+    return '$km km per rental';
+  }
+
+  @override
+  String get unlimitedMileageFeature => 'Unlimited mileage';
+
+  @override
+  String get filterVehiclesTitle => 'Filter vehicles';
+
+  @override
+  String get transmissionLabel => 'Transmission';
+
+  @override
+  String get fuelTypeLabel => 'Fuel type';
+
+  @override
+  String get filterAny => 'Any';
+
+  @override
+  String get resetFiltersButton => 'Reset';
+
+  @override
+  String get applyFiltersButton => 'Apply';
+
+  @override
+  String get addHotelTitle => 'Add Hotel';
+
+  @override
+  String get editHotelTitle => 'Edit Hotel';
+
+  @override
+  String get stepBasicInfo => 'Basic Info';
+
+  @override
+  String get stepHotelDetails => 'Hotel Details';
+
+  @override
+  String get stepRoomDetails => 'Room Details';
+
+  @override
+  String get stepHotelPhotos => 'Hotel Photos';
+
+  @override
+  String get verifiedPartnerTitle => 'Verified Partner Account';
+
+  @override
+  String get hotelNameLabel => 'Hotel Name';
+
+  @override
+  String get hotelNameHint => 'Enter Hotel Name';
+
+  @override
+  String get hotelDescriptionHint => 'Hotel description...';
+
+  @override
+  String get dailyPriceLabel => 'Daily Price';
+
+  @override
+  String get priceHint => '00.00';
+
+  @override
+  String get mapLocationLabel => 'Select your location on map';
+
+  @override
+  String get setLocationHint => 'Tap the map to set the hotel location';
+
+  @override
+  String get hotelLocationTitle => 'Hotel location';
+
+  @override
+  String get cityLabel => 'City';
+
+  @override
+  String get cityHint => 'e.g. Amman';
+
+  @override
+  String get countryLabel => 'Country';
+
+  @override
+  String get countryHint => 'e.g. Jordan';
+
+  @override
+  String get fullAddressLabel => 'Full address';
+
+  @override
+  String get fullAddressHint => 'Street, area, building...';
+
+  @override
+  String get saveButton => 'Save';
+
+  @override
+  String get hotelInfoTitle => 'Enter Hotel information';
+
+  @override
+  String get poolLabel => 'Pool';
+
+  @override
+  String get poolPrivate => 'Private';
+
+  @override
+  String get poolOutdoor => 'Outdoor';
+
+  @override
+  String get beachfrontLabel => 'Beachfront';
+
+  @override
+  String get privateBeachLabel => 'Private Beach Area';
+
+  @override
+  String get yesLabel => 'Yes';
+
+  @override
+  String get noLabel => 'No';
+
+  @override
+  String get facilitiesServicesTitle => 'Hotel facilities & services';
+
+  @override
+  String get totalRoomsCapacityLabel => 'Total Rooms in Hotel / Capacity';
+
+  @override
+  String get quickPresetsLabel => 'Quick Presets:';
+
+  @override
+  String get roomDetailsLabel => 'Room Details';
+
+  @override
+  String get roomsOfTypeLabel => 'Rooms of this type';
+
+  @override
+  String get maxGuestsLabel => 'Max Guests';
+
+  @override
+  String guestsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Guests',
+      one: '1 Guest',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get chooseRoomTypeHint =>
+      'Pick the room types your hotel offers from the presets above.';
+
+  @override
+  String get uploadPhotosTitle => 'Upload Hotel photos';
+
+  @override
+  String get attachPhotosLabel =>
+      'Attach clear and high quality photos for your Hotel';
+
+  @override
+  String selectPhotosHint(int count) {
+    return 'Select at least $count photos';
+  }
+
+  @override
+  String photosSelectedCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count photos selected',
+      one: '1 photo selected',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get backButton => 'Back';
+
+  @override
+  String get nextButton => 'Next';
+
+  @override
+  String get submitButton => 'Submit';
+
+  @override
+  String get hotelUnderReviewTitle => 'Your Hotel Under Review';
+
+  @override
+  String get hotelUnderReviewMessage =>
+      'Thank you! Your hotel has been successfully submitted. Our specialist team will contact you within 24-48 hours with the next steps.';
+
+  @override
+  String get hotelChangesSentTitle => 'Changes Sent for Review';
+
+  @override
+  String get hotelChangesSentMessage =>
+      'Thank you! Your changes have been submitted. Our specialist team will review them within 24-48 hours.';
+
+  @override
+  String get closeButton => 'Close';
+
+  @override
+  String get submitAnotherButton => 'Submit Another';
+
+  @override
+  String get priceInvalidError => 'Enter a price greater than 0';
+
+  @override
+  String get locationRequiredError => 'Set the hotel location';
+
+  @override
+  String get roomTypeRequiredError => 'Choose at least one room type';
+
+  @override
+  String roomsExceedCapacityError(int count) {
+    return 'Rooms of all types ($count) are more than the hotel capacity';
+  }
+
+  @override
+  String minPhotosError(int count) {
+    return 'Add at least $count photos';
+  }
+
+  @override
+  String get roomTypeBookedError =>
+      'This room type has bookings tonight, so it can\'t be removed.';
+
+  @override
+  String get pickPhotosError => 'Couldn\'t open your photos. Please try again.';
+
+  @override
+  String get addCarTitle => 'Add Car';
+
+  @override
+  String get editCarTitle => 'Edit Car';
+
+  @override
+  String get stepPartnerInfo => 'Partner Info';
+
+  @override
+  String get stepSpecsPricing => 'Specs & Pricing';
+
+  @override
+  String get stepOfficialDocs => 'Official Docs';
+
+  @override
+  String get stepCarPhotos => 'Car Photos';
+
+  @override
+  String get partnerDetailsTitle => 'Enter your accurate personal details';
+
+  @override
+  String get fleetPartnershipTitle => 'Verified Fleet Partnership';
+
+  @override
+  String get fleetPartnershipMessage =>
+      'All registered fleet vehicles undergo a quick quality review before listing.';
+
+  @override
+  String get carSpecsTitle => 'Vehicle Specs, Pricing & Rental Terms';
+
+  @override
+  String get carIdentitySection => 'Car Brand, Model & Year';
+
+  @override
+  String get carBrandLabel => 'Brand / Make';
+
+  @override
+  String get carModelLabel => 'Model';
+
+  @override
+  String get carYearLabel => 'Year';
+
+  @override
+  String get selectHint => 'Select';
+
+  @override
+  String get chooseBrandFirstHint => 'Choose the brand first';
+
+  @override
+  String get carDisplayTitleLabel => 'Full Car Display Title:';
+
+  @override
+  String get vehicleCategoryLabel => 'Vehicle Category';
+
+  @override
+  String get carDescriptionHint => 'Car description...';
+
+  @override
+  String get technicalSpecsSection =>
+      'Technical Specs, Drivetrain & Capacities';
+
+  @override
+  String get doorsLabel => 'Number of Doors';
+
+  @override
+  String get seatsLabel => 'Number of Seats';
+
+  @override
+  String get driveSystemLabel => 'Drive System';
+
+  @override
+  String get driveAwd => 'AWD (4MATIC)';
+
+  @override
+  String get driveFwd => 'FWD';
+
+  @override
+  String get driveRwd => 'RWD';
+
+  @override
+  String get luggageCapacityLabel => 'Luggage Capacity';
+
+  @override
+  String get largeSuitcasesLabel => 'Large Suitcases';
+
+  @override
+  String get smallBagsLabel => 'Small / Cabin Bags';
+
+  @override
+  String get fuelPowerTypeLabel => 'Fuel / Power Type';
+
+  @override
+  String get featuresSection => 'Features & Luxury Equipment';
+
+  @override
+  String get pricingSection => 'Pricing & Financial Terms';
+
+  @override
+  String get dailyRentalPriceLabel => 'Daily Rental Price';
+
+  @override
+  String get longTermDiscountsLabel => 'Long-Term Rental Discounts (Optional)';
+
+  @override
+  String get weeklyDiscountLabel => 'Weekly Discount (7+ Days)';
+
+  @override
+  String get monthlyDiscountLabel => 'Monthly Discount (30+ Days)';
+
+  @override
+  String get percentHint => 'e.g. 10';
+
+  @override
+  String get percentInvalidError => 'Enter a percentage from 0 to 99';
+
+  @override
+  String get securityDepositLabel => 'Refundable Security Deposit';
+
+  @override
+  String get depositRequiredOption => 'Security Deposit Required';
+
+  @override
+  String get noDepositOption => 'No Deposit Required';
+
+  @override
+  String get depositAmountLabel => 'Deposit Amount (USD)';
+
+  @override
+  String get refundMethodLabel => 'Refund Method';
+
+  @override
+  String get refundTimelineLabel => 'Refund Timeline';
+
+  @override
+  String get mileageLimitLabel => 'Daily Mileage Limit';
+
+  @override
+  String get unlimitedKmOption => 'Unlimited KM';
+
+  @override
+  String get limitedKmOption => 'Limited Daily KM';
+
+  @override
+  String get kmPerDayHint => 'KM per day';
+
+  @override
+  String get amountInvalidError => 'Enter a number above 0';
+
+  @override
+  String get chauffeurSection => 'Chauffeur & Driver Options';
+
+  @override
+  String get selfDriveOption => 'Self-Driver Only';
+
+  @override
+  String get chauffeurOption => 'Chauffeur & Driver Available';
+
+  @override
+  String get handoverSection => 'Pick-up & Handover Points';
+
+  @override
+  String get deliveryFeeTypeLabel => 'Delivery Fee Type';
+
+  @override
+  String get carLocationLabel => 'Select your location on map';
+
+  @override
+  String get carLocationTitle => 'Car pick-up location';
+
+  @override
+  String get chooseOneError => 'Choose one option';
+
+  @override
+  String get pickupRequiredError => 'Choose at least one pick-up point';
+
+  @override
+  String get officialDocsTitle => 'Official documents';
+
+  @override
+  String get confidentialDocsTitle => 'Confidential Administration Documents';
+
+  @override
+  String get confidentialDocsMessage =>
+      'Used solely by the SB Relax quality compliance team for vehicle verification.';
+
+  @override
+  String get registrationVinSection => 'Registration & VIN Identity';
+
+  @override
+  String get plateNumberLabel => 'Plate Number';
+
+  @override
+  String get plateNumberHint => 'e.g. ABC 1234';
+
+  @override
+  String get chassisNumberLabel => 'Chassis Number';
+
+  @override
+  String get chassisNumberHint => '17 Digit Number';
+
+  @override
+  String get chassisInvalidError =>
+      'Enter the 17-character VIN (letters and digits)';
+
+  @override
+  String get registrationCardSection => 'Vehicle Registration Card';
+
+  @override
+  String get registrationExpiryLabel => 'Registration Expiry Date';
+
+  @override
+  String get dateHint => 'mm/dd/yy';
+
+  @override
+  String get registrationFrontLabel => 'Registration Front Side';
+
+  @override
+  String get uploadFrontHint => 'Upload front';
+
+  @override
+  String get registrationBackLabel => 'Registration Back Side';
+
+  @override
+  String get uploadBackHint => 'Upload back';
+
+  @override
+  String get insuranceSection => 'Vehicle Official Insurance Policy';
+
+  @override
+  String get insuranceTypeLabel => 'Insurance Type';
+
+  @override
+  String get insuranceCompanyLabel => 'Insurance Company';
+
+  @override
+  String get insuranceCompanyHint => 'Company name';
+
+  @override
+  String get insuranceExpiryLabel => 'Insurance Expiry Date';
+
+  @override
+  String get insurancePolicyLabel => 'Insurance Policy Document';
+
+  @override
+  String get uploadPolicyHint => 'Upload Insurance Policy';
+
+  @override
+  String get documentRequiredError => 'Upload this document';
+
+  @override
+  String get pickDocumentError => 'Couldn\'t open the file. Please try again.';
+
+  @override
+  String get uploadCarPhotosTitle => 'Upload car photos';
+
+  @override
+  String get attachCarPhotosLabel =>
+      'Attach clear and high quality photos for your car';
+
+  @override
+  String get carUnderReviewTitle => 'Your Car Under Review';
+
+  @override
+  String get carUnderReviewMessage =>
+      'Thank you! Your car has been successfully submitted. Our specialist team will contact you within 24-48 hours with the next steps.';
+
+  @override
+  String get hotelBookingsTab => 'Hotel Bookings & Inquiries';
+
+  @override
+  String get carRequestsTab => 'Car Rental Requests';
+
+  @override
+  String get statTotalInquiries => 'Total Inquiries';
+
+  @override
+  String get statNewInquiries => 'New Inquiries';
+
+  @override
+  String get statConfirmedStays => 'Confirmed Stays';
+
+  @override
+  String get statFollowedUp => 'Followed Up';
+
+  @override
+  String get statNew => 'New';
+
+  @override
+  String get statConfirmed => 'Confirmed';
+
+  @override
+  String get statValue => 'Value';
+
+  @override
+  String get carRequestsLabel => 'CAR RENTAL MANAGEMENT';
+
+  @override
+  String get carRequestsTitle => 'Your Car Rental Requests';
+
+  @override
+  String get carRequestsSubtitle =>
+      'Real requests for vehicles owned by your account, with secure status and private-document management.';
+
+  @override
+  String get hotelRequestsSearchHint =>
+      'Search by guest, hotel or booking ID...';
+
+  @override
+  String get carRequestsSearchHint =>
+      'Search by customer, car or request ID...';
+
+  @override
+  String get filterAllRequests => 'All Requests';
+
+  @override
+  String get hotelFilterPending => 'New Request (Pending)';
+
+  @override
+  String get hotelFilterContacted => 'Customer Contacted';
+
+  @override
+  String get hotelFilterConfirmed => 'Confirmed & Approved';
+
+  @override
+  String get hotelFilterCancelled => 'Cancelled by Guest';
+
+  @override
+  String get hotelFilterCompleted => 'Closed / Completed';
+
+  @override
+  String get carFilterPending => 'New request';
+
+  @override
+  String get requestStatusNew => 'New Request';
+
+  @override
+  String get requestStatusContacted => 'Contacted';
+
+  @override
+  String get requestStatusConfirmed => 'Confirmed';
+
+  @override
+  String get requestStatusCancelled => 'Cancelled';
+
+  @override
+  String get requestStatusCompleted => 'Completed';
+
+  @override
+  String get timeJustNow => 'Just now';
+
+  @override
+  String get timeYesterday => 'Yesterday';
+
+  @override
+  String get handoverAirport => 'Airport pick-up';
+
+  @override
+  String get handoverBranch => 'Office pick-up';
+
+  @override
+  String get handoverDelivery => 'Hotel delivery';
+
+  @override
+  String get noRequestsTitle => 'No requests here';
+
+  @override
+  String get noRequestsMessage =>
+      'New booking requests and their updates will show up here.';
+
+  @override
+  String get sortRequestsTitle => 'Sort requests';
+
+  @override
+  String get sortNewest => 'Newest first';
+
+  @override
+  String get sortOldest => 'Oldest first';
+
+  @override
+  String get sortHighestTotal => 'Highest total';
+
+  @override
+  String get rejectButton => 'Reject';
+
+  @override
+  String get acceptButton => 'Accept';
+
+  @override
+  String get acceptRequestButton => 'Accept Request';
+
+  @override
+  String get bookingDetailsTitle => 'Booking Details';
+
+  @override
+  String get requestDetailsTitle => 'Request Details';
+
+  @override
+  String get callButton => 'Call';
+
+  @override
+  String get whatsappButton => 'WhatsApp';
+
+  @override
+  String get emailButton => 'Email';
+
+  @override
+  String get stayDetailsTitle => 'Stay Details';
+
+  @override
+  String get checkInLabel => 'Check-in';
+
+  @override
+  String get checkOutLabel => 'Check-out';
+
+  @override
+  String get durationLabel => 'Duration';
+
+  @override
+  String get guestsLabel => 'Guests';
+
+  @override
+  String get roomsLabel => 'Rooms';
+
+  @override
+  String get guestInfoTitle => 'Guest Information';
+
+  @override
+  String get customerInfoTitle => 'Customer Information';
+
+  @override
+  String get fullNameRowLabel => 'Full name';
+
+  @override
+  String get phoneRowLabel => 'Phone';
+
+  @override
+  String get emailRowLabel => 'Email';
+
+  @override
+  String get nationalityLabel => 'Nationality';
+
+  @override
+  String get ageLabel => 'Age';
+
+  @override
+  String get specialRequestsTitle => 'Special Requests';
+
+  @override
+  String get priceSummaryTitle => 'Price Summary';
+
+  @override
+  String get taxesFeesLabel => 'Taxes & fees';
+
+  @override
+  String get includedLabel => 'Included';
+
+  @override
+  String get notIncludedLabel => 'Not included';
+
+  @override
+  String get securityDepositRowLabel => 'Security deposit';
+
+  @override
+  String get statusTimelineTitle => 'Status Timeline';
+
+  @override
+  String get timelineReceived => 'Request received';
+
+  @override
+  String get timelineContacted => 'Customer contacted';
+
+  @override
+  String get timelineConfirmed => 'Confirmed & approved';
+
+  @override
+  String get timelineCompleted => 'Completed';
+
+  @override
+  String get timelineRejected => 'Rejected';
+
+  @override
+  String get timelineCancelled => 'Cancelled by guest';
+
+  @override
+  String get timelinePending => 'Pending';
+
+  @override
+  String get rentalDetailsTitle => 'Rental Details';
+
+  @override
+  String get pickupLabel => 'Pick-up';
+
+  @override
+  String get dropoffLabel => 'Drop-off';
+
+  @override
+  String get pickupLocationLabel => 'Pick-up location';
+
+  @override
+  String get withDriverLabel => 'With driver';
+
+  @override
+  String get customerDocumentsTitle => 'Customer Documents';
+
+  @override
+  String get documentVerified => 'Verified';
+
+  @override
+  String get documentNotVerified => 'Not verified yet';
+
+  @override
+  String get acceptBookingTitle => 'Accept this booking?';
+
+  @override
+  String get acceptRentalTitle => 'Accept this request?';
+
+  @override
+  String get noteToGuestLabel => 'Note to guest (optional)';
+
+  @override
+  String get noteToGuestHint => 'e.g. Looking forward to hosting you!';
+
+  @override
+  String get noteToCustomerLabel => 'Note to customer (optional)';
+
+  @override
+  String get noteToCustomerHint => 'e.g. Pick-up details, contact person...';
+
+  @override
+  String get rejectBookingTitle => 'Reject this booking?';
+
+  @override
+  String get rejectRentalTitle => 'Reject this request?';
+
+  @override
+  String get rejectReasonMessage =>
+      'Choose a reason. The customer will be notified.';
+
+  @override
+  String get rejectMessageHint => 'Add a message (optional)';
+
+  @override
+  String get requestAcceptedMessage =>
+      'Request accepted. The customer has been notified.';
+
+  @override
+  String get requestRejectedMessage =>
+      'Request rejected. The customer has been notified.';
+
+  @override
+  String get openLinkError => 'Couldn\'t open this. Please try again.';
+
+  @override
+  String requestsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count requests',
+      one: '1 request',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String minutesAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count min ago',
+      one: '1 min ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String hoursAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count h ago',
+      one: '1 h ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String daysAgo(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days ago',
+      one: '1 day ago',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String nightsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count nights',
+      one: '1 night',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String daysCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count days',
+      one: '1 day',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String adultsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Adults',
+      one: '1 Adult',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String childrenCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Children',
+      one: '1 Child',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String ageYears(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count years',
+      one: '1 year',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String receivedAgo(String time) {
+    return 'Received $time';
+  }
+
+  @override
+  String refundableAmount(String amount) {
+    return '$amount (refundable)';
+  }
+
+  @override
+  String acceptBookingMessage(String name, String hotel, String dates) {
+    return '$name will be notified that the stay at $hotel ($dates) is confirmed.';
+  }
+
+  @override
+  String acceptRentalMessage(String name, String car, String dates) {
+    return '$name will be notified that the $car is reserved for $dates.';
+  }
+
+  @override
+  String get moreTitle => 'More';
+
+  @override
+  String get verifiedPartnerLabel => 'Verified Partner';
+
+  @override
+  String get yourAccountSection => 'Your Account';
+
+  @override
+  String get businessSection => 'Business';
+
+  @override
+  String get moreInfoSection => 'More Info';
+
+  @override
+  String get yourProfileItem => 'Your Profile';
+
+  @override
+  String get changePasswordItem => 'Change Password';
+
+  @override
+  String get notificationsItem => 'Notifications';
+
+  @override
+  String get languageItem => 'Language';
+
+  @override
+  String get addCarForRentItem => 'Add Car For Rent';
+
+  @override
+  String get earningsWalletItem => 'Earnings & Wallet';
+
+  @override
+  String get supportDeskItem => 'Support Desk';
+
+  @override
+  String get soonBadge => 'Soon';
+
+  @override
+  String get aboutUsItem => 'About Us';
+
+  @override
+  String get contactUsItem => 'Contact Us';
+
+  @override
+  String get supportItem => 'Support';
+
+  @override
+  String get shareAppItem => 'Share App';
+
+  @override
+  String get termsPrivacyItem => 'Terms & Privacy';
+
+  @override
+  String get logOutButton => 'Log Out';
+
+  @override
+  String get logOutTitle => 'Log out?';
+
+  @override
+  String get logOutMessage =>
+      'Are you sure you want to log out of your agent account?';
+
+  @override
+  String appVersion(String version) {
+    return 'Version $version';
+  }
+
+  @override
+  String shareAppMessage(String url) {
+    return 'Manage your hotels and rental cars with SB Relax & Travel Seller: $url';
+  }
+
+  @override
+  String get chooseLanguageTitle => 'Choose Language';
+
+  @override
+  String get profileTitle => 'Profile';
+
+  @override
+  String get accountInfoTitle => 'Account Information';
+
+  @override
+  String get emailLabel => 'Email';
+
+  @override
+  String get phoneLabel => 'Phone';
+
+  @override
+  String get phoneInvalidError => 'Please enter a valid phone number.';
+
+  @override
+  String get profileSavedMessage => 'Your profile has been updated.';
+
+  @override
+  String get profileUnchangedMessage =>
+      'Nothing to save. Your details are unchanged.';
+
+  @override
+  String get emailVerifiedMessage =>
+      'Your email has been verified and updated.';
+
+  @override
+  String get codeResentMessage => 'A new code has been sent to your email.';
+
+  @override
+  String verifyNewEmailSubtitle(String email) {
+    return 'Enter the 4-digit verification code sent to $email.';
+  }
+
+  @override
+  String get profileLoadError => 'We couldn\'t load your profile.';
+
+  @override
+  String get changePasswordTitle => 'Change Password';
+
+  @override
+  String get changePasswordSubtitle =>
+      'Use at least 6 characters. Avoid reusing a password from another site.';
+
+  @override
+  String get currentPasswordLabel => 'Current Password';
+
+  @override
+  String get currentPasswordHint => 'Enter current password';
+
+  @override
+  String get samePasswordError =>
+      'The new password must be different from the current one.';
+
+  @override
+  String get passwordChangedMessage => 'Your password has been changed.';
+
+  @override
+  String get notificationsTitle => 'Notifications';
+
+  @override
+  String get notificationsSubtitle =>
+      'Choose which updates you want to receive on this device.';
+
+  @override
+  String get notifyBookingRequests => 'Hotel booking requests';
+
+  @override
+  String get notifyBookingRequestsHint => 'New bookings and guest inquiries';
+
+  @override
+  String get notifyRentalRequests => 'Car rental requests';
+
+  @override
+  String get notifyRentalRequestsHint =>
+      'New rental requests and customer documents';
+
+  @override
+  String get notifyListingReviews => 'Listing review updates';
+
+  @override
+  String get notifyListingReviewsHint =>
+      'When a hotel or car is approved or needs changes';
+
+  @override
+  String get notifyNews => 'News & offers';
+
+  @override
+  String get notifyNewsHint => 'Tips and updates from SB Relax Travel';
+
+  @override
+  String get aboutUsTitle => 'About Us';
+
+  @override
+  String get aboutIntroTitle =>
+      'Your Trusted Partner in the Journey to Global Excellence';
+
+  @override
+  String get aboutIntroBody =>
+      'At SB Relax Travel, we combine deep expertise with exceptional service to provide comprehensive solutions in travel, company formation, and visa processing, with an unwavering commitment to quality and reliability.';
+
+  @override
+  String get aboutMissionTitle => 'Our Mission';
+
+  @override
+  String get aboutMissionBody =>
+      'To deliver exceptional travel and company formation services that exceed our clients\' expectations by simplifying complex procedures and providing continuous professional support ensuring their success and peace of mind at every step.';
+
+  @override
+  String get aboutVisionTitle => 'Our Vision';
+
+  @override
+  String get aboutVisionBody =>
+      'To be the premier, globally trusted destination for individuals and businesses seeking reliable travel and investment solutions, and to set new standards of excellence in delivering tourism and commercial services.';
+
+  @override
+  String get aboutWhyTitle => 'Why Choose Us?';
+
+  @override
+  String get aboutWhyBody =>
+      'We stand out by providing comprehensive services built on strong pillars that guarantee an unparalleled experience.';
+
+  @override
+  String get aboutTrustTitle => 'Trust & Reliability';
+
+  @override
+  String get aboutTrustBody =>
+      'We adhere to the highest standards of transparency and integrity in all our dealings to ensure your rights and data security.';
+
+  @override
+  String get aboutExperienceTitle => 'Extensive Experience';
+
+  @override
+  String get aboutExperienceBody =>
+      'A team of seasoned experts in processing tourism transactions and company formation to ensure swift execution.';
+
+  @override
+  String get aboutExcellenceTitle => 'Excellence in Service';
+
+  @override
+  String get aboutExcellenceBody =>
+      'We are dedicated to delivering supreme quality and attention to the finest details to fulfill your needs with utmost professionalism.';
+
+  @override
+  String get aboutNetworkTitle => 'Global Network';
+
+  @override
+  String get aboutNetworkBody =>
+      'Strong relationships and strategic partnerships in top global destinations to provide you with premium investment and tourism options.';
+
+  @override
+  String get supportTitle => 'Support';
+
+  @override
+  String get getInTouchTitle => 'Get in Touch';
+
+  @override
+  String get getInTouchSubtitle => 'We\'re Here to Help You 24/7';
+
+  @override
+  String get callUsLabel => 'Call Us';
+
+  @override
+  String get emailUsLabel => 'Email Us';
+
+  @override
+  String get websiteLabel => 'Website';
+
+  @override
+  String get workingHoursLabel => 'Working Hours';
+
+  @override
+  String get workingHoursWeekdays => 'Monday - Saturday: 08:00 AM - 08:00 PM';
+
+  @override
+  String get workingHoursSunday => 'Sunday: 09:00 AM - 05:00 PM';
+
+  @override
+  String get ourOfficesTitle => 'Our Offices';
+
+  @override
+  String get countryOman => 'Oman';
+
+  @override
+  String get countryRwanda => 'Rwanda';
+
+  @override
+  String get countryBurundi => 'Burundi';
+
+  @override
+  String get omanOffice => 'Oman Office';
+
+  @override
+  String get rwandaOffice => 'Rwanda Office';
+
+  @override
+  String get burundiOffice => 'Burundi Office';
+
+  @override
+  String get omanOfficeAddress => 'Muscat, Sultanate of Oman';
+
+  @override
+  String get rwandaOfficeAddress => 'Kigali, Rwanda';
+
+  @override
+  String get burundiOfficeAddress => 'Bujumbura, Burundi';
+
+  @override
+  String get contactUsTitle => 'Contact Us';
+
+  @override
+  String get contactUsSubtitle => 'Pick how you\'d like to reach our team.';
+
+  @override
+  String get callAction => 'Call';
+
+  @override
+  String get whatsAppAction => 'WhatsApp';
+
+  @override
+  String get termsTitle => 'Terms & Privacy';
+
+  @override
+  String termsUpdated(String date) {
+    return 'Last updated: $date';
+  }
+
+  @override
+  String get termsUseTitle => 'Using the seller app';
+
+  @override
+  String get termsUseBody =>
+      'The app is for registered partners who list hotels and rental cars with SB Relax Travel. You are responsible for keeping your listings, prices and availability accurate, and for answering booking and rental requests on time.';
+
+  @override
+  String get termsListingsTitle => 'Listings and reviews';
+
+  @override
+  String get termsListingsBody =>
+      'Every new listing or change is reviewed by our team before it goes live. We may ask for more documents, or decline a listing that does not meet our standards.';
+
+  @override
+  String get termsDataTitle => 'Your data';
+
+  @override
+  String get termsDataBody =>
+      'We use your account details and documents only to verify your business, process bookings and contact you. Customer details shared with you must be used only for the related booking.';
+
+  @override
+  String get termsContactTitle => 'Questions';
+
+  @override
+  String termsContactBody(String email) {
+    return 'For any question about these terms or your data, contact us at $email.';
+  }
+
+  @override
+  String get sendMessageTitle => 'Send Us a Message';
+
+  @override
+  String get contactSupportTitle => '24/7 Support';
+
+  @override
+  String get contactSupportBody => 'We\'re always here for you';
+
+  @override
+  String get contactQuickTitle => 'Quick Response';
+
+  @override
+  String get contactQuickBody => 'We reply as soon as possible';
+
+  @override
+  String get contactTrustTitle => 'Trusted & Secure';
+
+  @override
+  String get contactTrustBody => 'Your satisfaction is our priority';
+
+  @override
+  String get yourNameLabel => 'Your Name';
+
+  @override
+  String get yourNameHint => 'Enter your name';
+
+  @override
+  String get yourEmailLabel => 'Your Email';
+
+  @override
+  String get yourEmailHint => 'Enter your email';
+
+  @override
+  String get yourPhoneLabel => 'Your Phone Number';
+
+  @override
+  String get yourPhoneHint => 'Enter your phone number';
+
+  @override
+  String get subjectLabel => 'Subject';
+
+  @override
+  String get subjectHint => 'Subject';
+
+  @override
+  String get yourMessageLabel => 'Your Message';
+
+  @override
+  String get yourMessageHint => 'Enter your message';
+
+  @override
+  String get sendButton => 'Send';
+
+  @override
+  String get messageSentMessage =>
+      'Your message has been sent. We\'ll get back to you soon.';
+}

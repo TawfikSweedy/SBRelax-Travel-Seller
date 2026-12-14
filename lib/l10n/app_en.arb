@@ -1,0 +1,837 @@
+{
+  "@@locale": "en",
+  "appTitle": "Sb Relax And Travel Seller",
+  "retry": "Retry",
+  "errorTitle": "Something went wrong",
+  "requiredField": "This field is required",
+  "searchPlaceholder": "Search...",
+  "loadFailed": "Failed to load data",
+  "unknown": "Unknown",
+  "notAvailable": "Not available",
+  "submit": "Submit",
+  "routeErrorMessage": "Unable to open this page.",
+  "tabHome": "Home",
+  "tabOrders": "Orders",
+  "tabMore": "More",
+  "languageTitle": "Language",
+  "languageEnglish": "English",
+  "languageArabic": "Arabic",
+  "signInTitle": "Sign In",
+  "signInAgentSubtitle": "Welcome back! Sign in to manage your hotels, cars and requests.",
+  "signInManagerSubtitle": "Welcome back! Sign in to manage your company and agents.",
+  "roleAgent": "Agent",
+  "roleManager": "Manager",
+  "emailAddressLabel": "Email Address",
+  "emailHint": "name@domain.com",
+  "passwordLabel": "Password",
+  "passwordHint": "Enter your password",
+  "forgotPasswordLink": "Forgot Password?",
+  "signInButton": "Sign In",
+  "dontHaveAccount": "Don’t have an account?",
+  "registerLink": "Register",
+  "createAccountTitle": "Create Account",
+  "createAccountSubtitle": "Register as an SB Relax agent to list your hotels and cars.",
+  "agentAccountBadge": "Agent Account",
+  "firstNameLabel": "First Name",
+  "firstNameHint": "First Name",
+  "lastNameLabel": "Last Name",
+  "lastNameHint": "Last Name",
+  "companyNameLabel": "Company Name",
+  "companyNameHint": "Company Name",
+  "phoneNumberLabel": "Phone Number",
+  "phoneNumberHint": "Phone Number",
+  "confirmPasswordLabel": "Confirm Password",
+  "confirmPasswordHint": "Re-enter Password",
+  "createAccountButton": "Create Account",
+  "alreadyHaveAccount": "You have an account?",
+  "loginLink": "Login",
+  "verifyEmailAppBarTitle": "Verify Email",
+  "verifyYourEmailTitle": "Verify Your Email",
+  "verifyEmailSubtitle": "Enter the 4-digit verification code sent to {email}",
+  "@verifyEmailSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "verifyButton": "Verify",
+  "didntReceiveCode": "Didn't receive a code?",
+  "resendCodeLink": "Resend Code",
+  "resendAvailableIn": "Resend available in {time}",
+  "@resendAvailableIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "invalidVerificationCode": "Invalid code. Please check and try again.",
+  "otpResentSuccess": "Verification code resent.",
+  "forgotPasswordAppBarTitle": "Forgot Password",
+  "resetYourPasswordTitle": "Reset your password",
+  "forgotPasswordSubtitle": "Enter the email linked to your account and we’ll send you a 4-digit code.",
+  "sendCodeButton": "Send Code",
+  "backToSignIn": "Back to Sign In",
+  "verifyCodeAppBarTitle": "Verify Code",
+  "checkYourEmailTitle": "Check your email",
+  "newPasswordAppBarTitle": "New Password",
+  "createNewPasswordTitle": "Create a new password",
+  "newPasswordLabel": "New Password",
+  "newPasswordHint": "Enter new password",
+  "confirmNewPasswordHint": "Re-enter new password",
+  "updatePasswordButton": "Update Password",
+  "passwordUpdatedTitle": "Password updated",
+  "passwordUpdatedSubtitle": "Your password was changed successfully. Sign in with your new password.",
+  "invalidEmailError": "Please enter a valid email address.",
+  "passwordTooShortError": "Password must be at least 6 characters.",
+  "passwordsDoNotMatchError": "Passwords do not match.",
+  "tabHotels": "Hotels",
+  "tabCars": "Cars",
+  "tabRequests": "Requests",
+  "signOutButton": "Sign Out",
+  "brandNameUpper": "SB RELAX",
+  "agentWorkspaceLabel": "AGENT WORKSPACE",
+  "liveAgentSystem": "Live Agent System",
+  "verifiedPartnerAccount": "Verified Partner Account",
+  "welcomeBackName": "Welcome back, {name}",
+  "@welcomeBackName": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeHeroSubtitle": "Real-time overview of your hotels, vehicles, bookings, and approval decisions across the SB Relax network.",
+  "addHotelButton": "Add Hotel",
+  "addCarButton": "Add Car",
+  "carRentalActivityLabel": "CAR RENTAL ACTIVITY",
+  "fleetSummaryTitle": "Fleet & Rental Request Summary",
+  "fleetSummarySubtitle": "Every figure is calculated from your account’s vehicles and real customer requests only.",
+  "manageCarRequestsButton": "Manage Car Requests",
+  "totalVehiclesMini": "Total vehicles",
+  "approvedVehiclesMini": "Approved vehicles",
+  "rentalRequestsMini": "Rental requests",
+  "needReviewMini": "Need review",
+  "confirmedCompletedMini": "Confirmed / completed",
+  "confirmedValueMini": "Confirmed request value",
+  "statTotalVehicles": "Total Vehicles",
+  "statApprovedVehicles": "Approved Vehicles",
+  "statTotalHotels": "Total Hotels",
+  "statApprovedStays": "Approved Stays",
+  "statUnderReview": "Under Review",
+  "statCustomerViews": "Customer Views",
+  "statGuestReviews": "Guest Reviews",
+  "statArchived": "Archived",
+  "agentProfileVerificationTitle": "Agent Profile & Verification",
+  "statusActive": "Active",
+  "statusInactive": "Inactive",
+  "fullNameLabel": "Full Name",
+  "memberSinceLabel": "Member Since",
+  "portfolioReadinessTitle": "Portfolio Readiness",
+  "portfolioReadinessSubtitle": "Percentage of your submitted stays currently approved and visible to customers.",
+  "liveStaysLabel": "Live Stays",
+  "pendingLabel": "Pending",
+  "totalLabel": "Total",
+  "goToManageHotelsButton": "Go to Manage Hotels",
+  "recentHotelListingsTitle": "Recent Hotel Listings",
+  "recentHotelListingsSubtitle": "Latest stays submitted or updated by your account.",
+  "viewAllStays": "View All Stays",
+  "noRecentListings": "No recent hotel listings yet.",
+  "statusApproved": "Approved",
+  "statusUnderReview": "Under Review",
+  "statusRejected": "Rejected",
+  "administrationNotePrefix": "Administration note:",
+  "manageHotelsTitle": "Manage Hotels",
+  "hotelsPortfolioTab": "Manage Hotel Portfolio",
+  "hotelsInventoryTab": "Live Room Inventory & Stock",
+  "liveSyncTag": "Live Sync",
+  "hotelsPortfolioSubtitle": "Full control of your hotel records, photos, amenities, pricing, and live approval status.",
+  "addNewHotelButton": "Add New Hotel",
+  "hotelsSearchHint": "Search by name, city or reference...",
+  "filterAll": "All",
+  "statusSubmitted": "Submitted",
+  "statusArchived": "Archived",
+  "editButton": "Edit",
+  "viewDetailsButton": "View Details",
+  "restoreButton": "Restore",
+  "priceUsd": "{price} USD",
+  "@priceUsd": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "noHotelsTitle": "No hotels yet",
+  "noHotelsMessage": "Add your first hotel and it will appear here after submission for review.",
+  "noMatchingHotelsTitle": "No matching hotels",
+  "noMatchingHotelsMessage": "Try a different search term or status filter.",
+  "roomInventoryManagerTitle": "Room Inventory Manager",
+  "roomInventoryManagerSubtitle": "Update available room counts across your hotels without triggering a re-review cycle",
+  "inventoryHotelsCount": "{count, plural, =1{1 Hotel} other{{count} Hotels}}",
+  "@inventoryHotelsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inventoryTotalRoomsCount": "{count} Total Rooms",
+  "@inventoryTotalRoomsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inventoryInfoNote": "The system checks peak committed rooms on every upcoming night and prevents reducing inventory below them. Redistributing rooms while keeping the hotel total unchanged applies immediately; changing the hotel total requires admin review.",
+  "liveBadge": "Live",
+  "bookedTonight": "Booked tonight: {count}",
+  "@bookedTonight": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomsCount": "{count, plural, =1{1 Room} other{{count} Rooms}}",
+  "@roomsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "totalRoomsLabel": "Total rooms",
+  "saveInventoryButton": "Save Inventory",
+  "noInventoryTitle": "No room inventory yet",
+  "noInventoryMessage": "Room types from your hotels will appear here once they are added.",
+  "inventorySavedMessage": "Room inventory saved.",
+  "hotelRestoredMessage": "Hotel restored and sent for review.",
+  "hotelDeletedMessage": "Hotel removed.",
+  "comingSoonMessage": "Coming soon.",
+  "detailsTitle": "Details",
+  "deleteHotelButton": "Delete Hotel",
+  "perNightSuffix": " / Night",
+  "viewReviewsLink": "View",
+  "popularFacilitiesTitle": "Most Popular Facilities",
+  "locationTitle": "Location",
+  "descriptionTitle": "Description",
+  "seeMore": "See more",
+  "seeLess": "See less",
+  "editListingButton": "Edit Listing",
+  "galleryMoreLabel": "More",
+  "removeHotelTitle": "Remove Hotel",
+  "removeHotelMessage": "Are you sure you want to remove this hotel? This action can't be undone.",
+  "cancelButton": "Cancel",
+  "confirmButton": "Confirm",
+  "manageVehiclesTitle": "Manage Vehicles",
+  "fleetManagementLabel": "FLEET MANAGEMENT",
+  "myVehiclesTitle": "My Vehicles",
+  "myVehiclesSubtitle": "Every vehicle you submitted and its current approval status.",
+  "addVehicleButton": "Add Vehicle",
+  "statTotal": "Total",
+  "statPending": "Pending",
+  "filterAllStatuses": "All statuses",
+  "carsSearchHint": "Search by model, city or reference...",
+  "vehiclesCount": "{count, plural, =1{1 vehicle} other{{count} vehicles}}",
+  "@vehiclesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noVehiclesTitle": "No vehicles found",
+  "noVehiclesMessage": "Add your first vehicle or change the filters.",
+  "seatsCount": "{count, plural, =1{1 Seat} other{{count} Seats}}",
+  "@seatsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "transmissionAutomatic": "Automatic",
+  "transmissionManual": "Manual",
+  "fuelPetrol": "Petrol",
+  "fuelDiesel": "Diesel",
+  "fuelHybrid": "Hybrid",
+  "fuelElectric": "Electric",
+  "perDaySuffix": " / Day",
+  "supplierInfoTitle": "Supplier Info",
+  "deleteCarButton": "Delete Car",
+  "removeCarTitle": "Remove Car",
+  "removeCarMessage": "Are you sure you want to remove this car? This action can't be undone.",
+  "carDeletedMessage": "Car removed.",
+  "carRestoredMessage": "Car restored and sent for review.",
+  "airConditioningFeature": "Air conditioning",
+  "checkedBagsFeature": "{count, plural, =1{1 checked bag} other{{count} checked bags}}",
+  "@checkedBagsFeature": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "mileagePerRentalFeature": "{km} km per rental",
+  "@mileagePerRentalFeature": {
+    "placeholders": {
+      "km": {
+        "type": "int"
+      }
+    }
+  },
+  "unlimitedMileageFeature": "Unlimited mileage",
+  "filterVehiclesTitle": "Filter vehicles",
+  "transmissionLabel": "Transmission",
+  "fuelTypeLabel": "Fuel type",
+  "filterAny": "Any",
+  "resetFiltersButton": "Reset",
+  "applyFiltersButton": "Apply",
+  "addHotelTitle": "Add Hotel",
+  "editHotelTitle": "Edit Hotel",
+  "stepBasicInfo": "Basic Info",
+  "stepHotelDetails": "Hotel Details",
+  "stepRoomDetails": "Room Details",
+  "stepHotelPhotos": "Hotel Photos",
+  "verifiedPartnerTitle": "Verified Partner Account",
+  "hotelNameLabel": "Hotel Name",
+  "hotelNameHint": "Enter Hotel Name",
+  "hotelDescriptionHint": "Hotel description...",
+  "dailyPriceLabel": "Daily Price",
+  "priceHint": "00.00",
+  "mapLocationLabel": "Select your location on map",
+  "setLocationHint": "Tap the map to set the hotel location",
+  "hotelLocationTitle": "Hotel location",
+  "cityLabel": "City",
+  "cityHint": "e.g. Amman",
+  "countryLabel": "Country",
+  "countryHint": "e.g. Jordan",
+  "fullAddressLabel": "Full address",
+  "fullAddressHint": "Street, area, building...",
+  "saveButton": "Save",
+  "hotelInfoTitle": "Enter Hotel information",
+  "poolLabel": "Pool",
+  "poolPrivate": "Private",
+  "poolOutdoor": "Outdoor",
+  "beachfrontLabel": "Beachfront",
+  "privateBeachLabel": "Private Beach Area",
+  "yesLabel": "Yes",
+  "noLabel": "No",
+  "facilitiesServicesTitle": "Hotel facilities & services",
+  "totalRoomsCapacityLabel": "Total Rooms in Hotel / Capacity",
+  "quickPresetsLabel": "Quick Presets:",
+  "roomDetailsLabel": "Room Details",
+  "roomsOfTypeLabel": "Rooms of this type",
+  "maxGuestsLabel": "Max Guests",
+  "guestsCount": "{count, plural, =1{1 Guest} other{{count} Guests}}",
+  "@guestsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chooseRoomTypeHint": "Pick the room types your hotel offers from the presets above.",
+  "uploadPhotosTitle": "Upload Hotel photos",
+  "attachPhotosLabel": "Attach clear and high quality photos for your Hotel",
+  "selectPhotosHint": "Select at least {count} photos",
+  "@selectPhotosHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "photosSelectedCount": "{count, plural, =1{1 photo selected} other{{count} photos selected}}",
+  "@photosSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "backButton": "Back",
+  "nextButton": "Next",
+  "submitButton": "Submit",
+  "hotelUnderReviewTitle": "Your Hotel Under Review",
+  "hotelUnderReviewMessage": "Thank you! Your hotel has been successfully submitted. Our specialist team will contact you within 24-48 hours with the next steps.",
+  "hotelChangesSentTitle": "Changes Sent for Review",
+  "hotelChangesSentMessage": "Thank you! Your changes have been submitted. Our specialist team will review them within 24-48 hours.",
+  "closeButton": "Close",
+  "submitAnotherButton": "Submit Another",
+  "priceInvalidError": "Enter a price greater than 0",
+  "locationRequiredError": "Set the hotel location",
+  "roomTypeRequiredError": "Choose at least one room type",
+  "roomsExceedCapacityError": "Rooms of all types ({count}) are more than the hotel capacity",
+  "@roomsExceedCapacityError": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minPhotosError": "Add at least {count} photos",
+  "@minPhotosError": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "roomTypeBookedError": "This room type has bookings tonight, so it can't be removed.",
+  "pickPhotosError": "Couldn't open your photos. Please try again.",
+  "addCarTitle": "Add Car",
+  "editCarTitle": "Edit Car",
+  "stepPartnerInfo": "Partner Info",
+  "stepSpecsPricing": "Specs & Pricing",
+  "stepOfficialDocs": "Official Docs",
+  "stepCarPhotos": "Car Photos",
+  "partnerDetailsTitle": "Enter your accurate personal details",
+  "fleetPartnershipTitle": "Verified Fleet Partnership",
+  "fleetPartnershipMessage": "All registered fleet vehicles undergo a quick quality review before listing.",
+  "carSpecsTitle": "Vehicle Specs, Pricing & Rental Terms",
+  "carIdentitySection": "Car Brand, Model & Year",
+  "carBrandLabel": "Brand / Make",
+  "carModelLabel": "Model",
+  "carYearLabel": "Year",
+  "selectHint": "Select",
+  "chooseBrandFirstHint": "Choose the brand first",
+  "carDisplayTitleLabel": "Full Car Display Title:",
+  "vehicleCategoryLabel": "Vehicle Category",
+  "carDescriptionHint": "Car description...",
+  "technicalSpecsSection": "Technical Specs, Drivetrain & Capacities",
+  "doorsLabel": "Number of Doors",
+  "seatsLabel": "Number of Seats",
+  "driveSystemLabel": "Drive System",
+  "driveAwd": "AWD (4MATIC)",
+  "driveFwd": "FWD",
+  "driveRwd": "RWD",
+  "luggageCapacityLabel": "Luggage Capacity",
+  "largeSuitcasesLabel": "Large Suitcases",
+  "smallBagsLabel": "Small / Cabin Bags",
+  "fuelPowerTypeLabel": "Fuel / Power Type",
+  "featuresSection": "Features & Luxury Equipment",
+  "pricingSection": "Pricing & Financial Terms",
+  "dailyRentalPriceLabel": "Daily Rental Price",
+  "longTermDiscountsLabel": "Long-Term Rental Discounts (Optional)",
+  "weeklyDiscountLabel": "Weekly Discount (7+ Days)",
+  "monthlyDiscountLabel": "Monthly Discount (30+ Days)",
+  "percentHint": "e.g. 10",
+  "percentInvalidError": "Enter a percentage from 0 to 99",
+  "securityDepositLabel": "Refundable Security Deposit",
+  "depositRequiredOption": "Security Deposit Required",
+  "noDepositOption": "No Deposit Required",
+  "depositAmountLabel": "Deposit Amount (USD)",
+  "refundMethodLabel": "Refund Method",
+  "refundTimelineLabel": "Refund Timeline",
+  "mileageLimitLabel": "Daily Mileage Limit",
+  "unlimitedKmOption": "Unlimited KM",
+  "limitedKmOption": "Limited Daily KM",
+  "kmPerDayHint": "KM per day",
+  "amountInvalidError": "Enter a number above 0",
+  "chauffeurSection": "Chauffeur & Driver Options",
+  "selfDriveOption": "Self-Driver Only",
+  "chauffeurOption": "Chauffeur & Driver Available",
+  "handoverSection": "Pick-up & Handover Points",
+  "deliveryFeeTypeLabel": "Delivery Fee Type",
+  "carLocationLabel": "Select your location on map",
+  "carLocationTitle": "Car pick-up location",
+  "chooseOneError": "Choose one option",
+  "pickupRequiredError": "Choose at least one pick-up point",
+  "officialDocsTitle": "Official documents",
+  "confidentialDocsTitle": "Confidential Administration Documents",
+  "confidentialDocsMessage": "Used solely by the SB Relax quality compliance team for vehicle verification.",
+  "registrationVinSection": "Registration & VIN Identity",
+  "plateNumberLabel": "Plate Number",
+  "plateNumberHint": "e.g. ABC 1234",
+  "chassisNumberLabel": "Chassis Number",
+  "chassisNumberHint": "17 Digit Number",
+  "chassisInvalidError": "Enter the 17-character VIN (letters and digits)",
+  "registrationCardSection": "Vehicle Registration Card",
+  "registrationExpiryLabel": "Registration Expiry Date",
+  "dateHint": "mm/dd/yy",
+  "registrationFrontLabel": "Registration Front Side",
+  "uploadFrontHint": "Upload front",
+  "registrationBackLabel": "Registration Back Side",
+  "uploadBackHint": "Upload back",
+  "insuranceSection": "Vehicle Official Insurance Policy",
+  "insuranceTypeLabel": "Insurance Type",
+  "insuranceCompanyLabel": "Insurance Company",
+  "insuranceCompanyHint": "Company name",
+  "insuranceExpiryLabel": "Insurance Expiry Date",
+  "insurancePolicyLabel": "Insurance Policy Document",
+  "uploadPolicyHint": "Upload Insurance Policy",
+  "documentRequiredError": "Upload this document",
+  "pickDocumentError": "Couldn't open the file. Please try again.",
+  "uploadCarPhotosTitle": "Upload car photos",
+  "attachCarPhotosLabel": "Attach clear and high quality photos for your car",
+  "carUnderReviewTitle": "Your Car Under Review",
+  "carUnderReviewMessage": "Thank you! Your car has been successfully submitted. Our specialist team will contact you within 24-48 hours with the next steps.",
+  "hotelBookingsTab": "Hotel Bookings & Inquiries",
+  "carRequestsTab": "Car Rental Requests",
+  "statTotalInquiries": "Total Inquiries",
+  "statNewInquiries": "New Inquiries",
+  "statConfirmedStays": "Confirmed Stays",
+  "statFollowedUp": "Followed Up",
+  "statNew": "New",
+  "statConfirmed": "Confirmed",
+  "statValue": "Value",
+  "carRequestsLabel": "CAR RENTAL MANAGEMENT",
+  "carRequestsTitle": "Your Car Rental Requests",
+  "carRequestsSubtitle": "Real requests for vehicles owned by your account, with secure status and private-document management.",
+  "hotelRequestsSearchHint": "Search by guest, hotel or booking ID...",
+  "carRequestsSearchHint": "Search by customer, car or request ID...",
+  "filterAllRequests": "All Requests",
+  "hotelFilterPending": "New Request (Pending)",
+  "hotelFilterContacted": "Customer Contacted",
+  "hotelFilterConfirmed": "Confirmed & Approved",
+  "hotelFilterCancelled": "Cancelled by Guest",
+  "hotelFilterCompleted": "Closed / Completed",
+  "carFilterPending": "New request",
+  "requestStatusNew": "New Request",
+  "requestStatusContacted": "Contacted",
+  "requestStatusConfirmed": "Confirmed",
+  "requestStatusCancelled": "Cancelled",
+  "requestStatusCompleted": "Completed",
+  "timeJustNow": "Just now",
+  "timeYesterday": "Yesterday",
+  "handoverAirport": "Airport pick-up",
+  "handoverBranch": "Office pick-up",
+  "handoverDelivery": "Hotel delivery",
+  "noRequestsTitle": "No requests here",
+  "noRequestsMessage": "New booking requests and their updates will show up here.",
+  "sortRequestsTitle": "Sort requests",
+  "sortNewest": "Newest first",
+  "sortOldest": "Oldest first",
+  "sortHighestTotal": "Highest total",
+  "rejectButton": "Reject",
+  "acceptButton": "Accept",
+  "acceptRequestButton": "Accept Request",
+  "bookingDetailsTitle": "Booking Details",
+  "requestDetailsTitle": "Request Details",
+  "callButton": "Call",
+  "whatsappButton": "WhatsApp",
+  "emailButton": "Email",
+  "stayDetailsTitle": "Stay Details",
+  "checkInLabel": "Check-in",
+  "checkOutLabel": "Check-out",
+  "durationLabel": "Duration",
+  "guestsLabel": "Guests",
+  "roomsLabel": "Rooms",
+  "guestInfoTitle": "Guest Information",
+  "customerInfoTitle": "Customer Information",
+  "fullNameRowLabel": "Full name",
+  "phoneRowLabel": "Phone",
+  "emailRowLabel": "Email",
+  "nationalityLabel": "Nationality",
+  "ageLabel": "Age",
+  "specialRequestsTitle": "Special Requests",
+  "priceSummaryTitle": "Price Summary",
+  "taxesFeesLabel": "Taxes & fees",
+  "includedLabel": "Included",
+  "notIncludedLabel": "Not included",
+  "securityDepositRowLabel": "Security deposit",
+  "statusTimelineTitle": "Status Timeline",
+  "timelineReceived": "Request received",
+  "timelineContacted": "Customer contacted",
+  "timelineConfirmed": "Confirmed & approved",
+  "timelineCompleted": "Completed",
+  "timelineRejected": "Rejected",
+  "timelineCancelled": "Cancelled by guest",
+  "timelinePending": "Pending",
+  "rentalDetailsTitle": "Rental Details",
+  "pickupLabel": "Pick-up",
+  "dropoffLabel": "Drop-off",
+  "pickupLocationLabel": "Pick-up location",
+  "withDriverLabel": "With driver",
+  "customerDocumentsTitle": "Customer Documents",
+  "documentVerified": "Verified",
+  "documentNotVerified": "Not verified yet",
+  "acceptBookingTitle": "Accept this booking?",
+  "acceptRentalTitle": "Accept this request?",
+  "noteToGuestLabel": "Note to guest (optional)",
+  "noteToGuestHint": "e.g. Looking forward to hosting you!",
+  "noteToCustomerLabel": "Note to customer (optional)",
+  "noteToCustomerHint": "e.g. Pick-up details, contact person...",
+  "rejectBookingTitle": "Reject this booking?",
+  "rejectRentalTitle": "Reject this request?",
+  "rejectReasonMessage": "Choose a reason. The customer will be notified.",
+  "rejectMessageHint": "Add a message (optional)",
+  "requestAcceptedMessage": "Request accepted. The customer has been notified.",
+  "requestRejectedMessage": "Request rejected. The customer has been notified.",
+  "openLinkError": "Couldn't open this. Please try again.",
+  "requestsCount": "{count, plural, =1{1 request} other{{count} requests}}",
+  "@requestsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "minutesAgo": "{count, plural, =1{1 min ago} other{{count} min ago}}",
+  "@minutesAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hoursAgo": "{count, plural, =1{1 h ago} other{{count} h ago}}",
+  "@hoursAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysAgo": "{count, plural, =1{1 day ago} other{{count} days ago}}",
+  "@daysAgo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "nightsCount": "{count, plural, =1{1 night} other{{count} nights}}",
+  "@nightsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "daysCount": "{count, plural, =1{1 day} other{{count} days}}",
+  "@daysCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "adultsCount": "{count, plural, =1{1 Adult} other{{count} Adults}}",
+  "@adultsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "childrenCount": "{count, plural, =1{1 Child} other{{count} Children}}",
+  "@childrenCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ageYears": "{count, plural, =1{1 year} other{{count} years}}",
+  "@ageYears": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "receivedAgo": "Received {time}",
+  "@receivedAgo": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "refundableAmount": "{amount} (refundable)",
+  "@refundableAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptBookingMessage": "{name} will be notified that the stay at {hotel} ({dates}) is confirmed.",
+  "@acceptBookingMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "hotel": {
+        "type": "String"
+      },
+      "dates": {
+        "type": "String"
+      }
+    }
+  },
+  "acceptRentalMessage": "{name} will be notified that the {car} is reserved for {dates}.",
+  "@acceptRentalMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "car": {
+        "type": "String"
+      },
+      "dates": {
+        "type": "String"
+      }
+    }
+  },
+  "moreTitle": "More",
+  "verifiedPartnerLabel": "Verified Partner",
+  "yourAccountSection": "Your Account",
+  "businessSection": "Business",
+  "moreInfoSection": "More Info",
+  "yourProfileItem": "Your Profile",
+  "changePasswordItem": "Change Password",
+  "notificationsItem": "Notifications",
+  "languageItem": "Language",
+  "addCarForRentItem": "Add Car For Rent",
+  "earningsWalletItem": "Earnings & Wallet",
+  "supportDeskItem": "Support Desk",
+  "soonBadge": "Soon",
+  "aboutUsItem": "About Us",
+  "contactUsItem": "Contact Us",
+  "supportItem": "Support",
+  "shareAppItem": "Share App",
+  "termsPrivacyItem": "Terms & Privacy",
+  "logOutButton": "Log Out",
+  "logOutTitle": "Log out?",
+  "logOutMessage": "Are you sure you want to log out of your agent account?",
+  "appVersion": "Version {version}",
+  "@appVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  },
+  "shareAppMessage": "Manage your hotels and rental cars with SB Relax & Travel Seller: {url}",
+  "@shareAppMessage": {
+    "placeholders": {
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "chooseLanguageTitle": "Choose Language",
+  "profileTitle": "Profile",
+  "accountInfoTitle": "Account Information",
+  "emailLabel": "Email",
+  "phoneLabel": "Phone",
+  "phoneInvalidError": "Please enter a valid phone number.",
+  "profileSavedMessage": "Your profile has been updated.",
+  "profileUnchangedMessage": "Nothing to save. Your details are unchanged.",
+  "emailVerifiedMessage": "Your email has been verified and updated.",
+  "codeResentMessage": "A new code has been sent to your email.",
+  "verifyNewEmailSubtitle": "Enter the 4-digit verification code sent to {email}.",
+  "@verifyNewEmailSubtitle": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "profileLoadError": "We couldn't load your profile.",
+  "changePasswordTitle": "Change Password",
+  "changePasswordSubtitle": "Use at least 6 characters. Avoid reusing a password from another site.",
+  "currentPasswordLabel": "Current Password",
+  "currentPasswordHint": "Enter current password",
+  "samePasswordError": "The new password must be different from the current one.",
+  "passwordChangedMessage": "Your password has been changed.",
+  "notificationsTitle": "Notifications",
+  "notificationsSubtitle": "Choose which updates you want to receive on this device.",
+  "notifyBookingRequests": "Hotel booking requests",
+  "notifyBookingRequestsHint": "New bookings and guest inquiries",
+  "notifyRentalRequests": "Car rental requests",
+  "notifyRentalRequestsHint": "New rental requests and customer documents",
+  "notifyListingReviews": "Listing review updates",
+  "notifyListingReviewsHint": "When a hotel or car is approved or needs changes",
+  "notifyNews": "News & offers",
+  "notifyNewsHint": "Tips and updates from SB Relax Travel",
+  "aboutUsTitle": "About Us",
+  "aboutIntroTitle": "Your Trusted Partner in the Journey to Global Excellence",
+  "aboutIntroBody": "At SB Relax Travel, we combine deep expertise with exceptional service to provide comprehensive solutions in travel, company formation, and visa processing, with an unwavering commitment to quality and reliability.",
+  "aboutMissionTitle": "Our Mission",
+  "aboutMissionBody": "To deliver exceptional travel and company formation services that exceed our clients' expectations by simplifying complex procedures and providing continuous professional support ensuring their success and peace of mind at every step.",
+  "aboutVisionTitle": "Our Vision",
+  "aboutVisionBody": "To be the premier, globally trusted destination for individuals and businesses seeking reliable travel and investment solutions, and to set new standards of excellence in delivering tourism and commercial services.",
+  "aboutWhyTitle": "Why Choose Us?",
+  "aboutWhyBody": "We stand out by providing comprehensive services built on strong pillars that guarantee an unparalleled experience.",
+  "aboutTrustTitle": "Trust & Reliability",
+  "aboutTrustBody": "We adhere to the highest standards of transparency and integrity in all our dealings to ensure your rights and data security.",
+  "aboutExperienceTitle": "Extensive Experience",
+  "aboutExperienceBody": "A team of seasoned experts in processing tourism transactions and company formation to ensure swift execution.",
+  "aboutExcellenceTitle": "Excellence in Service",
+  "aboutExcellenceBody": "We are dedicated to delivering supreme quality and attention to the finest details to fulfill your needs with utmost professionalism.",
+  "aboutNetworkTitle": "Global Network",
+  "aboutNetworkBody": "Strong relationships and strategic partnerships in top global destinations to provide you with premium investment and tourism options.",
+  "supportTitle": "Support",
+  "getInTouchTitle": "Get in Touch",
+  "getInTouchSubtitle": "We're Here to Help You 24/7",
+  "callUsLabel": "Call Us",
+  "emailUsLabel": "Email Us",
+  "websiteLabel": "Website",
+  "workingHoursLabel": "Working Hours",
+  "workingHoursWeekdays": "Monday - Saturday: 08:00 AM - 08:00 PM",
+  "workingHoursSunday": "Sunday: 09:00 AM - 05:00 PM",
+  "ourOfficesTitle": "Our Offices",
+  "countryOman": "Oman",
+  "countryRwanda": "Rwanda",
+  "countryBurundi": "Burundi",
+  "omanOffice": "Oman Office",
+  "rwandaOffice": "Rwanda Office",
+  "burundiOffice": "Burundi Office",
+  "omanOfficeAddress": "Muscat, Sultanate of Oman",
+  "rwandaOfficeAddress": "Kigali, Rwanda",
+  "burundiOfficeAddress": "Bujumbura, Burundi",
+  "contactUsTitle": "Contact Us",
+  "contactUsSubtitle": "Pick how you'd like to reach our team.",
+  "callAction": "Call",
+  "whatsAppAction": "WhatsApp",
+  "termsTitle": "Terms & Privacy",
+  "termsUpdated": "Last updated: {date}",
+  "@termsUpdated": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "termsUseTitle": "Using the seller app",
+  "termsUseBody": "The app is for registered partners who list hotels and rental cars with SB Relax Travel. You are responsible for keeping your listings, prices and availability accurate, and for answering booking and rental requests on time.",
+  "termsListingsTitle": "Listings and reviews",
+  "termsListingsBody": "Every new listing or change is reviewed by our team before it goes live. We may ask for more documents, or decline a listing that does not meet our standards.",
+  "termsDataTitle": "Your data",
+  "termsDataBody": "We use your account details and documents only to verify your business, process bookings and contact you. Customer details shared with you must be used only for the related booking.",
+  "termsContactTitle": "Questions",
+  "termsContactBody": "For any question about these terms or your data, contact us at {email}.",
+  "@termsContactBody": {
+    "placeholders": {
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "sendMessageTitle": "Send Us a Message",
+  "contactSupportTitle": "24/7 Support",
+  "contactSupportBody": "We're always here for you",
+  "contactQuickTitle": "Quick Response",
+  "contactQuickBody": "We reply as soon as possible",
+  "contactTrustTitle": "Trusted & Secure",
+  "contactTrustBody": "Your satisfaction is our priority",
+  "yourNameLabel": "Your Name",
+  "yourNameHint": "Enter your name",
+  "yourEmailLabel": "Your Email",
+  "yourEmailHint": "Enter your email",
+  "yourPhoneLabel": "Your Phone Number",
+  "yourPhoneHint": "Enter your phone number",
+  "subjectLabel": "Subject",
+  "subjectHint": "Subject",
+  "yourMessageLabel": "Your Message",
+  "yourMessageHint": "Enter your message",
+  "sendButton": "Send",
+  "messageSentMessage": "Your message has been sent. We'll get back to you soon."
+}
