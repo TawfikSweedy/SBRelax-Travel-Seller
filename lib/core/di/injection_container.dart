@@ -2,6 +2,7 @@ import 'package:get_it/get_it.dart';
 import 'package:sb_relax_and_travel_seller/app/bloc/locale_cubit.dart';
 import 'package:sb_relax_and_travel_seller/core/network/api_endpoints.dart';
 import 'package:sb_relax_and_travel_seller/core/network/dio_client.dart';
+import 'package:sb_relax_and_travel_seller/core/network/target_country_scope.dart';
 import 'package:sb_relax_and_travel_seller/core/storage/local_storage_service.dart';
 import 'package:sb_relax_and_travel_seller/core/storage/secure_storage_service.dart';
 import 'package:sb_relax_and_travel_seller/features/auth/data/datasources/auth_remote_datasource.dart';
@@ -60,6 +61,12 @@ import 'package:sb_relax_and_travel_seller/features/manager_e_visas/domain/repos
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/domain/usecases/e_visa_usecases.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visa_review_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/data/datasources/flight_bookings_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/data/repositories/flight_bookings_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/domain/repositories/flight_bookings_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/domain/usecases/flight_bookings_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_booking_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_bookings_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/data/datasources/manager_home_remote_datasource.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/data/repositories/manager_home_repository_impl.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/domain/repositories/manager_home_repository.dart';
@@ -72,11 +79,35 @@ import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domai
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/agent_account_review_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listing_review_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/data/datasources/manager_messages_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/data/repositories/manager_messages_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/domain/repositories/manager_messages_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/domain/usecases/manager_messages_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/manager_messages_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/message_details_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/data/datasources/manager_modules_remote_datasource.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/data/repositories/manager_modules_repository_impl.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/domain/repositories/manager_modules_repository.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/domain/usecases/get_manager_modules_usecase.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/data/datasources/roles_permissions_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/data/repositories/roles_permissions_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/domain/repositories/roles_permissions_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/domain/usecases/roles_permissions_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_permissions_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_team_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/data/datasources/target_country_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/data/repositories/target_country_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/domain/repositories/target_country_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/domain/usecases/get_target_countries_usecase.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/bloc/target_country_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/data/datasources/tourist_trips_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/data/repositories/tourist_trips_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/domain/repositories/tourist_trips_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/domain/usecases/tourist_trips_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tour_inquiry_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_place_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_trips_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/data/datasources/profile_remote_datasource.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/data/repositories/profile_repository_impl.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/domain/repositories/profile_repository.dart';
@@ -105,11 +136,13 @@ Future<void> initDependencies({
     ..registerLazySingleton<ISecureStorageService>(
       SecureStorageServiceImpl.new,
     )
+    ..registerLazySingleton<TargetCountryScope>(TargetCountryScope.new)
     ..registerLazySingleton<DioClient>(
       () => DioClient(
         baseUrl: apiBaseUrl,
         secureStorageService: sl(),
         localStorageService: sl(),
+        targetCountryScope: sl(),
       ),
     )
     ..registerFactory<LocaleCubit>(
@@ -257,6 +290,157 @@ Future<void> initDependencies({
         saveStatus: sl(),
         sendAttachment: sl(),
       ),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Target Country
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<TargetCountryRemoteDataSource>(
+      () => TargetCountryRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<TargetCountryRepository>(
+      () => TargetCountryRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetTargetCountriesUseCase>(
+      () => GetTargetCountriesUseCase(sl()),
+    )
+    ..registerFactory<TargetCountryBloc>(
+      () => TargetCountryBloc(getCountries: sl(), scope: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Roles & Permissions
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<RolesPermissionsRemoteDataSource>(
+      () => RolesPermissionsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<RolesPermissionsRepository>(
+      () => RolesPermissionsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetAdminTeamUseCase>(
+      () => GetAdminTeamUseCase(sl()),
+    )
+    ..registerLazySingleton<GetAdminPermissionsUseCase>(
+      () => GetAdminPermissionsUseCase(sl()),
+    )
+    ..registerLazySingleton<UpdateAdminPermissionsUseCase>(
+      () => UpdateAdminPermissionsUseCase(sl()),
+    )
+    ..registerFactory<AdminTeamBloc>(
+      () => AdminTeamBloc(getTeam: sl()),
+    )
+    ..registerFactory<AdminPermissionsBloc>(
+      () => AdminPermissionsBloc(
+        getPermissions: sl(),
+        updatePermissions: sl(),
+      ),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Tourist Trips
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<TouristTripsRemoteDataSource>(
+      () => TouristTripsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<TouristTripsRepository>(
+      () => TouristTripsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetTouristPlacesUseCase>(
+      () => GetTouristPlacesUseCase(sl()),
+    )
+    ..registerLazySingleton<GetTouristPlaceUseCase>(
+      () => GetTouristPlaceUseCase(sl()),
+    )
+    ..registerLazySingleton<SetPlaceActiveUseCase>(
+      () => SetPlaceActiveUseCase(sl()),
+    )
+    ..registerLazySingleton<DeletePlaceUseCase>(
+      () => DeletePlaceUseCase(sl()),
+    )
+    ..registerLazySingleton<GetTourInquiriesUseCase>(
+      () => GetTourInquiriesUseCase(sl()),
+    )
+    ..registerLazySingleton<GetTourInquiryUseCase>(
+      () => GetTourInquiryUseCase(sl()),
+    )
+    ..registerLazySingleton<UpdateInquiryStatusUseCase>(
+      () => UpdateInquiryStatusUseCase(sl()),
+    )
+    ..registerLazySingleton<DeleteInquiryUseCase>(
+      () => DeleteInquiryUseCase(sl()),
+    )
+    ..registerFactory<TouristTripsBloc>(
+      () => TouristTripsBloc(
+        getPlaces: sl(),
+        getInquiries: sl(),
+        setPlaceActive: sl(),
+        deletePlace: sl(),
+        updateInquiryStatus: sl(),
+        deleteInquiry: sl(),
+      ),
+    )
+    ..registerFactory<TouristPlaceDetailsBloc>(
+      () => TouristPlaceDetailsBloc(getDetails: sl()),
+    )
+    ..registerFactory<TourInquiryDetailsBloc>(
+      () => TourInquiryDetailsBloc(getDetails: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Messages
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<ManagerMessagesRemoteDataSource>(
+      () => ManagerMessagesRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<ManagerMessagesRepository>(
+      () => ManagerMessagesRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetManagerMessagesUseCase>(
+      () => GetManagerMessagesUseCase(sl()),
+    )
+    ..registerLazySingleton<GetManagerMessageUseCase>(
+      () => GetManagerMessageUseCase(sl()),
+    )
+    ..registerLazySingleton<MarkMessageReadUseCase>(
+      () => MarkMessageReadUseCase(sl()),
+    )
+    ..registerFactory<ManagerMessagesBloc>(
+      () => ManagerMessagesBloc(getMessages: sl(), markRead: sl()),
+    )
+    ..registerFactory<MessageDetailsBloc>(
+      () => MessageDetailsBloc(getMessage: sl(), markRead: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Flight Bookings
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<FlightBookingsRemoteDataSource>(
+      () => FlightBookingsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<FlightBookingsRepository>(
+      () => FlightBookingsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetFlightBookingsUseCase>(
+      () => GetFlightBookingsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetFlightBookingUseCase>(
+      () => GetFlightBookingUseCase(sl()),
+    )
+    ..registerFactory<FlightBookingsBloc>(
+      () => FlightBookingsBloc(getBookings: sl()),
+    )
+    ..registerFactory<FlightBookingDetailsBloc>(
+      () => FlightBookingDetailsBloc(getBooking: sl()),
     )
     // -------------------------------------------------------------------------
     // Feature: Manager Car Listings

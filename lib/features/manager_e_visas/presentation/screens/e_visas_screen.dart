@@ -11,8 +11,8 @@ import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_state.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/widgets/e_visas_stats.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/app_back_button.dart';
-import 'package:sb_relax_and_travel_seller/shared/widgets/country_filter_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/filter_sort_button.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
@@ -67,11 +67,7 @@ class EVisasScreen extends StatelessWidget {
               physics: const AlwaysScrollableScrollPhysics(),
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 12.h, 16.w, 24.h),
               children: <Widget>[
-                CountryFilterPill(
-                  label: l10n.allCountries,
-                  // TODO(design): open the "Target Country" sheet.
-                  onTap: () {},
-                ),
+                const TargetCountryPill(),
                 SizedBox(height: 16.h),
                 EVisasStats(overview: overview),
                 SizedBox(height: 20.h),

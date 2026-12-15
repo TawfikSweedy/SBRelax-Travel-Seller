@@ -239,7 +239,7 @@ class CarDescriptionSection extends StatelessWidget {
             runSpacing: 6.h,
             children: <Widget>[
               for (final feature in details.features)
-                TagChip(label: feature, highlighted: true),
+                TagChip(label: feature, tone: TagChipTone.info),
             ],
           ),
       ],

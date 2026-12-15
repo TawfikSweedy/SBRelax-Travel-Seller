@@ -294,7 +294,7 @@ class HotelFacilitiesSection extends StatelessWidget {
           runSpacing: 6.h,
           children: <Widget>[
             for (final name in details.featuredFacilities)
-              TagChip(label: name, highlighted: true),
+              TagChip(label: name, tone: TagChipTone.info),
             for (final name in details.facilities) TagChip(label: name),
           ],
         ),

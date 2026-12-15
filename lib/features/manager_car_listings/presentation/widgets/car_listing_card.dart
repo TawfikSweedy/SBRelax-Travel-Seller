@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:sb_relax_and_travel_seller/core/constants/app_colors.dart';
 import 'package:sb_relax_and_travel_seller/core/extensions/context_extensions.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_car_listings/domain/entities/car_listing_entities.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/widgets/car_listings_formatters.dart';
+import 'package:sb_relax_and_travel_seller/shared/widgets/label_stacked_value_row.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/label_value_row.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/listing/listing_image.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/review_card_parts.dart';
@@ -40,10 +40,10 @@ class CarListingCard extends StatelessWidget {
           caption: c.reference,
           badge: CarStatusBadge(status: c.status),
         ),
-        _AgentRow(
+        LabelStackedValueRow(
           label: l10n.agentLabel,
-          company: c.agentCompany,
-          email: c.agentEmail,
+          value: c.agentCompany,
+          subValue: c.agentEmail,
         ),
         LabelValueRow(
           label: l10n.locationLabel,
@@ -61,54 +61,6 @@ class CarListingCard extends StatelessWidget {
           value: formatCarDate(context, c.submittedAt),
         ),
         ReviewCardMainButton(label: l10n.reviewButton, onPressed: onReview),
-      ],
-    );
-  }
-}
-
-/// Agent company over their email, which always reads left-to-right.
-class _AgentRow extends StatelessWidget {
-  const _AgentRow({
-    required this.label,
-    required this.company,
-    required this.email,
-  });
-
-  final String label;
-  final String company;
-  final String email;
-
-  @override
-  Widget build(BuildContext context) {
-    final valueStyle = TextStyle(
-      fontSize: 13.sp,
-      fontWeight: FontWeight.w600,
-      color: AppColors.textPrimary,
-      height: 1.2,
-    );
-
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Text(
-          label,
-          style: TextStyle(
-            fontSize: 12.sp,
-            color: AppColors.textSecondary,
-            height: 1.2,
-          ),
-        ),
-        SizedBox(width: 8.w),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: <Widget>[
-              Text(company, textAlign: TextAlign.end, style: valueStyle),
-              SizedBox(height: 2.h),
-              Text(email, textDirection: TextDirection.ltr, style: valueStyle),
-            ],
-          ),
-        ),
       ],
     );
   }

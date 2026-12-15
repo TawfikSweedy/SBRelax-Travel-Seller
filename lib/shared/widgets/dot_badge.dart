@@ -7,12 +7,14 @@ class DotBadge extends StatelessWidget {
     required this.label,
     required this.color,
     required this.background,
+    this.showDot = true,
     super.key,
   });
 
   final String label;
   final Color color;
   final Color background;
+  final bool showDot;
 
   @override
   Widget build(BuildContext context) {
@@ -25,12 +27,14 @@ class DotBadge extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: <Widget>[
-          Container(
-            width: 6.w,
-            height: 6.w,
-            decoration: BoxDecoration(color: color, shape: BoxShape.circle),
-          ),
-          SizedBox(width: 4.w),
+          if (showDot) ...<Widget>[
+            Container(
+              width: 6.w,
+              height: 6.w,
+              decoration: BoxDecoration(color: color, shape: BoxShape.circle),
+            ),
+            SizedBox(width: 4.w),
+          ],
           Text(
             label,
             style: TextStyle(

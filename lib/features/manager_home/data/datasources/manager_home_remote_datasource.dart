@@ -37,7 +37,7 @@ class ManagerHomeRemoteDataSourceImpl implements ManagerHomeRemoteDataSource {
 
   static const ManagerHomeOverviewModel _dummyOverview =
       ManagerHomeOverviewModel(
-    adminName: 'SB Manager',
+    adminName: 'Sara Khalil',
     pendingEVisas: 10,
     pendingCompanySetups: 82,
     todayProfitUsd: 420,

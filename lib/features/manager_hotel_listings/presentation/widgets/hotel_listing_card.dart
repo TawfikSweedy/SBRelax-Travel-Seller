@@ -5,6 +5,7 @@ import 'package:sb_relax_and_travel_seller/core/extensions/context_extensions.da
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domain/entities/hotel_listing_entities.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/widgets/hotel_listings_formatters.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/widgets/quick_action_button.dart';
+import 'package:sb_relax_and_travel_seller/shared/widgets/label_stacked_value_row.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/label_value_row.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/listing/listing_image.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/review_card_parts.dart';
@@ -53,10 +54,10 @@ class HotelListingCard extends StatelessWidget {
           label: l10n.locationLabel,
           value: '${h.city}, ${h.country}',
         ),
-        _OwnerContactRow(
+        LabelStackedValueRow(
           label: l10n.ownerContactLabel,
-          name: h.ownerName,
-          phone: h.ownerPhone,
+          value: h.ownerName,
+          subValue: h.ownerPhone,
         ),
         LabelValueRow(
           label: l10n.dailyPriceLabel,
@@ -96,54 +97,6 @@ class HotelListingCard extends StatelessWidget {
               onTap: onReject,
             ),
           ],
-        ),
-      ],
-    );
-  }
-}
-
-/// Owner name over their phone, which always reads left-to-right.
-class _OwnerContactRow extends StatelessWidget {
-  const _OwnerContactRow({
-    required this.label,
-    required this.name,
-    required this.phone,
-  });
-
-  final String label;
-  final String name;
-  final String phone;
-
-  @override
-  Widget build(BuildContext context) {
-    final valueStyle = TextStyle(
-      fontSize: 13.sp,
-      fontWeight: FontWeight.w600,
-      color: AppColors.textPrimary,
-      height: 1.2,
-    );
-
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: <Widget>[
-        Text(
-          label,
-          style: TextStyle(
-            fontSize: 12.sp,
-            color: AppColors.textSecondary,
-            height: 1.2,
-          ),
-        ),
-        SizedBox(width: 8.w),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.end,
-            children: <Widget>[
-              Text(name, textAlign: TextAlign.end, style: valueStyle),
-              SizedBox(height: 2.h),
-              Text(phone, textDirection: TextDirection.ltr, style: valueStyle),
-            ],
-          ),
         ),
       ],
     );

@@ -13,8 +13,8 @@ import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/prese
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/widgets/agent_accounts_tab.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/widgets/hotel_listings_tab.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/widgets/hotel_listings_tabs.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/app_back_button.dart';
-import 'package:sb_relax_and_travel_seller/shared/widgets/country_filter_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
 
@@ -93,13 +93,9 @@ class HotelListingsScreen extends StatelessWidget {
               physics: const AlwaysScrollableScrollPhysics(),
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 12.h, 16.w, 24.h),
               children: <Widget>[
-                Align(
+                const Align(
                   alignment: AlignmentDirectional.centerStart,
-                  child: CountryFilterPill(
-                    label: l10n.allCountries,
-                    // TODO(design): open the "Target Country" sheet.
-                    onTap: () {},
-                  ),
+                  child: TargetCountryPill(),
                 ),
                 SizedBox(height: 16.h),
                 HotelListingsTabs(

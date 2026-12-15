@@ -9,6 +9,10 @@ import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/wi
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/widgets/pending_tasks_card.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/widgets/profit_summary.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/widgets/recent_flight_bookings_card.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/bloc/target_country_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/bloc/target_country_state.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_sheet.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
 
@@ -43,11 +47,15 @@ class ManagerHomeScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: <Widget>[
-                  ManagerHeroHeader(
-                    adminName: overview.adminName,
-                    onRefresh: () => bloc.add(const RefreshManagerHome()),
-                    // TODO(design): open the "Target Country" sheet.
-                    onCountryTap: () {},
+                  BlocBuilder<TargetCountryBloc, TargetCountryState>(
+                    buildWhen: (previous, current) =>
+                        previous.selected != current.selected,
+                    builder: (context, country) => ManagerHeroHeader(
+                      adminName: overview.adminName,
+                      countryLabel: targetCountryLabel(context, country),
+                      onRefresh: () => bloc.add(const RefreshManagerHome()),
+                      onCountryTap: () => openTargetCountrySheet(context),
+                    ),
                   ),
                   Padding(
                     padding:

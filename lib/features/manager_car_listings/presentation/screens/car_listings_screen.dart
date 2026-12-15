@@ -12,8 +12,8 @@ import 'package:sb_relax_and_travel_seller/features/manager_car_listings/present
 import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/widgets/car_listing_card.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/widgets/car_listings_formatters.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/widgets/car_listings_header.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/app_back_button.dart';
-import 'package:sb_relax_and_travel_seller/shared/widgets/country_filter_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/listing/listing_search_field.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
@@ -89,13 +89,9 @@ class _CarListingsScreenState extends State<CarListingsScreen> {
               physics: const AlwaysScrollableScrollPhysics(),
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 12.h, 16.w, 24.h),
               children: <Widget>[
-                Align(
+                const Align(
                   alignment: AlignmentDirectional.centerStart,
-                  child: CountryFilterPill(
-                    label: l10n.allCountries,
-                    // TODO(design): open the "Target Country" sheet.
-                    onTap: () {},
-                  ),
+                  child: TargetCountryPill(),
                 ),
                 SizedBox(height: 16.h),
                 const CarListingsHeader(),

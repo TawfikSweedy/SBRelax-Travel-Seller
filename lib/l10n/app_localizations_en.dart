@@ -2781,4 +2781,639 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get insuranceExpiryShortLabel => 'Insurance expiry';
+
+  @override
+  String get statTotalBookings => 'Total Bookings';
+
+  @override
+  String get statIssuedTickets => 'Issued Tickets';
+
+  @override
+  String get statFlightRevenue => 'Flight Revenue';
+
+  @override
+  String get statCancellations => 'Cancellations';
+
+  @override
+  String get statActiveMarkups => 'Active Markups';
+
+  @override
+  String get activeFlightBookingsLogTitle => 'Active Flight Bookings Log';
+
+  @override
+  String get exportCsvButton => 'Export CSV';
+
+  @override
+  String get filterExpired => 'Expired';
+
+  @override
+  String get flightStatusCancelled => 'CANCELLED';
+
+  @override
+  String get customerLabel => 'Customer';
+
+  @override
+  String get eTicketNumberLabel => 'E-Ticket Number';
+
+  @override
+  String get flightAndRouteLabel => 'Flight & Route';
+
+  @override
+  String get paymentStatusLabel => 'Payment Status';
+
+  @override
+  String get notIssuedValue => 'Not issued';
+
+  @override
+  String get viewJourneyDetailsButton =>
+      'View Full Journey & Passenger Details';
+
+  @override
+  String get nothingToExportMessage => 'No bookings to export.';
+
+  @override
+  String pnrTicketLine(String pnr, String ticketId) {
+    return 'PNR: $pnr · Ticket ID: $ticketId';
+  }
+
+  @override
+  String get journeyDetailsTitle => 'JOURNEY DETAILS';
+
+  @override
+  String durationHoursMinutes(int hours, int minutes) {
+    return '${hours}h ${minutes}m';
+  }
+
+  @override
+  String get nonStopLabel => 'Non-stop';
+
+  @override
+  String stopsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count stops',
+      one: '1 stop',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String departFromAirport(String airport) {
+    return 'Depart from $airport';
+  }
+
+  @override
+  String arriveAtAirport(String airport) {
+    return 'Arrive at $airport';
+  }
+
+  @override
+  String flightDurationLine(String duration) {
+    return 'Flight duration: $duration';
+  }
+
+  @override
+  String get aircraftLabel => 'Aircraft';
+
+  @override
+  String get flightNumberLabel => 'Flight No.';
+
+  @override
+  String get cabinBaggageLabel => 'Cabin Baggage';
+
+  @override
+  String get checkedBaggageLabel => 'Checked Baggage';
+
+  @override
+  String get policiesConditionsTitle => 'POLICIES & CONDITIONS';
+
+  @override
+  String get flightChangePolicyLabel => 'Flight change policy';
+
+  @override
+  String get orderChangePolicyLabel => 'Order change policy';
+
+  @override
+  String get orderRefundPolicyLabel => 'Order refund policy';
+
+  @override
+  String get passengersTitle => 'PASSENGERS';
+
+  @override
+  String passengerAdult(int index) {
+    return 'Adult $index';
+  }
+
+  @override
+  String passengerChild(int index) {
+    return 'Child $index';
+  }
+
+  @override
+  String passengerInfant(int index) {
+    return 'Infant $index';
+  }
+
+  @override
+  String eTicketValue(String number) {
+    return 'E-Ticket: $number';
+  }
+
+  @override
+  String get dateOfBirthLabel => 'Date of birth';
+
+  @override
+  String get nationalityPassportLabel => 'Nationality / Passport';
+
+  @override
+  String get eMailLabel => 'E-mail';
+
+  @override
+  String get contactNumberLabel => 'Contact number';
+
+  @override
+  String get flightInformationTitle => 'Flight information';
+
+  @override
+  String flightSummaryLine(String airline, String origin, String destination,
+      String date, String time) {
+    return '$airline ($origin to $destination) on $date at $time';
+  }
+
+  @override
+  String get fareDescriptionHeader => 'DESCRIPTION';
+
+  @override
+  String priceCurrencyHeader(String currency) {
+    return 'PRICE ($currency)';
+  }
+
+  @override
+  String get baseFareLabel => 'Base Fare';
+
+  @override
+  String totalPaidLabel(String currency) {
+    return 'Total Paid ($currency)';
+  }
+
+  @override
+  String get closeWindowButton => 'Close Window';
+
+  @override
+  String get fareTaxesGdsFeesLabel => 'Fare taxes & GDS fees';
+
+  @override
+  String get incomingMessagesTitle => 'Incoming Messages';
+
+  @override
+  String totalMessagesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: 'Total: $count messages',
+      one: 'Total: 1 message',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get filterUnread => 'Unread';
+
+  @override
+  String get filterRead => 'Read';
+
+  @override
+  String get markReadButton => 'Mark Read';
+
+  @override
+  String get noMessagesText => 'No messages here.';
+
+  @override
+  String get incomingMessageDetailsTitle => 'Incoming Message Details';
+
+  @override
+  String get senderCaps => 'SENDER';
+
+  @override
+  String get emailCaps => 'EMAIL';
+
+  @override
+  String get phoneCaps => 'PHONE';
+
+  @override
+  String get sentDateCaps => 'SENT DATE';
+
+  @override
+  String get subjectCaps => 'SUBJECT';
+
+  @override
+  String get messageContentCaps => 'MESSAGE CONTENT';
+
+  @override
+  String messageDateTime(String date, String time) {
+    return '$date, $time';
+  }
+
+  @override
+  String get replyViaEmailButton => 'Reply via Email';
+
+  @override
+  String get touristPlacesTab => 'Tourist Places & Trips';
+
+  @override
+  String get webTourBookingsTab => 'Web Tour Bookings & Inquiries';
+
+  @override
+  String get touristPlacesSubtitle =>
+      'Manage tourist spots, activities & tickets';
+
+  @override
+  String get tourInquiriesSubtitle =>
+      'Review & process customer inquiries from website';
+
+  @override
+  String get statTotalPlaces => 'Total Places';
+
+  @override
+  String get statActiveCountries => 'Active Countries';
+
+  @override
+  String get statFeaturedSpots => 'Featured Spots';
+
+  @override
+  String get statFreeEntry => 'Free Entry';
+
+  @override
+  String get countryCategoriesTitle => 'Country Categories';
+
+  @override
+  String get countryCategoriesHint => 'Select a country to filter attractions';
+
+  @override
+  String allCountriesCount(int count) {
+    return 'All Countries $count';
+  }
+
+  @override
+  String countryWithCount(String country, int count) {
+    return '$country $count';
+  }
+
+  @override
+  String get allCategoriesChip => 'All Categories';
+
+  @override
+  String get categoryMainAttraction => 'Main Attraction';
+
+  @override
+  String get categoryHistorical => 'Historical & Heritage';
+
+  @override
+  String get categoryNature => 'Nature & Landscape';
+
+  @override
+  String get categoryMainAttractionTag => 'MAIN ATTRACTION';
+
+  @override
+  String get categoryHistoricalTag => 'HISTORICAL';
+
+  @override
+  String get categoryNatureTag => 'NATURE';
+
+  @override
+  String get placesDirectoryTitle => 'Tourist Places & Trips Directory';
+
+  @override
+  String placesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '($count places)',
+      one: '(1 place)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get featuredChip => '⭐ Featured';
+
+  @override
+  String get countryCityLabel => 'Country & City';
+
+  @override
+  String get placeCategoryLabel => 'Category';
+
+  @override
+  String get ticketPriceLabel => 'Ticket Price';
+
+  @override
+  String get visitingHoursLabel => 'Visiting Hours';
+
+  @override
+  String durationLine(String duration) {
+    return '⏱ $duration';
+  }
+
+  @override
+  String get freeEntryValue => 'Free';
+
+  @override
+  String get deletePlaceButton => 'Delete Place';
+
+  @override
+  String get deletePlaceTitle => 'Delete place?';
+
+  @override
+  String deletePlaceMessage(String name) {
+    return '$name will be removed from the directory.';
+  }
+
+  @override
+  String get statTotalRequests => 'Total Requests';
+
+  @override
+  String get statPendingReview => 'Pending Review';
+
+  @override
+  String get statCompletedTours => 'Completed Tours';
+
+  @override
+  String get statCancelledTours => 'Cancelled';
+
+  @override
+  String chipWithCount(String label, int count) {
+    return '$label ($count)';
+  }
+
+  @override
+  String inquirySourceLine(String source, String date) {
+    return '🌐 $source · $date';
+  }
+
+  @override
+  String get customerContactLabel => 'Customer & Contact';
+
+  @override
+  String get attractionLabel => 'Attraction';
+
+  @override
+  String get dateVisitorsLabel => 'Date & Visitors';
+
+  @override
+  String ticketsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count Tickets',
+      one: '1 Ticket',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String dateTicketsLine(String date, String tickets) {
+    return '$date · $tickets';
+  }
+
+  @override
+  String get selectedAddOnsLabel => 'Selected Add-ons';
+
+  @override
+  String get noAddOnsValue => 'No add-ons';
+
+  @override
+  String get totalAmountLabel => 'Total Amount';
+
+  @override
+  String addOnShort(String name, String price) {
+    return '$name ($price)';
+  }
+
+  @override
+  String addOnLong(String name, String price) {
+    return '$name +$price';
+  }
+
+  @override
+  String get deleteButton => 'Delete';
+
+  @override
+  String get deleteInquiryTitle => 'Delete inquiry?';
+
+  @override
+  String deleteInquiryMessage(String reference) {
+    return 'Inquiry $reference will be removed.';
+  }
+
+  @override
+  String get changeStatusTooltip => 'Change status';
+
+  @override
+  String get tourInquiryDetailsTitle => 'Tour Inquiry Details';
+
+  @override
+  String get customerInformationTitle => 'Customer Information:';
+
+  @override
+  String get nameColonLabel => 'Name:';
+
+  @override
+  String get submittedAtColonLabel => 'Submitted At:';
+
+  @override
+  String get destinationScheduleTitle => 'Destination & Schedule:';
+
+  @override
+  String get attractionColonLabel => 'Attraction:';
+
+  @override
+  String get countryCityColonLabel => 'Country & City:';
+
+  @override
+  String get departureDateColonLabel => 'Departure Date:';
+
+  @override
+  String get visitorsTicketsColonLabel => 'Visitors / Tickets:';
+
+  @override
+  String get extraServicesTitle => 'Selected Extra Services & Transport:';
+
+  @override
+  String get travellersIdentitiesTitle => 'Travellers & protected identities:';
+
+  @override
+  String travellerLine(int index, String name) {
+    return '$index. $name';
+  }
+
+  @override
+  String get travellerAdult => 'Adult';
+
+  @override
+  String get travellerChild => 'Child';
+
+  @override
+  String get travellerInfant => 'Infant';
+
+  @override
+  String travellerMeta(String type, String document) {
+    return '$type · $document';
+  }
+
+  @override
+  String get viewIdentityLink => 'View identity';
+
+  @override
+  String get identityUnavailableMessage => 'No identity document was uploaded.';
+
+  @override
+  String get totalEstimatedCostTitle => 'Total Estimated Cost:';
+
+  @override
+  String get customerNotesTitle => 'Customer Notes & Requests:';
+
+  @override
+  String get chatOnWhatsAppButton => 'Chat on WhatsApp';
+
+  @override
+  String get standardTicketPriceLabel => 'Standard Ticket Price';
+
+  @override
+  String perPersonSuffix(String currency) {
+    return '$currency / person';
+  }
+
+  @override
+  String get suggestedDurationLabel => 'Suggested Duration';
+
+  @override
+  String get bestTimeToVisitLabel => 'Best Time to Visit';
+
+  @override
+  String get aboutDestinationTitle => 'About this Destination';
+
+  @override
+  String get openInGoogleMapsButton => 'Open in Google Maps';
+
+  @override
+  String get amenitiesHighlightsTitle => 'Amenities & Highlights';
+
+  @override
+  String reviewsCountLabel(int count) {
+    return '($count reviews)';
+  }
+
+  @override
+  String get switchLanguageLabel => 'العربية';
+
+  @override
+  String get adminTeamTitle => 'Admin Team & Permissions';
+
+  @override
+  String get adminTeamSubtitle =>
+      'Manage dashboard admin accounts and their privileges';
+
+  @override
+  String get roleAdmin => 'Admin';
+
+  @override
+  String get roleUser => 'User';
+
+  @override
+  String get roleSuperAdminDescription =>
+      'Full access: manage admins, change roles, delete users, and access all modules.';
+
+  @override
+  String get roleAdminDescription =>
+      'Dashboard access: review bookings, visas, companies, messages. Cannot manage other admins.';
+
+  @override
+  String get roleUserDescription =>
+      'Regular site user. No dashboard privileges.';
+
+  @override
+  String get youBadge => 'You';
+
+  @override
+  String get roleLabel => 'Role';
+
+  @override
+  String get lastLoginLabel => 'Last Login';
+
+  @override
+  String get createdLabel => 'Created';
+
+  @override
+  String get permissionsAssignmentButton =>
+      'Permissions & Job Title Assignment';
+
+  @override
+  String get permissionsAssignmentTitle => 'Permissions & Job Title Assignment';
+
+  @override
+  String get noAdminsText => 'No admin accounts yet.';
+
+  @override
+  String adminNameWithEmail(String name, String email) {
+    return '$name ($email)';
+  }
+
+  @override
+  String get jobTitleLabel => 'Job Title / Function *';
+
+  @override
+  String get jobTitleHint => 'e.g. Visa Specialist';
+
+  @override
+  String get moduleAccessTitle => 'Page & Module Access Permissions';
+
+  @override
+  String get allowedCountriesTitle =>
+      'Allowed countries for enabled services *';
+
+  @override
+  String get allowedCountriesHint =>
+      'The server enforces this for listing, updates, and document verification.';
+
+  @override
+  String selectedCountLabel(int count) {
+    return '$count selected';
+  }
+
+  @override
+  String get selectAllButton => 'Select all';
+
+  @override
+  String get clearAllButton => 'Clear all';
+
+  @override
+  String get accessNone => 'No Access';
+
+  @override
+  String get accessWrite => 'Write & Reply';
+
+  @override
+  String get moduleDashboardAnalytics => 'Dashboard Analytics';
+
+  @override
+  String get moduleAuditLogs => 'Audit Logs';
+
+  @override
+  String get saveChangesButton => 'Save Changes';
+
+  @override
+  String get permissionsSavedMessage => 'Permissions saved.';
+
+  @override
+  String get jobTitleRequiredError => 'Enter a job title.';
+
+  @override
+  String get countriesRequiredError => 'Select at least one country.';
+
+  @override
+  String get targetCountryTitle => 'TARGET COUNTRY';
+
+  @override
+  String get applyFiltersFullButton => 'Apply filters';
 }

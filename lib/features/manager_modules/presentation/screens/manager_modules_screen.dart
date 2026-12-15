@@ -10,7 +10,7 @@ import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_state.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/widgets/module_card.dart';
-import 'package:sb_relax_and_travel_seller/shared/widgets/country_filter_pill.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
 
@@ -53,11 +53,7 @@ class ManagerModulesScreen extends StatelessWidget {
               physics: const AlwaysScrollableScrollPhysics(),
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 12.h, 16.w, 24.h),
               children: <Widget>[
-                CountryFilterPill(
-                  label: l10n.allCountries,
-                  // TODO(design): open the "Target Country" sheet.
-                  onTap: () {},
-                ),
+                const TargetCountryPill(),
                 SizedBox(height: 16.h),
                 _ModulesGrid(modules: state.modules),
               ],
@@ -77,15 +73,16 @@ void _openModule(BuildContext context, ManagerModuleType type) {
       context.pushNamed(AppRouter.managerBusinessSetupsRouteName);
     case ManagerModuleType.hotelListings:
       context.pushNamed(AppRouter.managerHotelListingsRouteName);
+    case ManagerModuleType.flightBookings:
+      context.pushNamed(AppRouter.managerFlightBookingsRouteName);
     case ManagerModuleType.carListings:
       context.pushNamed(AppRouter.managerCarListingsRouteName);
     case ManagerModuleType.messages:
       context.goNamed(AppRouter.managerMessagesRouteName);
+    case ManagerModuleType.touristTrips:
+      context.pushNamed(AppRouter.managerTouristTripsRouteName);
     // TODO(design): open the other modules' screens.
-    case ManagerModuleType.flightBookings ||
-          ManagerModuleType.touristTrips ||
-          ManagerModuleType.newsletter ||
-          ManagerModuleType.rolesPermissions:
+    case ManagerModuleType.newsletter || ManagerModuleType.rolesPermissions:
       break;
   }
 }

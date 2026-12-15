@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:intl/intl.dart' show Bidi;
 import 'package:sb_relax_and_travel_seller/core/constants/app_colors.dart';
 import 'package:sb_relax_and_travel_seller/core/extensions/context_extensions.dart';
 
@@ -59,8 +60,12 @@ class ReviewCardHeader extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: <Widget>[
+              // Names keep their own direction: "Peter K." stays as is in RTL.
               Text(
                 title,
+                textDirection: Bidi.detectRtlDirectionality(title)
+                    ? TextDirection.rtl
+                    : TextDirection.ltr,
                 maxLines: titleMaxLines,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
@@ -92,36 +97,63 @@ class ReviewCardHeader extends StatelessWidget {
 }
 
 /// Navy main button, 34px tall, filling the row next to quick actions.
+///
+/// [outlined] gives a white button with a navy border and text.
 class ReviewCardMainButton extends StatelessWidget {
   const ReviewCardMainButton({
     required this.label,
     required this.onPressed,
+    this.outlined = false,
     super.key,
   });
 
   final String label;
-  final VoidCallback onPressed;
+
+  /// `null` disables the button, e.g. while its action runs.
+  final VoidCallback? onPressed;
+  final bool outlined;
 
   @override
   Widget build(BuildContext context) {
+    final shape = RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(8.r),
+    );
+    final padding = EdgeInsetsDirectional.symmetric(horizontal: 16.w);
+    final text = Text(
+      label,
+      maxLines: 1,
+      overflow: TextOverflow.ellipsis,
+      style: TextStyle(
+        fontSize: 14.sp,
+        color: outlined ? AppColors.secondary : AppColors.white,
+      ),
+    );
+
     return SizedBox(
       height: 34.h,
-      child: ElevatedButton(
-        onPressed: onPressed,
-        style: ElevatedButton.styleFrom(
-          backgroundColor: AppColors.secondary,
-          foregroundColor: AppColors.white,
-          elevation: 0,
-          padding: EdgeInsetsDirectional.symmetric(horizontal: 16.w),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(8.r),
-          ),
-        ),
-        child: Text(
-          label,
-          style: TextStyle(fontSize: 14.sp, color: AppColors.white),
-        ),
-      ),
+      child: outlined
+          ? OutlinedButton(
+              onPressed: onPressed,
+              style: OutlinedButton.styleFrom(
+                backgroundColor: AppColors.white,
+                foregroundColor: AppColors.secondary,
+                side: const BorderSide(color: AppColors.secondary),
+                padding: padding,
+                shape: shape,
+              ),
+              child: text,
+            )
+          : ElevatedButton(
+              onPressed: onPressed,
+              style: ElevatedButton.styleFrom(
+                backgroundColor: AppColors.secondary,
+                foregroundColor: AppColors.white,
+                elevation: 0,
+                padding: padding,
+                shape: shape,
+              ),
+              child: text,
+            ),
     );
   }
 }
@@ -163,15 +195,19 @@ class TitleCountRow extends StatelessWidget {
 }
 
 /// Centered gray "Nothing to review here." under an empty list.
+///
+/// [message] replaces the default text.
 class NothingToReviewText extends StatelessWidget {
-  const NothingToReviewText({super.key});
+  const NothingToReviewText({this.message, super.key});
+
+  final String? message;
 
   @override
   Widget build(BuildContext context) {
     return Padding(
       padding: EdgeInsetsDirectional.only(top: 32.h),
       child: Text(
-        context.l10n.nothingToReview,
+        message ?? context.l10n.nothingToReview,
         textAlign: TextAlign.center,
         style: TextStyle(fontSize: 13.sp, color: AppColors.textSecondary),
       ),

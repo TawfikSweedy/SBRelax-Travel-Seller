@@ -54,6 +54,23 @@ class ApiEndpoints {
   static String managerAgentAccount(String id) => '/admin/agent-accounts/$id';
   static String managerAgentAccountDecision(String id) =>
       '/admin/agent-accounts/$id/decision';
+  static const String managerTouristPlaces = '/admin/tourist-places';
+  static String managerTouristPlace(String id) => '/admin/tourist-places/$id';
+  static String managerTouristPlaceStatus(String id) =>
+      '/admin/tourist-places/$id/status';
+  static const String managerTourInquiries = '/admin/tour-inquiries';
+  static String managerTourInquiry(String id) => '/admin/tour-inquiries/$id';
+  static String managerTourInquiryStatus(String id) =>
+      '/admin/tour-inquiries/$id/status';
+  static const String managerMessages = '/admin/messages';
+  static String managerMessage(String id) => '/admin/messages/$id';
+  static String managerMessageRead(String id) => '/admin/messages/$id/read';
+  static const String managerCountries = '/admin/countries';
+  static const String managerAdminTeam = '/admin/team';
+  static String managerAdminPermissions(String id) =>
+      '/admin/team/$id/permissions';
+  static const String managerFlightBookings = '/admin/flight-bookings';
+  static String managerFlightBooking(String id) => '/admin/flight-bookings/$id';
   static const String managerCarListings = '/admin/car-listings';
   static String managerCarListing(String id) => '/admin/car-listings/$id';
   static String managerCarListingDecision(String id) =>

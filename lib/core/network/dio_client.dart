@@ -4,6 +4,7 @@ import 'package:sb_relax_and_travel_seller/core/error/exceptions.dart';
 import 'package:sb_relax_and_travel_seller/core/network/auth_interceptor.dart';
 import 'package:sb_relax_and_travel_seller/core/network/error_interceptor.dart';
 import 'package:sb_relax_and_travel_seller/core/network/language_interceptor.dart';
+import 'package:sb_relax_and_travel_seller/core/network/target_country_scope.dart';
 import 'package:sb_relax_and_travel_seller/core/observability/talker_service.dart';
 import 'package:sb_relax_and_travel_seller/core/storage/local_storage_service.dart';
 import 'package:sb_relax_and_travel_seller/core/storage/secure_storage_service.dart';
@@ -14,6 +15,7 @@ class DioClient {
     required String baseUrl,
     required ISecureStorageService secureStorageService,
     required ILocalStorageService localStorageService,
+    TargetCountryScope? targetCountryScope,
   }) {
     final initialLanguage =
         localStorageService.getString(AppConstants.localeKey) ??
@@ -40,6 +42,8 @@ class DioClient {
         localStorageService: localStorageService,
         plainClient: plainClient,
       ),
+      if (targetCountryScope != null)
+        TargetCountryInterceptor(scope: targetCountryScope),
       ErrorInterceptor(),
       TalkerDioLogger(
         talker: TalkerService.instance,

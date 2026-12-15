@@ -10,8 +10,8 @@ import 'package:sb_relax_and_travel_seller/features/manager_approvals/presentati
 import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_state.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/app_back_button.dart';
-import 'package:sb_relax_and_travel_seller/shared/widgets/country_filter_pill.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/error_view.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/filter_sort_button.dart';
 import 'package:sb_relax_and_travel_seller/shared/widgets/loading_view.dart';
@@ -67,11 +67,7 @@ class BusinessSetupsScreen extends StatelessWidget {
               physics: const AlwaysScrollableScrollPhysics(),
               padding: EdgeInsetsDirectional.fromSTEB(16.w, 12.h, 16.w, 24.h),
               children: <Widget>[
-                CountryFilterPill(
-                  label: l10n.allCountries,
-                  // TODO(design): open the "Target Country" sheet.
-                  onTap: () {},
-                ),
+                const TargetCountryPill(),
                 SizedBox(height: 16.h),
                 Text(
                   l10n.activeBusinessSetupRequests,

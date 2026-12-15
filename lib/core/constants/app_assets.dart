@@ -239,6 +239,7 @@ class AssetPaths {
   static const String managerDown12 = 'assets/icons/manager/down_12.svg';
   static const String managerArrow12 = 'assets/icons/manager/arrow_12.svg';
   static const String managerCheck16 = 'assets/icons/manager/check_16.svg';
+  static const String managerShield23 = 'assets/icons/manager/shield_23.svg';
   static const String managerX16 = 'assets/icons/manager/x_16.svg';
   static const String managerMsg16 = 'assets/icons/manager/msg_16.svg';
   static const String managerDoc13 = 'assets/icons/manager/doc_13.svg';

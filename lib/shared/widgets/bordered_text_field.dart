@@ -13,6 +13,7 @@ class BorderedTextField extends StatelessWidget {
     this.label,
     this.hint,
     this.textInputAction,
+    this.readOnly = false,
     super.key,
   });
 
@@ -29,6 +30,9 @@ class BorderedTextField extends StatelessWidget {
   final String? hint;
   final TextInputAction? textInputAction;
 
+  /// Shows the text without letting it be edited.
+  final bool readOnly;
+
   @override
   Widget build(BuildContext context) {
     final multiline = height > 40;
@@ -43,6 +47,7 @@ class BorderedTextField extends StatelessWidget {
       child: TextField(
         controller: controller,
         onChanged: onChanged,
+        readOnly: readOnly,
         expands: multiline,
         maxLines: multiline ? null : 1,
         keyboardType: multiline ? TextInputType.multiline : TextInputType.text,

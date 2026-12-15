@@ -5023,6 +5023,1075 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Insurance expiry'**
   String get insuranceExpiryShortLabel;
+
+  /// No description provided for @statTotalBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Bookings'**
+  String get statTotalBookings;
+
+  /// No description provided for @statIssuedTickets.
+  ///
+  /// In en, this message translates to:
+  /// **'Issued Tickets'**
+  String get statIssuedTickets;
+
+  /// No description provided for @statFlightRevenue.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight Revenue'**
+  String get statFlightRevenue;
+
+  /// No description provided for @statCancellations.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancellations'**
+  String get statCancellations;
+
+  /// No description provided for @statActiveMarkups.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Markups'**
+  String get statActiveMarkups;
+
+  /// No description provided for @activeFlightBookingsLogTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Flight Bookings Log'**
+  String get activeFlightBookingsLogTitle;
+
+  /// No description provided for @exportCsvButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Export CSV'**
+  String get exportCsvButton;
+
+  /// No description provided for @filterExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get filterExpired;
+
+  /// No description provided for @flightStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'CANCELLED'**
+  String get flightStatusCancelled;
+
+  /// No description provided for @customerLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer'**
+  String get customerLabel;
+
+  /// No description provided for @eTicketNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Ticket Number'**
+  String get eTicketNumberLabel;
+
+  /// No description provided for @flightAndRouteLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight & Route'**
+  String get flightAndRouteLabel;
+
+  /// No description provided for @paymentStatusLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment Status'**
+  String get paymentStatusLabel;
+
+  /// No description provided for @notIssuedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Not issued'**
+  String get notIssuedValue;
+
+  /// No description provided for @viewJourneyDetailsButton.
+  ///
+  /// In en, this message translates to:
+  /// **'View Full Journey & Passenger Details'**
+  String get viewJourneyDetailsButton;
+
+  /// No description provided for @nothingToExportMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No bookings to export.'**
+  String get nothingToExportMessage;
+
+  /// No description provided for @pnrTicketLine.
+  ///
+  /// In en, this message translates to:
+  /// **'PNR: {pnr} · Ticket ID: {ticketId}'**
+  String pnrTicketLine(String pnr, String ticketId);
+
+  /// No description provided for @journeyDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'JOURNEY DETAILS'**
+  String get journeyDetailsTitle;
+
+  /// No description provided for @durationHoursMinutes.
+  ///
+  /// In en, this message translates to:
+  /// **'{hours}h {minutes}m'**
+  String durationHoursMinutes(int hours, int minutes);
+
+  /// No description provided for @nonStopLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Non-stop'**
+  String get nonStopLabel;
+
+  /// No description provided for @stopsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 stop} other{{count} stops}}'**
+  String stopsCount(int count);
+
+  /// No description provided for @departFromAirport.
+  ///
+  /// In en, this message translates to:
+  /// **'Depart from {airport}'**
+  String departFromAirport(String airport);
+
+  /// No description provided for @arriveAtAirport.
+  ///
+  /// In en, this message translates to:
+  /// **'Arrive at {airport}'**
+  String arriveAtAirport(String airport);
+
+  /// No description provided for @flightDurationLine.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight duration: {duration}'**
+  String flightDurationLine(String duration);
+
+  /// No description provided for @aircraftLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Aircraft'**
+  String get aircraftLabel;
+
+  /// No description provided for @flightNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight No.'**
+  String get flightNumberLabel;
+
+  /// No description provided for @cabinBaggageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Cabin Baggage'**
+  String get cabinBaggageLabel;
+
+  /// No description provided for @checkedBaggageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Checked Baggage'**
+  String get checkedBaggageLabel;
+
+  /// No description provided for @policiesConditionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'POLICIES & CONDITIONS'**
+  String get policiesConditionsTitle;
+
+  /// No description provided for @flightChangePolicyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight change policy'**
+  String get flightChangePolicyLabel;
+
+  /// No description provided for @orderChangePolicyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Order change policy'**
+  String get orderChangePolicyLabel;
+
+  /// No description provided for @orderRefundPolicyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Order refund policy'**
+  String get orderRefundPolicyLabel;
+
+  /// No description provided for @passengersTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'PASSENGERS'**
+  String get passengersTitle;
+
+  /// No description provided for @passengerAdult.
+  ///
+  /// In en, this message translates to:
+  /// **'Adult {index}'**
+  String passengerAdult(int index);
+
+  /// No description provided for @passengerChild.
+  ///
+  /// In en, this message translates to:
+  /// **'Child {index}'**
+  String passengerChild(int index);
+
+  /// No description provided for @passengerInfant.
+  ///
+  /// In en, this message translates to:
+  /// **'Infant {index}'**
+  String passengerInfant(int index);
+
+  /// No description provided for @eTicketValue.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Ticket: {number}'**
+  String eTicketValue(String number);
+
+  /// No description provided for @dateOfBirthLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date of birth'**
+  String get dateOfBirthLabel;
+
+  /// No description provided for @nationalityPassportLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Nationality / Passport'**
+  String get nationalityPassportLabel;
+
+  /// No description provided for @eMailLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'E-mail'**
+  String get eMailLabel;
+
+  /// No description provided for @contactNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact number'**
+  String get contactNumberLabel;
+
+  /// No description provided for @flightInformationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight information'**
+  String get flightInformationTitle;
+
+  /// No description provided for @flightSummaryLine.
+  ///
+  /// In en, this message translates to:
+  /// **'{airline} ({origin} to {destination}) on {date} at {time}'**
+  String flightSummaryLine(String airline, String origin, String destination,
+      String date, String time);
+
+  /// No description provided for @fareDescriptionHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'DESCRIPTION'**
+  String get fareDescriptionHeader;
+
+  /// No description provided for @priceCurrencyHeader.
+  ///
+  /// In en, this message translates to:
+  /// **'PRICE ({currency})'**
+  String priceCurrencyHeader(String currency);
+
+  /// No description provided for @baseFareLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Base Fare'**
+  String get baseFareLabel;
+
+  /// No description provided for @totalPaidLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Paid ({currency})'**
+  String totalPaidLabel(String currency);
+
+  /// No description provided for @closeWindowButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Close Window'**
+  String get closeWindowButton;
+
+  /// No description provided for @fareTaxesGdsFeesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Fare taxes & GDS fees'**
+  String get fareTaxesGdsFeesLabel;
+
+  /// No description provided for @incomingMessagesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Incoming Messages'**
+  String get incomingMessagesTitle;
+
+  /// No description provided for @totalMessagesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{Total: 1 message} other{Total: {count} messages}}'**
+  String totalMessagesCount(int count);
+
+  /// No description provided for @filterUnread.
+  ///
+  /// In en, this message translates to:
+  /// **'Unread'**
+  String get filterUnread;
+
+  /// No description provided for @filterRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get filterRead;
+
+  /// No description provided for @markReadButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark Read'**
+  String get markReadButton;
+
+  /// No description provided for @noMessagesText.
+  ///
+  /// In en, this message translates to:
+  /// **'No messages here.'**
+  String get noMessagesText;
+
+  /// No description provided for @incomingMessageDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Incoming Message Details'**
+  String get incomingMessageDetailsTitle;
+
+  /// No description provided for @senderCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SENDER'**
+  String get senderCaps;
+
+  /// No description provided for @emailCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'EMAIL'**
+  String get emailCaps;
+
+  /// No description provided for @phoneCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'PHONE'**
+  String get phoneCaps;
+
+  /// No description provided for @sentDateCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SENT DATE'**
+  String get sentDateCaps;
+
+  /// No description provided for @subjectCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SUBJECT'**
+  String get subjectCaps;
+
+  /// No description provided for @messageContentCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'MESSAGE CONTENT'**
+  String get messageContentCaps;
+
+  /// No description provided for @messageDateTime.
+  ///
+  /// In en, this message translates to:
+  /// **'{date}, {time}'**
+  String messageDateTime(String date, String time);
+
+  /// No description provided for @replyViaEmailButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Reply via Email'**
+  String get replyViaEmailButton;
+
+  /// No description provided for @touristPlacesTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Tourist Places & Trips'**
+  String get touristPlacesTab;
+
+  /// No description provided for @webTourBookingsTab.
+  ///
+  /// In en, this message translates to:
+  /// **'Web Tour Bookings & Inquiries'**
+  String get webTourBookingsTab;
+
+  /// No description provided for @touristPlacesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage tourist spots, activities & tickets'**
+  String get touristPlacesSubtitle;
+
+  /// No description provided for @tourInquiriesSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review & process customer inquiries from website'**
+  String get tourInquiriesSubtitle;
+
+  /// No description provided for @statTotalPlaces.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Places'**
+  String get statTotalPlaces;
+
+  /// No description provided for @statActiveCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Countries'**
+  String get statActiveCountries;
+
+  /// No description provided for @statFeaturedSpots.
+  ///
+  /// In en, this message translates to:
+  /// **'Featured Spots'**
+  String get statFeaturedSpots;
+
+  /// No description provided for @statFreeEntry.
+  ///
+  /// In en, this message translates to:
+  /// **'Free Entry'**
+  String get statFreeEntry;
+
+  /// No description provided for @countryCategoriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Country Categories'**
+  String get countryCategoriesTitle;
+
+  /// No description provided for @countryCategoriesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Select a country to filter attractions'**
+  String get countryCategoriesHint;
+
+  /// No description provided for @allCountriesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'All Countries {count}'**
+  String allCountriesCount(int count);
+
+  /// No description provided for @countryWithCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{country} {count}'**
+  String countryWithCount(String country, int count);
+
+  /// No description provided for @allCategoriesChip.
+  ///
+  /// In en, this message translates to:
+  /// **'All Categories'**
+  String get allCategoriesChip;
+
+  /// No description provided for @categoryMainAttraction.
+  ///
+  /// In en, this message translates to:
+  /// **'Main Attraction'**
+  String get categoryMainAttraction;
+
+  /// No description provided for @categoryHistorical.
+  ///
+  /// In en, this message translates to:
+  /// **'Historical & Heritage'**
+  String get categoryHistorical;
+
+  /// No description provided for @categoryNature.
+  ///
+  /// In en, this message translates to:
+  /// **'Nature & Landscape'**
+  String get categoryNature;
+
+  /// No description provided for @categoryMainAttractionTag.
+  ///
+  /// In en, this message translates to:
+  /// **'MAIN ATTRACTION'**
+  String get categoryMainAttractionTag;
+
+  /// No description provided for @categoryHistoricalTag.
+  ///
+  /// In en, this message translates to:
+  /// **'HISTORICAL'**
+  String get categoryHistoricalTag;
+
+  /// No description provided for @categoryNatureTag.
+  ///
+  /// In en, this message translates to:
+  /// **'NATURE'**
+  String get categoryNatureTag;
+
+  /// No description provided for @placesDirectoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tourist Places & Trips Directory'**
+  String get placesDirectoryTitle;
+
+  /// No description provided for @placesCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{(1 place)} other{({count} places)}}'**
+  String placesCount(int count);
+
+  /// No description provided for @featuredChip.
+  ///
+  /// In en, this message translates to:
+  /// **'⭐ Featured'**
+  String get featuredChip;
+
+  /// No description provided for @countryCityLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Country & City'**
+  String get countryCityLabel;
+
+  /// No description provided for @placeCategoryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Category'**
+  String get placeCategoryLabel;
+
+  /// No description provided for @ticketPriceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Ticket Price'**
+  String get ticketPriceLabel;
+
+  /// No description provided for @visitingHoursLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Visiting Hours'**
+  String get visitingHoursLabel;
+
+  /// No description provided for @durationLine.
+  ///
+  /// In en, this message translates to:
+  /// **'⏱ {duration}'**
+  String durationLine(String duration);
+
+  /// No description provided for @freeEntryValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Free'**
+  String get freeEntryValue;
+
+  /// No description provided for @deletePlaceButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete Place'**
+  String get deletePlaceButton;
+
+  /// No description provided for @deletePlaceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete place?'**
+  String get deletePlaceTitle;
+
+  /// No description provided for @deletePlaceMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} will be removed from the directory.'**
+  String deletePlaceMessage(String name);
+
+  /// No description provided for @statTotalRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Requests'**
+  String get statTotalRequests;
+
+  /// No description provided for @statPendingReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Review'**
+  String get statPendingReview;
+
+  /// No description provided for @statCompletedTours.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed Tours'**
+  String get statCompletedTours;
+
+  /// No description provided for @statCancelledTours.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get statCancelledTours;
+
+  /// No description provided for @chipWithCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{label} ({count})'**
+  String chipWithCount(String label, int count);
+
+  /// No description provided for @inquirySourceLine.
+  ///
+  /// In en, this message translates to:
+  /// **'🌐 {source} · {date}'**
+  String inquirySourceLine(String source, String date);
+
+  /// No description provided for @customerContactLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer & Contact'**
+  String get customerContactLabel;
+
+  /// No description provided for @attractionLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Attraction'**
+  String get attractionLabel;
+
+  /// No description provided for @dateVisitorsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date & Visitors'**
+  String get dateVisitorsLabel;
+
+  /// No description provided for @ticketsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 Ticket} other{{count} Tickets}}'**
+  String ticketsCount(int count);
+
+  /// No description provided for @dateTicketsLine.
+  ///
+  /// In en, this message translates to:
+  /// **'{date} · {tickets}'**
+  String dateTicketsLine(String date, String tickets);
+
+  /// No description provided for @selectedAddOnsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected Add-ons'**
+  String get selectedAddOnsLabel;
+
+  /// No description provided for @noAddOnsValue.
+  ///
+  /// In en, this message translates to:
+  /// **'No add-ons'**
+  String get noAddOnsValue;
+
+  /// No description provided for @totalAmountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Amount'**
+  String get totalAmountLabel;
+
+  /// No description provided for @addOnShort.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} ({price})'**
+  String addOnShort(String name, String price);
+
+  /// No description provided for @addOnLong.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} +{price}'**
+  String addOnLong(String name, String price);
+
+  /// No description provided for @deleteButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete'**
+  String get deleteButton;
+
+  /// No description provided for @deleteInquiryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Delete inquiry?'**
+  String get deleteInquiryTitle;
+
+  /// No description provided for @deleteInquiryMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Inquiry {reference} will be removed.'**
+  String deleteInquiryMessage(String reference);
+
+  /// No description provided for @changeStatusTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Change status'**
+  String get changeStatusTooltip;
+
+  /// No description provided for @tourInquiryDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Tour Inquiry Details'**
+  String get tourInquiryDetailsTitle;
+
+  /// No description provided for @customerInformationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Information:'**
+  String get customerInformationTitle;
+
+  /// No description provided for @nameColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Name:'**
+  String get nameColonLabel;
+
+  /// No description provided for @submittedAtColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted At:'**
+  String get submittedAtColonLabel;
+
+  /// No description provided for @destinationScheduleTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Destination & Schedule:'**
+  String get destinationScheduleTitle;
+
+  /// No description provided for @attractionColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Attraction:'**
+  String get attractionColonLabel;
+
+  /// No description provided for @countryCityColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Country & City:'**
+  String get countryCityColonLabel;
+
+  /// No description provided for @departureDateColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Departure Date:'**
+  String get departureDateColonLabel;
+
+  /// No description provided for @visitorsTicketsColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Visitors / Tickets:'**
+  String get visitorsTicketsColonLabel;
+
+  /// No description provided for @extraServicesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Selected Extra Services & Transport:'**
+  String get extraServicesTitle;
+
+  /// No description provided for @travellersIdentitiesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Travellers & protected identities:'**
+  String get travellersIdentitiesTitle;
+
+  /// No description provided for @travellerLine.
+  ///
+  /// In en, this message translates to:
+  /// **'{index}. {name}'**
+  String travellerLine(int index, String name);
+
+  /// No description provided for @travellerAdult.
+  ///
+  /// In en, this message translates to:
+  /// **'Adult'**
+  String get travellerAdult;
+
+  /// No description provided for @travellerChild.
+  ///
+  /// In en, this message translates to:
+  /// **'Child'**
+  String get travellerChild;
+
+  /// No description provided for @travellerInfant.
+  ///
+  /// In en, this message translates to:
+  /// **'Infant'**
+  String get travellerInfant;
+
+  /// No description provided for @travellerMeta.
+  ///
+  /// In en, this message translates to:
+  /// **'{type} · {document}'**
+  String travellerMeta(String type, String document);
+
+  /// No description provided for @viewIdentityLink.
+  ///
+  /// In en, this message translates to:
+  /// **'View identity'**
+  String get viewIdentityLink;
+
+  /// No description provided for @identityUnavailableMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'No identity document was uploaded.'**
+  String get identityUnavailableMessage;
+
+  /// No description provided for @totalEstimatedCostTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Estimated Cost:'**
+  String get totalEstimatedCostTitle;
+
+  /// No description provided for @customerNotesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer Notes & Requests:'**
+  String get customerNotesTitle;
+
+  /// No description provided for @chatOnWhatsAppButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat on WhatsApp'**
+  String get chatOnWhatsAppButton;
+
+  /// No description provided for @standardTicketPriceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Standard Ticket Price'**
+  String get standardTicketPriceLabel;
+
+  /// No description provided for @perPersonSuffix.
+  ///
+  /// In en, this message translates to:
+  /// **'{currency} / person'**
+  String perPersonSuffix(String currency);
+
+  /// No description provided for @suggestedDurationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested Duration'**
+  String get suggestedDurationLabel;
+
+  /// No description provided for @bestTimeToVisitLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Best Time to Visit'**
+  String get bestTimeToVisitLabel;
+
+  /// No description provided for @aboutDestinationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'About this Destination'**
+  String get aboutDestinationTitle;
+
+  /// No description provided for @openInGoogleMapsButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in Google Maps'**
+  String get openInGoogleMapsButton;
+
+  /// No description provided for @amenitiesHighlightsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Amenities & Highlights'**
+  String get amenitiesHighlightsTitle;
+
+  /// No description provided for @reviewsCountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'({count} reviews)'**
+  String reviewsCountLabel(int count);
+
+  /// No description provided for @switchLanguageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'العربية'**
+  String get switchLanguageLabel;
+
+  /// No description provided for @adminTeamTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Team & Permissions'**
+  String get adminTeamTitle;
+
+  /// No description provided for @adminTeamSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage dashboard admin accounts and their privileges'**
+  String get adminTeamSubtitle;
+
+  /// No description provided for @roleAdmin.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin'**
+  String get roleAdmin;
+
+  /// No description provided for @roleUser.
+  ///
+  /// In en, this message translates to:
+  /// **'User'**
+  String get roleUser;
+
+  /// No description provided for @roleSuperAdminDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Full access: manage admins, change roles, delete users, and access all modules.'**
+  String get roleSuperAdminDescription;
+
+  /// No description provided for @roleAdminDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard access: review bookings, visas, companies, messages. Cannot manage other admins.'**
+  String get roleAdminDescription;
+
+  /// No description provided for @roleUserDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Regular site user. No dashboard privileges.'**
+  String get roleUserDescription;
+
+  /// No description provided for @youBadge.
+  ///
+  /// In en, this message translates to:
+  /// **'You'**
+  String get youBadge;
+
+  /// No description provided for @roleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Role'**
+  String get roleLabel;
+
+  /// No description provided for @lastLoginLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Last Login'**
+  String get lastLoginLabel;
+
+  /// No description provided for @createdLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Created'**
+  String get createdLabel;
+
+  /// No description provided for @permissionsAssignmentButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Permissions & Job Title Assignment'**
+  String get permissionsAssignmentButton;
+
+  /// No description provided for @permissionsAssignmentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Permissions & Job Title Assignment'**
+  String get permissionsAssignmentTitle;
+
+  /// No description provided for @noAdminsText.
+  ///
+  /// In en, this message translates to:
+  /// **'No admin accounts yet.'**
+  String get noAdminsText;
+
+  /// No description provided for @adminNameWithEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} ({email})'**
+  String adminNameWithEmail(String name, String email);
+
+  /// No description provided for @jobTitleLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Job Title / Function *'**
+  String get jobTitleLabel;
+
+  /// No description provided for @jobTitleHint.
+  ///
+  /// In en, this message translates to:
+  /// **'e.g. Visa Specialist'**
+  String get jobTitleHint;
+
+  /// No description provided for @moduleAccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Page & Module Access Permissions'**
+  String get moduleAccessTitle;
+
+  /// No description provided for @allowedCountriesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed countries for enabled services *'**
+  String get allowedCountriesTitle;
+
+  /// No description provided for @allowedCountriesHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The server enforces this for listing, updates, and document verification.'**
+  String get allowedCountriesHint;
+
+  /// No description provided for @selectedCountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} selected'**
+  String selectedCountLabel(int count);
+
+  /// No description provided for @selectAllButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Select all'**
+  String get selectAllButton;
+
+  /// No description provided for @clearAllButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear all'**
+  String get clearAllButton;
+
+  /// No description provided for @accessNone.
+  ///
+  /// In en, this message translates to:
+  /// **'No Access'**
+  String get accessNone;
+
+  /// No description provided for @accessWrite.
+  ///
+  /// In en, this message translates to:
+  /// **'Write & Reply'**
+  String get accessWrite;
+
+  /// No description provided for @moduleDashboardAnalytics.
+  ///
+  /// In en, this message translates to:
+  /// **'Dashboard Analytics'**
+  String get moduleDashboardAnalytics;
+
+  /// No description provided for @moduleAuditLogs.
+  ///
+  /// In en, this message translates to:
+  /// **'Audit Logs'**
+  String get moduleAuditLogs;
+
+  /// No description provided for @saveChangesButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Changes'**
+  String get saveChangesButton;
+
+  /// No description provided for @permissionsSavedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Permissions saved.'**
+  String get permissionsSavedMessage;
+
+  /// No description provided for @jobTitleRequiredError.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a job title.'**
+  String get jobTitleRequiredError;
+
+  /// No description provided for @countriesRequiredError.
+  ///
+  /// In en, this message translates to:
+  /// **'Select at least one country.'**
+  String get countriesRequiredError;
+
+  /// No description provided for @targetCountryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'TARGET COUNTRY'**
+  String get targetCountryTitle;
+
+  /// No description provided for @applyFiltersFullButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply filters'**
+  String get applyFiltersFullButton;
 }
 
 class _AppLocalizationsDelegate

@@ -1246,5 +1246,462 @@
   "registrationExpiryShortLabel": "Registration expiry",
   "insuranceTypeShortLabel": "Insurance type",
   "insuranceCompanyShortLabel": "Insurance company",
-  "insuranceExpiryShortLabel": "Insurance expiry"
+  "insuranceExpiryShortLabel": "Insurance expiry",
+  "statTotalBookings": "Total Bookings",
+  "statIssuedTickets": "Issued Tickets",
+  "statFlightRevenue": "Flight Revenue",
+  "statCancellations": "Cancellations",
+  "statActiveMarkups": "Active Markups",
+  "activeFlightBookingsLogTitle": "Active Flight Bookings Log",
+  "exportCsvButton": "Export CSV",
+  "filterExpired": "Expired",
+  "flightStatusCancelled": "CANCELLED",
+  "customerLabel": "Customer",
+  "eTicketNumberLabel": "E-Ticket Number",
+  "flightAndRouteLabel": "Flight & Route",
+  "paymentStatusLabel": "Payment Status",
+  "notIssuedValue": "Not issued",
+  "viewJourneyDetailsButton": "View Full Journey & Passenger Details",
+  "nothingToExportMessage": "No bookings to export.",
+  "pnrTicketLine": "PNR: {pnr} · Ticket ID: {ticketId}",
+  "@pnrTicketLine": {
+    "placeholders": {
+      "pnr": {
+        "type": "String"
+      },
+      "ticketId": {
+        "type": "String"
+      }
+    }
+  },
+  "journeyDetailsTitle": "JOURNEY DETAILS",
+  "durationHoursMinutes": "{hours}h {minutes}m",
+  "@durationHoursMinutes": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      },
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "nonStopLabel": "Non-stop",
+  "stopsCount": "{count, plural, =1{1 stop} other{{count} stops}}",
+  "@stopsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "departFromAirport": "Depart from {airport}",
+  "@departFromAirport": {
+    "placeholders": {
+      "airport": {
+        "type": "String"
+      }
+    }
+  },
+  "arriveAtAirport": "Arrive at {airport}",
+  "@arriveAtAirport": {
+    "placeholders": {
+      "airport": {
+        "type": "String"
+      }
+    }
+  },
+  "flightDurationLine": "Flight duration: {duration}",
+  "@flightDurationLine": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "aircraftLabel": "Aircraft",
+  "flightNumberLabel": "Flight No.",
+  "cabinBaggageLabel": "Cabin Baggage",
+  "checkedBaggageLabel": "Checked Baggage",
+  "policiesConditionsTitle": "POLICIES & CONDITIONS",
+  "flightChangePolicyLabel": "Flight change policy",
+  "orderChangePolicyLabel": "Order change policy",
+  "orderRefundPolicyLabel": "Order refund policy",
+  "passengersTitle": "PASSENGERS",
+  "passengerAdult": "Adult {index}",
+  "@passengerAdult": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "passengerChild": "Child {index}",
+  "@passengerChild": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "passengerInfant": "Infant {index}",
+  "@passengerInfant": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      }
+    }
+  },
+  "eTicketValue": "E-Ticket: {number}",
+  "@eTicketValue": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "dateOfBirthLabel": "Date of birth",
+  "nationalityPassportLabel": "Nationality / Passport",
+  "eMailLabel": "E-mail",
+  "contactNumberLabel": "Contact number",
+  "flightInformationTitle": "Flight information",
+  "flightSummaryLine": "{airline} ({origin} to {destination}) on {date} at {time}",
+  "@flightSummaryLine": {
+    "placeholders": {
+      "airline": {
+        "type": "String"
+      },
+      "origin": {
+        "type": "String"
+      },
+      "destination": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "fareDescriptionHeader": "DESCRIPTION",
+  "priceCurrencyHeader": "PRICE ({currency})",
+  "@priceCurrencyHeader": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "baseFareLabel": "Base Fare",
+  "totalPaidLabel": "Total Paid ({currency})",
+  "@totalPaidLabel": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "closeWindowButton": "Close Window",
+  "fareTaxesGdsFeesLabel": "Fare taxes & GDS fees",
+  "incomingMessagesTitle": "Incoming Messages",
+  "totalMessagesCount": "{count, plural, =1{Total: 1 message} other{Total: {count} messages}}",
+  "@totalMessagesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "filterUnread": "Unread",
+  "filterRead": "Read",
+  "markReadButton": "Mark Read",
+  "noMessagesText": "No messages here.",
+  "incomingMessageDetailsTitle": "Incoming Message Details",
+  "senderCaps": "SENDER",
+  "emailCaps": "EMAIL",
+  "phoneCaps": "PHONE",
+  "sentDateCaps": "SENT DATE",
+  "subjectCaps": "SUBJECT",
+  "messageContentCaps": "MESSAGE CONTENT",
+  "messageDateTime": "{date}, {time}",
+  "@messageDateTime": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "replyViaEmailButton": "Reply via Email",
+  "touristPlacesTab": "Tourist Places & Trips",
+  "webTourBookingsTab": "Web Tour Bookings & Inquiries",
+  "touristPlacesSubtitle": "Manage tourist spots, activities & tickets",
+  "tourInquiriesSubtitle": "Review & process customer inquiries from website",
+  "statTotalPlaces": "Total Places",
+  "statActiveCountries": "Active Countries",
+  "statFeaturedSpots": "Featured Spots",
+  "statFreeEntry": "Free Entry",
+  "countryCategoriesTitle": "Country Categories",
+  "countryCategoriesHint": "Select a country to filter attractions",
+  "allCountriesCount": "All Countries {count}",
+  "@allCountriesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "countryWithCount": "{country} {count}",
+  "@countryWithCount": {
+    "placeholders": {
+      "country": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "allCategoriesChip": "All Categories",
+  "categoryMainAttraction": "Main Attraction",
+  "categoryHistorical": "Historical & Heritage",
+  "categoryNature": "Nature & Landscape",
+  "categoryMainAttractionTag": "MAIN ATTRACTION",
+  "categoryHistoricalTag": "HISTORICAL",
+  "categoryNatureTag": "NATURE",
+  "placesDirectoryTitle": "Tourist Places & Trips Directory",
+  "placesCount": "{count, plural, =1{(1 place)} other{({count} places)}}",
+  "@placesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "featuredChip": "⭐ Featured",
+  "countryCityLabel": "Country & City",
+  "placeCategoryLabel": "Category",
+  "ticketPriceLabel": "Ticket Price",
+  "visitingHoursLabel": "Visiting Hours",
+  "durationLine": "⏱ {duration}",
+  "@durationLine": {
+    "placeholders": {
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "freeEntryValue": "Free",
+  "deletePlaceButton": "Delete Place",
+  "deletePlaceTitle": "Delete place?",
+  "deletePlaceMessage": "{name} will be removed from the directory.",
+  "@deletePlaceMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "statTotalRequests": "Total Requests",
+  "statPendingReview": "Pending Review",
+  "statCompletedTours": "Completed Tours",
+  "statCancelledTours": "Cancelled",
+  "chipWithCount": "{label} ({count})",
+  "@chipWithCount": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "inquirySourceLine": "🌐 {source} · {date}",
+  "@inquirySourceLine": {
+    "placeholders": {
+      "source": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "customerContactLabel": "Customer & Contact",
+  "attractionLabel": "Attraction",
+  "dateVisitorsLabel": "Date & Visitors",
+  "ticketsCount": "{count, plural, =1{1 Ticket} other{{count} Tickets}}",
+  "@ticketsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dateTicketsLine": "{date} · {tickets}",
+  "@dateTicketsLine": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "tickets": {
+        "type": "String"
+      }
+    }
+  },
+  "selectedAddOnsLabel": "Selected Add-ons",
+  "noAddOnsValue": "No add-ons",
+  "totalAmountLabel": "Total Amount",
+  "addOnShort": "{name} ({price})",
+  "@addOnShort": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "addOnLong": "{name} +{price}",
+  "@addOnLong": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "deleteButton": "Delete",
+  "deleteInquiryTitle": "Delete inquiry?",
+  "deleteInquiryMessage": "Inquiry {reference} will be removed.",
+  "@deleteInquiryMessage": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "changeStatusTooltip": "Change status",
+  "tourInquiryDetailsTitle": "Tour Inquiry Details",
+  "customerInformationTitle": "Customer Information:",
+  "nameColonLabel": "Name:",
+  "submittedAtColonLabel": "Submitted At:",
+  "destinationScheduleTitle": "Destination & Schedule:",
+  "attractionColonLabel": "Attraction:",
+  "countryCityColonLabel": "Country & City:",
+  "departureDateColonLabel": "Departure Date:",
+  "visitorsTicketsColonLabel": "Visitors / Tickets:",
+  "extraServicesTitle": "Selected Extra Services & Transport:",
+  "travellersIdentitiesTitle": "Travellers & protected identities:",
+  "travellerLine": "{index}. {name}",
+  "@travellerLine": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "travellerAdult": "Adult",
+  "travellerChild": "Child",
+  "travellerInfant": "Infant",
+  "travellerMeta": "{type} · {document}",
+  "@travellerMeta": {
+    "placeholders": {
+      "type": {
+        "type": "String"
+      },
+      "document": {
+        "type": "String"
+      }
+    }
+  },
+  "viewIdentityLink": "View identity",
+  "identityUnavailableMessage": "No identity document was uploaded.",
+  "totalEstimatedCostTitle": "Total Estimated Cost:",
+  "customerNotesTitle": "Customer Notes & Requests:",
+  "chatOnWhatsAppButton": "Chat on WhatsApp",
+  "standardTicketPriceLabel": "Standard Ticket Price",
+  "perPersonSuffix": "{currency} / person",
+  "@perPersonSuffix": {
+    "placeholders": {
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "suggestedDurationLabel": "Suggested Duration",
+  "bestTimeToVisitLabel": "Best Time to Visit",
+  "aboutDestinationTitle": "About this Destination",
+  "openInGoogleMapsButton": "Open in Google Maps",
+  "amenitiesHighlightsTitle": "Amenities & Highlights",
+  "reviewsCountLabel": "({count} reviews)",
+  "@reviewsCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "switchLanguageLabel": "العربية",
+  "adminTeamTitle": "Admin Team & Permissions",
+  "adminTeamSubtitle": "Manage dashboard admin accounts and their privileges",
+  "roleAdmin": "Admin",
+  "roleUser": "User",
+  "roleSuperAdminDescription": "Full access: manage admins, change roles, delete users, and access all modules.",
+  "roleAdminDescription": "Dashboard access: review bookings, visas, companies, messages. Cannot manage other admins.",
+  "roleUserDescription": "Regular site user. No dashboard privileges.",
+  "youBadge": "You",
+  "roleLabel": "Role",
+  "lastLoginLabel": "Last Login",
+  "createdLabel": "Created",
+  "permissionsAssignmentButton": "Permissions & Job Title Assignment",
+  "permissionsAssignmentTitle": "Permissions & Job Title Assignment",
+  "noAdminsText": "No admin accounts yet.",
+  "adminNameWithEmail": "{name} ({email})",
+  "@adminNameWithEmail": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "jobTitleLabel": "Job Title / Function *",
+  "jobTitleHint": "e.g. Visa Specialist",
+  "moduleAccessTitle": "Page & Module Access Permissions",
+  "allowedCountriesTitle": "Allowed countries for enabled services *",
+  "allowedCountriesHint": "The server enforces this for listing, updates, and document verification.",
+  "selectedCountLabel": "{count} selected",
+  "@selectedCountLabel": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "selectAllButton": "Select all",
+  "clearAllButton": "Clear all",
+  "accessNone": "No Access",
+  "accessWrite": "Write & Reply",
+  "moduleDashboardAnalytics": "Dashboard Analytics",
+  "moduleAuditLogs": "Audit Logs",
+  "saveChangesButton": "Save Changes",
+  "permissionsSavedMessage": "Permissions saved.",
+  "jobTitleRequiredError": "Enter a job title.",
+  "countriesRequiredError": "Select at least one country.",
+  "targetCountryTitle": "TARGET COUNTRY",
+  "applyFiltersFullButton": "Apply filters"
 }

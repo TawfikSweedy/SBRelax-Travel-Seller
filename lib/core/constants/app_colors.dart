@@ -67,4 +67,14 @@ class AppColors {
   static const Color facilityHighlight = Color(0xFFE0F2FE);
   static const Color facilityHighlightBorder = Color(0xFF7DD3FC);
   static const Color facilityHighlightText = Color(0xFF0369A1);
+  static const Color featured = Color(0xFFE5A500);
+  static const Color amberLight = Color(0xFFFEF3C7);
+  static const Color amberBorder = Color(0xFFF5C46B);
+  static const Color amberText = Color(0xFFB45309);
+  static const Color mintLight = Color(0xFFDCFCE7);
+  static const Color mintBorder = Color(0xFF6EE7B7);
+  static const Color mintText = Color(0xFF047857);
+  static const Color toggleOnText = Color(0xFF15803D);
+  static const Color toggleOff = Color(0xFFC4C9D0);
+  static const Color slateTag = Color(0xFFF1F5F9);
 }

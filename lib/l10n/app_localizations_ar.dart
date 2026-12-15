@@ -2812,4 +2812,619 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get insuranceExpiryShortLabel => 'انتهاء التأمين';
+
+  @override
+  String get statTotalBookings => 'إجمالي الحجوزات';
+
+  @override
+  String get statIssuedTickets => 'التذاكر المصدرة';
+
+  @override
+  String get statFlightRevenue => 'إيرادات الطيران';
+
+  @override
+  String get statCancellations => 'الإلغاءات';
+
+  @override
+  String get statActiveMarkups => 'هوامش الربح النشطة';
+
+  @override
+  String get activeFlightBookingsLogTitle => 'سجل حجوزات الطيران النشطة';
+
+  @override
+  String get exportCsvButton => 'تصدير CSV';
+
+  @override
+  String get filterExpired => 'منتهي';
+
+  @override
+  String get flightStatusCancelled => 'ملغي';
+
+  @override
+  String get customerLabel => 'العميل';
+
+  @override
+  String get eTicketNumberLabel => 'رقم التذكرة الإلكترونية';
+
+  @override
+  String get flightAndRouteLabel => 'الرحلة والمسار';
+
+  @override
+  String get paymentStatusLabel => 'حالة الدفع';
+
+  @override
+  String get notIssuedValue => 'لم تصدر';
+
+  @override
+  String get viewJourneyDetailsButton => 'عرض تفاصيل الرحلة والمسافرين';
+
+  @override
+  String get nothingToExportMessage => 'لا توجد حجوزات للتصدير.';
+
+  @override
+  String pnrTicketLine(String pnr, String ticketId) {
+    return 'رقم الحجز: $pnr · رقم التذكرة: $ticketId';
+  }
+
+  @override
+  String get journeyDetailsTitle => 'تفاصيل الرحلة';
+
+  @override
+  String durationHoursMinutes(int hours, int minutes) {
+    return '$hoursس $minutesد';
+  }
+
+  @override
+  String get nonStopLabel => 'مباشرة';
+
+  @override
+  String stopsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count توقف',
+      few: '$count توقفات',
+      two: 'توقفان',
+      one: 'توقف واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String departFromAirport(String airport) {
+    return 'المغادرة من $airport';
+  }
+
+  @override
+  String arriveAtAirport(String airport) {
+    return 'الوصول إلى $airport';
+  }
+
+  @override
+  String flightDurationLine(String duration) {
+    return 'مدة الرحلة: $duration';
+  }
+
+  @override
+  String get aircraftLabel => 'الطائرة';
+
+  @override
+  String get flightNumberLabel => 'رقم الرحلة';
+
+  @override
+  String get cabinBaggageLabel => 'حقيبة المقصورة';
+
+  @override
+  String get checkedBaggageLabel => 'الأمتعة المسجلة';
+
+  @override
+  String get policiesConditionsTitle => 'السياسات والشروط';
+
+  @override
+  String get flightChangePolicyLabel => 'سياسة تغيير الرحلة';
+
+  @override
+  String get orderChangePolicyLabel => 'سياسة تعديل الطلب';
+
+  @override
+  String get orderRefundPolicyLabel => 'سياسة استرداد الطلب';
+
+  @override
+  String get passengersTitle => 'المسافرون';
+
+  @override
+  String passengerAdult(int index) {
+    return 'بالغ $index';
+  }
+
+  @override
+  String passengerChild(int index) {
+    return 'طفل $index';
+  }
+
+  @override
+  String passengerInfant(int index) {
+    return 'رضيع $index';
+  }
+
+  @override
+  String eTicketValue(String number) {
+    return 'التذكرة: $number';
+  }
+
+  @override
+  String get dateOfBirthLabel => 'تاريخ الميلاد';
+
+  @override
+  String get nationalityPassportLabel => 'الجنسية / الجواز';
+
+  @override
+  String get eMailLabel => 'البريد الإلكتروني';
+
+  @override
+  String get contactNumberLabel => 'رقم التواصل';
+
+  @override
+  String get flightInformationTitle => 'معلومات الرحلة';
+
+  @override
+  String flightSummaryLine(String airline, String origin, String destination,
+      String date, String time) {
+    return '$airline ($origin إلى $destination) يوم $date الساعة $time';
+  }
+
+  @override
+  String get fareDescriptionHeader => 'الوصف';
+
+  @override
+  String priceCurrencyHeader(String currency) {
+    return 'السعر ($currency)';
+  }
+
+  @override
+  String get baseFareLabel => 'السعر الأساسي';
+
+  @override
+  String totalPaidLabel(String currency) {
+    return 'الإجمالي المدفوع ($currency)';
+  }
+
+  @override
+  String get closeWindowButton => 'إغلاق';
+
+  @override
+  String get fareTaxesGdsFeesLabel => 'ضرائب ورسوم GDS';
+
+  @override
+  String get incomingMessagesTitle => 'الرسائل الواردة';
+
+  @override
+  String totalMessagesCount(int count) {
+    return 'الإجمالي: $count رسالة';
+  }
+
+  @override
+  String get filterUnread => 'غير مقروءة';
+
+  @override
+  String get filterRead => 'مقروءة';
+
+  @override
+  String get markReadButton => 'تحديد كمقروءة';
+
+  @override
+  String get noMessagesText => 'لا توجد رسائل هنا.';
+
+  @override
+  String get incomingMessageDetailsTitle => 'تفاصيل الرسالة الواردة';
+
+  @override
+  String get senderCaps => 'المرسل';
+
+  @override
+  String get emailCaps => 'البريد الإلكتروني';
+
+  @override
+  String get phoneCaps => 'الهاتف';
+
+  @override
+  String get sentDateCaps => 'تاريخ الإرسال';
+
+  @override
+  String get subjectCaps => 'الموضوع';
+
+  @override
+  String get messageContentCaps => 'نص الرسالة';
+
+  @override
+  String messageDateTime(String date, String time) {
+    return '$date، $time';
+  }
+
+  @override
+  String get replyViaEmailButton => 'الرد بالبريد';
+
+  @override
+  String get touristPlacesTab => 'الأماكن والرحلات السياحية';
+
+  @override
+  String get webTourBookingsTab => 'حجوزات واستفسارات الموقع';
+
+  @override
+  String get touristPlacesSubtitle =>
+      'إدارة الأماكن السياحية والأنشطة والتذاكر';
+
+  @override
+  String get tourInquiriesSubtitle =>
+      'مراجعة استفسارات العملاء من الموقع ومعالجتها';
+
+  @override
+  String get statTotalPlaces => 'إجمالي الأماكن';
+
+  @override
+  String get statActiveCountries => 'الدول النشطة';
+
+  @override
+  String get statFeaturedSpots => 'الأماكن المميزة';
+
+  @override
+  String get statFreeEntry => 'دخول مجاني';
+
+  @override
+  String get countryCategoriesTitle => 'تصنيف الدول';
+
+  @override
+  String get countryCategoriesHint => 'اختر دولة لتصفية المعالم';
+
+  @override
+  String allCountriesCount(int count) {
+    return 'كل الدول $count';
+  }
+
+  @override
+  String countryWithCount(String country, int count) {
+    return '$country $count';
+  }
+
+  @override
+  String get allCategoriesChip => 'كل الفئات';
+
+  @override
+  String get categoryMainAttraction => 'معلم رئيسي';
+
+  @override
+  String get categoryHistorical => 'تاريخي وتراثي';
+
+  @override
+  String get categoryNature => 'طبيعة ومناظر';
+
+  @override
+  String get categoryMainAttractionTag => 'معلم رئيسي';
+
+  @override
+  String get categoryHistoricalTag => 'تاريخي';
+
+  @override
+  String get categoryNatureTag => 'طبيعة';
+
+  @override
+  String get placesDirectoryTitle => 'دليل الأماكن والرحلات السياحية';
+
+  @override
+  String placesCount(int count) {
+    return '($count مكان)';
+  }
+
+  @override
+  String get featuredChip => '⭐ مميز';
+
+  @override
+  String get countryCityLabel => 'الدولة والمدينة';
+
+  @override
+  String get placeCategoryLabel => 'الفئة';
+
+  @override
+  String get ticketPriceLabel => 'سعر التذكرة';
+
+  @override
+  String get visitingHoursLabel => 'ساعات الزيارة';
+
+  @override
+  String durationLine(String duration) {
+    return '⏱ $duration';
+  }
+
+  @override
+  String get freeEntryValue => 'مجاني';
+
+  @override
+  String get deletePlaceButton => 'حذف المكان';
+
+  @override
+  String get deletePlaceTitle => 'حذف المكان؟';
+
+  @override
+  String deletePlaceMessage(String name) {
+    return 'سيتم حذف $name من الدليل.';
+  }
+
+  @override
+  String get statTotalRequests => 'إجمالي الطلبات';
+
+  @override
+  String get statPendingReview => 'بانتظار المراجعة';
+
+  @override
+  String get statCompletedTours => 'الرحلات المكتملة';
+
+  @override
+  String get statCancelledTours => 'الملغاة';
+
+  @override
+  String chipWithCount(String label, int count) {
+    return '$label ($count)';
+  }
+
+  @override
+  String inquirySourceLine(String source, String date) {
+    return '🌐 $source · $date';
+  }
+
+  @override
+  String get customerContactLabel => 'العميل والتواصل';
+
+  @override
+  String get attractionLabel => 'المعلم';
+
+  @override
+  String get dateVisitorsLabel => 'التاريخ والزوار';
+
+  @override
+  String ticketsCount(int count) {
+    return '$count تذكرة';
+  }
+
+  @override
+  String dateTicketsLine(String date, String tickets) {
+    return '$date · $tickets';
+  }
+
+  @override
+  String get selectedAddOnsLabel => 'الإضافات المختارة';
+
+  @override
+  String get noAddOnsValue => 'بدون إضافات';
+
+  @override
+  String get totalAmountLabel => 'المبلغ الإجمالي';
+
+  @override
+  String addOnShort(String name, String price) {
+    return '$name ($price)';
+  }
+
+  @override
+  String addOnLong(String name, String price) {
+    return '$name +$price';
+  }
+
+  @override
+  String get deleteButton => 'حذف';
+
+  @override
+  String get deleteInquiryTitle => 'حذف الاستفسار؟';
+
+  @override
+  String deleteInquiryMessage(String reference) {
+    return 'سيتم حذف الاستفسار $reference.';
+  }
+
+  @override
+  String get changeStatusTooltip => 'تغيير الحالة';
+
+  @override
+  String get tourInquiryDetailsTitle => 'تفاصيل استفسار الرحلة';
+
+  @override
+  String get customerInformationTitle => 'بيانات العميل:';
+
+  @override
+  String get nameColonLabel => 'الاسم:';
+
+  @override
+  String get submittedAtColonLabel => 'تاريخ الإرسال:';
+
+  @override
+  String get destinationScheduleTitle => 'الوجهة والموعد:';
+
+  @override
+  String get attractionColonLabel => 'المعلم:';
+
+  @override
+  String get countryCityColonLabel => 'الدولة والمدينة:';
+
+  @override
+  String get departureDateColonLabel => 'تاريخ الانطلاق:';
+
+  @override
+  String get visitorsTicketsColonLabel => 'الزوار / التذاكر:';
+
+  @override
+  String get extraServicesTitle => 'الخدمات الإضافية والنقل:';
+
+  @override
+  String get travellersIdentitiesTitle => 'المسافرون والهويات المحمية:';
+
+  @override
+  String travellerLine(int index, String name) {
+    return '$index. $name';
+  }
+
+  @override
+  String get travellerAdult => 'بالغ';
+
+  @override
+  String get travellerChild => 'طفل';
+
+  @override
+  String get travellerInfant => 'رضيع';
+
+  @override
+  String travellerMeta(String type, String document) {
+    return '$type · $document';
+  }
+
+  @override
+  String get viewIdentityLink => 'عرض الهوية';
+
+  @override
+  String get identityUnavailableMessage => 'لم يتم رفع وثيقة هوية.';
+
+  @override
+  String get totalEstimatedCostTitle => 'التكلفة التقديرية الإجمالية:';
+
+  @override
+  String get customerNotesTitle => 'ملاحظات وطلبات العميل:';
+
+  @override
+  String get chatOnWhatsAppButton => 'محادثة واتساب';
+
+  @override
+  String get standardTicketPriceLabel => 'سعر التذكرة العادية';
+
+  @override
+  String perPersonSuffix(String currency) {
+    return '$currency / للفرد';
+  }
+
+  @override
+  String get suggestedDurationLabel => 'المدة المقترحة';
+
+  @override
+  String get bestTimeToVisitLabel => 'أفضل وقت للزيارة';
+
+  @override
+  String get aboutDestinationTitle => 'عن هذه الوجهة';
+
+  @override
+  String get openInGoogleMapsButton => 'فتح في خرائط جوجل';
+
+  @override
+  String get amenitiesHighlightsTitle => 'المرافق والمميزات';
+
+  @override
+  String reviewsCountLabel(int count) {
+    return '($count تقييم)';
+  }
+
+  @override
+  String get switchLanguageLabel => 'English';
+
+  @override
+  String get adminTeamTitle => 'فريق الإدارة والصلاحيات';
+
+  @override
+  String get adminTeamSubtitle => 'إدارة حسابات مسؤولي لوحة التحكم وصلاحياتهم';
+
+  @override
+  String get roleAdmin => 'مسؤول';
+
+  @override
+  String get roleUser => 'مستخدم';
+
+  @override
+  String get roleSuperAdminDescription =>
+      'وصول كامل: إدارة المسؤولين، وتغيير الأدوار، وحذف المستخدمين، والوصول إلى كل الأقسام.';
+
+  @override
+  String get roleAdminDescription =>
+      'وصول للوحة التحكم: مراجعة الحجوزات والتأشيرات والشركات والرسائل. لا يمكنه إدارة المسؤولين الآخرين.';
+
+  @override
+  String get roleUserDescription =>
+      'مستخدم عادي للموقع. بدون صلاحيات على لوحة التحكم.';
+
+  @override
+  String get youBadge => 'أنت';
+
+  @override
+  String get roleLabel => 'الدور';
+
+  @override
+  String get lastLoginLabel => 'آخر دخول';
+
+  @override
+  String get createdLabel => 'تاريخ الإنشاء';
+
+  @override
+  String get permissionsAssignmentButton => 'تعيين الصلاحيات والمسمى الوظيفي';
+
+  @override
+  String get permissionsAssignmentTitle => 'تعيين الصلاحيات والمسمى الوظيفي';
+
+  @override
+  String get noAdminsText => 'لا توجد حسابات مسؤولين بعد.';
+
+  @override
+  String adminNameWithEmail(String name, String email) {
+    return '$name ($email)';
+  }
+
+  @override
+  String get jobTitleLabel => 'المسمى الوظيفي / الوظيفة *';
+
+  @override
+  String get jobTitleHint => 'مثال: أخصائي تأشيرات';
+
+  @override
+  String get moduleAccessTitle => 'صلاحيات الوصول للصفحات والأقسام';
+
+  @override
+  String get allowedCountriesTitle => 'الدول المسموحة للخدمات المفعلة *';
+
+  @override
+  String get allowedCountriesHint =>
+      'يطبّق الخادم ذلك على العرض والتحديثات والتحقق من المستندات.';
+
+  @override
+  String selectedCountLabel(int count) {
+    return '$count محددة';
+  }
+
+  @override
+  String get selectAllButton => 'تحديد الكل';
+
+  @override
+  String get clearAllButton => 'إلغاء الكل';
+
+  @override
+  String get accessNone => 'بدون وصول';
+
+  @override
+  String get accessWrite => 'كتابة ورد';
+
+  @override
+  String get moduleDashboardAnalytics => 'تحليلات لوحة التحكم';
+
+  @override
+  String get moduleAuditLogs => 'سجلات التدقيق';
+
+  @override
+  String get saveChangesButton => 'حفظ التغييرات';
+
+  @override
+  String get permissionsSavedMessage => 'تم حفظ الصلاحيات.';
+
+  @override
+  String get jobTitleRequiredError => 'أدخل المسمى الوظيفي.';
+
+  @override
+  String get countriesRequiredError => 'اختر دولة واحدة على الأقل.';
+
+  @override
+  String get targetCountryTitle => 'الدولة المستهدفة';
+
+  @override
+  String get applyFiltersFullButton => 'تطبيق الفلاتر';
 }

@@ -28,4 +28,10 @@ Uri phoneUri(String phone) => Uri(scheme: 'tel', path: _dialable(phone));
 Uri whatsAppUri(String phone) =>
     Uri.https('wa.me', '/${_dialable(phone).replaceAll('+', '')}');
 
-Uri emailUri(String email) => Uri(scheme: 'mailto', path: email);
+/// `mailto:` link for [email], with an optional [subject].
+Uri emailUri(String email, {String? subject}) => Uri(
+      scheme: 'mailto',
+      path: email,
+      // Spaces must be %20: mail apps show the `+` of queryParameters.
+      query: subject == null ? null : 'subject=${Uri.encodeComponent(subject)}',
+    );

@@ -8,12 +8,16 @@ import 'package:sb_relax_and_travel_seller/core/extensions/context_extensions.da
 class ManagerHeroHeader extends StatelessWidget {
   const ManagerHeroHeader({
     required this.adminName,
+    required this.countryLabel,
     required this.onRefresh,
     required this.onCountryTap,
     super.key,
   });
 
   final String adminName;
+
+  /// The picked target country, or "All countries".
+  final String countryLabel;
   final VoidCallback onRefresh;
   final VoidCallback onCountryTap;
 
@@ -153,7 +157,7 @@ class ManagerHeroHeader extends StatelessWidget {
                             height: 14.w,
                             colorFilter: _white,
                           ),
-                          _pillText(l10n.allCountries, 12),
+                          _pillText(countryLabel, 12),
                           SvgPicture.asset(
                             AssetPaths.managerDown12,
                             width: 12.w,

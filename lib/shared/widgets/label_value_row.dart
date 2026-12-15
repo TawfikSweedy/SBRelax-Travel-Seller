@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:intl/intl.dart' show Bidi;
 import 'package:sb_relax_and_travel_seller/core/constants/app_colors.dart';
 
 /// Gray label on the start, bold value on the end.
@@ -40,7 +41,12 @@ class LabelValueRow extends StatelessWidget {
             child: Text(
               value,
               textAlign: TextAlign.end,
-              textDirection: forceLtrValue ? TextDirection.ltr : null,
+              // Otherwise the value keeps its own script's direction, so an
+              // English "Thank you!" keeps its "!" at the end in RTL too.
+              textDirection:
+                  forceLtrValue || !Bidi.detectRtlDirectionality(value)
+                      ? TextDirection.ltr
+                      : TextDirection.rtl,
               style: TextStyle(
                 fontSize: 13.sp,
                 fontWeight: FontWeight.w600,

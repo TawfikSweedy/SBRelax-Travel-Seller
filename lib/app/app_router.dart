@@ -48,6 +48,12 @@ import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/screens/e_visa_review_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/screens/e_visas_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_booking_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_booking_details_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_bookings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/bloc/flight_bookings_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/screens/flight_booking_details_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_flight_bookings/presentation/screens/flight_bookings_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/bloc/manager_home_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/bloc/manager_home_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/screens/manager_home_screen.dart';
@@ -63,10 +69,34 @@ import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/prese
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/screens/hotel_listing_review_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/screens/hotel_listings_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_main_tab_bar/presentation/screens/manager_main_tab_bar_screen.dart';
-import 'package:sb_relax_and_travel_seller/features/manager_main_tab_bar/presentation/widgets/manager_coming_soon_view.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/manager_messages_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/manager_messages_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/message_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/bloc/message_details_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/screens/manager_messages_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_messages/presentation/screens/message_details_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_event.dart';
 import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/screens/manager_modules_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_more/presentation/screens/manager_more_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_permissions_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_permissions_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_team_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/bloc/admin_team_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/screens/admin_permissions_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_roles_permissions/presentation/screens/admin_team_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/bloc/target_country_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/bloc/target_country_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_target_country/presentation/widgets/target_country_pill.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tour_inquiry_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tour_inquiry_details_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_place_details_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_place_details_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_trips_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/bloc/tourist_trips_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/screens/tour_inquiry_details_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/screens/tourist_place_details_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_tourist_trips/presentation/screens/tourist_trips_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/notification_settings_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/profile_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/profile_event.dart';
@@ -209,6 +239,36 @@ class HotelReviewPassArgs {
   final HotelDecision? initialDecision;
 }
 
+class TouristPlacePassArgs {
+  const TouristPlacePassArgs({required this.placeId});
+
+  final String placeId;
+}
+
+class TourInquiryPassArgs {
+  const TourInquiryPassArgs({required this.inquiryId});
+
+  final String inquiryId;
+}
+
+class AdminPermissionsPassArgs {
+  const AdminPermissionsPassArgs({required this.adminId});
+
+  final String adminId;
+}
+
+class MessagePassArgs {
+  const MessagePassArgs({required this.messageId});
+
+  final String messageId;
+}
+
+class FlightBookingPassArgs {
+  const FlightBookingPassArgs({required this.bookingId});
+
+  final String bookingId;
+}
+
 class CarReviewPassArgs {
   const CarReviewPassArgs({required this.carId});
 
@@ -238,6 +298,13 @@ class AppRouter {
   static const String managerModulesRouteName = 'manager_modules';
   static const String managerMessagesRouteName = 'manager_messages';
   static const String managerMoreRouteName = 'manager_more';
+  static const String managerAdminTeamRouteName = 'manager_admin_team';
+  static const String managerAdminPermissionsRouteName =
+      'manager_admin_permissions';
+  static const String managerMessageRouteName = 'manager_message';
+  static const String managerTouristTripsRouteName = 'manager_tourist_trips';
+  static const String managerTouristPlaceRouteName = 'manager_tourist_place';
+  static const String managerTourInquiryRouteName = 'manager_tour_inquiry';
   static const String managerEVisasRouteName = 'manager_e_visas';
   static const String managerEVisaReviewRouteName = 'manager_e_visa_review';
   static const String managerBusinessSetupsRouteName =
@@ -248,6 +315,9 @@ class AppRouter {
   static const String managerAgentAccountRouteName = 'manager_agent_account';
   static const String managerHotelReviewRouteName = 'manager_hotel_review';
   static const String managerCarListingsRouteName = 'manager_car_listings';
+  static const String managerFlightBookingsRouteName =
+      'manager_flight_bookings';
+  static const String managerFlightBookingRouteName = 'manager_flight_booking';
   static const String managerCarReviewRouteName = 'manager_car_review';
 
   /// Home route for a signed-in user's role.
@@ -365,6 +435,10 @@ class AppRouter {
                   sl<ManagerModulesBloc>()..add(const LoadManagerModules()),
             ),
             BlocProvider<ProfileBloc>(create: (_) => sl<ProfileBloc>()),
+            BlocProvider<TargetCountryBloc>(
+              create: (_) =>
+                  sl<TargetCountryBloc>()..add(const LoadTargetCountries()),
+            ),
           ],
           child: ManagerMainTabBarScreen(navigationShell: navigationShell),
         ),
@@ -374,9 +448,13 @@ class AppRouter {
               GoRoute(
                 path: '/manager-main-tab-bar',
                 name: managerMainTabBarRouteName,
-                builder: (context, state) => ManagerHomeScreen(
-                  onOpenApprovals: () =>
-                      context.goNamed(managerApprovalsRouteName),
+                builder: (context, state) => TargetCountryListener(
+                  onChanged: (c) =>
+                      c.read<ManagerHomeBloc>().add(const RefreshManagerHome()),
+                  child: ManagerHomeScreen(
+                    onOpenApprovals: () =>
+                        context.goNamed(managerApprovalsRouteName),
+                  ),
                 ),
               ),
             ],
@@ -386,7 +464,12 @@ class AppRouter {
               GoRoute(
                 path: '/manager/approvals',
                 name: managerApprovalsRouteName,
-                builder: (context, state) => const ManagerApprovalsScreen(),
+                builder: (context, state) => TargetCountryListener(
+                  onChanged: (c) => c
+                      .read<ManagerApprovalsBloc>()
+                      .add(const RefreshManagerApprovals()),
+                  child: const ManagerApprovalsScreen(),
+                ),
               ),
             ],
           ),
@@ -395,7 +478,12 @@ class AppRouter {
               GoRoute(
                 path: '/manager/modules',
                 name: managerModulesRouteName,
-                builder: (context, state) => const ManagerModulesScreen(),
+                builder: (context, state) => TargetCountryListener(
+                  onChanged: (c) => c
+                      .read<ManagerModulesBloc>()
+                      .add(const RefreshManagerModules()),
+                  child: const ManagerModulesScreen(),
+                ),
                 routes: <RouteBase>[
                   GoRoute(
                     path: 'business-setup',
@@ -404,7 +492,12 @@ class AppRouter {
                         BlocProvider<BusinessSetupsBloc>(
                       create: (_) => sl<BusinessSetupsBloc>()
                         ..add(const LoadBusinessSetups()),
-                      child: const BusinessSetupsScreen(),
+                      child: TargetCountryListener(
+                        onChanged: (c) => c
+                            .read<BusinessSetupsBloc>()
+                            .add(const RefreshBusinessSetups()),
+                        child: const BusinessSetupsScreen(),
+                      ),
                     ),
                   ),
                   GoRoute(
@@ -414,7 +507,41 @@ class AppRouter {
                         BlocProvider<HotelListingsBloc>(
                       create: (_) => sl<HotelListingsBloc>()
                         ..add(const LoadHotelListings()),
-                      child: const HotelListingsScreen(),
+                      child: TargetCountryListener(
+                        onChanged: (c) => c
+                            .read<HotelListingsBloc>()
+                            .add(const RefreshHotelListings()),
+                        child: const HotelListingsScreen(),
+                      ),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'flight-bookings',
+                    name: managerFlightBookingsRouteName,
+                    builder: (context, state) =>
+                        BlocProvider<FlightBookingsBloc>(
+                      create: (_) => sl<FlightBookingsBloc>()
+                        ..add(const LoadFlightBookings()),
+                      child: TargetCountryListener(
+                        onChanged: (c) => c
+                            .read<FlightBookingsBloc>()
+                            .add(const RefreshFlightBookings()),
+                        child: const FlightBookingsScreen(),
+                      ),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'tourist-trips',
+                    name: managerTouristTripsRouteName,
+                    builder: (context, state) => BlocProvider<TouristTripsBloc>(
+                      create: (_) =>
+                          sl<TouristTripsBloc>()..add(const LoadTouristTrips()),
+                      child: TargetCountryListener(
+                        onChanged: (c) => c
+                            .read<TouristTripsBloc>()
+                            .add(const RefreshTouristTrips()),
+                        child: const TouristTripsScreen(),
+                      ),
                     ),
                   ),
                   GoRoute(
@@ -423,7 +550,12 @@ class AppRouter {
                     builder: (context, state) => BlocProvider<CarListingsBloc>(
                       create: (_) =>
                           sl<CarListingsBloc>()..add(const LoadCarListings()),
-                      child: const CarListingsScreen(),
+                      child: TargetCountryListener(
+                        onChanged: (c) => c
+                            .read<CarListingsBloc>()
+                            .add(const RefreshCarListings()),
+                        child: const CarListingsScreen(),
+                      ),
                     ),
                   ),
                   GoRoute(
@@ -431,7 +563,11 @@ class AppRouter {
                     name: managerEVisasRouteName,
                     builder: (context, state) => BlocProvider<EVisasBloc>(
                       create: (_) => sl<EVisasBloc>()..add(const LoadEVisas()),
-                      child: const EVisasScreen(),
+                      child: TargetCountryListener(
+                        onChanged: (c) =>
+                            c.read<EVisasBloc>().add(const RefreshEVisas()),
+                        child: const EVisasScreen(),
+                      ),
                     ),
                   ),
                 ],
@@ -443,8 +579,11 @@ class AppRouter {
               GoRoute(
                 path: '/manager/messages',
                 name: managerMessagesRouteName,
-                builder: (context, state) =>
-                    ManagerComingSoonView(title: context.l10n.tabMessages),
+                builder: (context, state) => BlocProvider<ManagerMessagesBloc>(
+                  create: (_) => sl<ManagerMessagesBloc>()
+                    ..add(const LoadManagerMessages()),
+                  child: const ManagerMessagesScreen(),
+                ),
               ),
             ],
           ),
@@ -453,10 +592,18 @@ class AppRouter {
               GoRoute(
                 path: '/manager/more',
                 name: managerMoreRouteName,
-                builder: (context, state) => ManagerComingSoonView(
-                  title: context.l10n.tabMore,
-                  showLogOut: true,
-                ),
+                builder: (context, state) => const ManagerMoreScreen(),
+                routes: <RouteBase>[
+                  GoRoute(
+                    path: 'roles-permissions',
+                    name: managerAdminTeamRouteName,
+                    builder: (context, state) => BlocProvider<AdminTeamBloc>(
+                      create: (_) =>
+                          sl<AdminTeamBloc>()..add(const LoadAdminTeam()),
+                      child: const AdminTeamScreen(),
+                    ),
+                  ),
+                ],
               ),
             ],
           ),
@@ -520,6 +667,81 @@ class AppRouter {
               hotelId: args.hotelId,
               initialDecision: args.initialDecision,
             ),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/tourist-place',
+        name: managerTouristPlaceRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! TouristPlacePassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<TouristPlaceDetailsBloc>(
+            create: (_) => sl<TouristPlaceDetailsBloc>()
+              ..add(LoadTouristPlaceDetails(args.placeId)),
+            child: TouristPlaceDetailsScreen(placeId: args.placeId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/tour-inquiry',
+        name: managerTourInquiryRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! TourInquiryPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<TourInquiryDetailsBloc>(
+            create: (_) => sl<TourInquiryDetailsBloc>()
+              ..add(LoadTourInquiryDetails(args.inquiryId)),
+            child: TourInquiryDetailsScreen(inquiryId: args.inquiryId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/admin-permissions',
+        name: managerAdminPermissionsRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! AdminPermissionsPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<AdminPermissionsBloc>(
+            create: (_) => sl<AdminPermissionsBloc>()
+              ..add(LoadAdminPermissions(args.adminId)),
+            child: AdminPermissionsScreen(adminId: args.adminId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/message',
+        name: managerMessageRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! MessagePassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<MessageDetailsBloc>(
+            create: (_) => sl<MessageDetailsBloc>()
+              ..add(LoadMessageDetails(args.messageId)),
+            child: MessageDetailsScreen(messageId: args.messageId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/flight-booking',
+        name: managerFlightBookingRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! FlightBookingPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<FlightBookingDetailsBloc>(
+            create: (_) => sl<FlightBookingDetailsBloc>()
+              ..add(LoadFlightBookingDetails(args.bookingId)),
+            child: FlightBookingDetailsScreen(bookingId: args.bookingId),
           );
         },
       ),
