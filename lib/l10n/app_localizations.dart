@@ -2543,7 +2543,7 @@ abstract class AppLocalizations {
   /// No description provided for @nationalityLabel.
   ///
   /// In en, this message translates to:
-  /// **'Nationality'**
+  /// **'Nationality:'**
   String get nationalityLabel;
 
   /// No description provided for @ageLabel.
@@ -3559,6 +3559,1470 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Your message has been sent. We\'ll get back to you soon.'**
   String get messageSentMessage;
+
+  /// No description provided for @tabApprovals.
+  ///
+  /// In en, this message translates to:
+  /// **'Approvals'**
+  String get tabApprovals;
+
+  /// No description provided for @tabModules.
+  ///
+  /// In en, this message translates to:
+  /// **'Modules'**
+  String get tabModules;
+
+  /// No description provided for @tabMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get tabMessages;
+
+  /// No description provided for @adminPortalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Portal'**
+  String get adminPortalLabel;
+
+  /// No description provided for @superAdminRole.
+  ///
+  /// In en, this message translates to:
+  /// **'Super Admin'**
+  String get superAdminRole;
+
+  /// No description provided for @allCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'All countries'**
+  String get allCountries;
+
+  /// No description provided for @adminControlPortalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Control Portal'**
+  String get adminControlPortalTitle;
+
+  /// No description provided for @adminPortalSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'SB Relax Travel & Tourism Management System'**
+  String get adminPortalSubtitle;
+
+  /// No description provided for @pendingTasksTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Action Required (Pending Tasks)'**
+  String get pendingTasksTitle;
+
+  /// No description provided for @pendingTasksMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'You have applications paid by clients awaiting your official document review.'**
+  String get pendingTasksMessage;
+
+  /// No description provided for @eVisasAwaitingReview.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Visas Awaiting Review'**
+  String get eVisasAwaitingReview;
+
+  /// No description provided for @companySetupsPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Company Setups Pending'**
+  String get companySetupsPending;
+
+  /// No description provided for @totalPendingLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'TOTAL PENDING'**
+  String get totalPendingLabel;
+
+  /// No description provided for @todaysProfitLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'TODAY\'S PROFIT'**
+  String get todaysProfitLabel;
+
+  /// No description provided for @monthProfitLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'THIS MONTH\'S PROFIT'**
+  String get monthProfitLabel;
+
+  /// No description provided for @totalSalesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'TOTAL SALES'**
+  String get totalSalesLabel;
+
+  /// No description provided for @usdAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'USD {amount}'**
+  String usdAmount(String amount);
+
+  /// No description provided for @recentFlightBookingsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Recent Flight Bookings (API Status)'**
+  String get recentFlightBookingsTitle;
+
+  /// No description provided for @flightApiActive.
+  ///
+  /// In en, this message translates to:
+  /// **'{provider} Active'**
+  String flightApiActive(String provider);
+
+  /// No description provided for @flightApiInactive.
+  ///
+  /// In en, this message translates to:
+  /// **'{provider} Offline'**
+  String flightApiInactive(String provider);
+
+  /// No description provided for @flightStatusConfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'CONFIRMED'**
+  String get flightStatusConfirmed;
+
+  /// No description provided for @flightStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'PENDING'**
+  String get flightStatusPending;
+
+  /// No description provided for @flightStatusExpired.
+  ///
+  /// In en, this message translates to:
+  /// **'EXPIRED'**
+  String get flightStatusExpired;
+
+  /// No description provided for @managerSectionComingSoon.
+  ///
+  /// In en, this message translates to:
+  /// **'This section is coming soon.'**
+  String get managerSectionComingSoon;
+
+  /// No description provided for @moduleFlightBookings.
+  ///
+  /// In en, this message translates to:
+  /// **'Flight Bookings'**
+  String get moduleFlightBookings;
+
+  /// No description provided for @moduleEVisas.
+  ///
+  /// In en, this message translates to:
+  /// **'E-Visas'**
+  String get moduleEVisas;
+
+  /// No description provided for @moduleBusinessSetup.
+  ///
+  /// In en, this message translates to:
+  /// **'Business Setup'**
+  String get moduleBusinessSetup;
+
+  /// No description provided for @moduleHotelListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Listings'**
+  String get moduleHotelListings;
+
+  /// No description provided for @moduleCarListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Car Listings'**
+  String get moduleCarListings;
+
+  /// No description provided for @moduleTouristTrips.
+  ///
+  /// In en, this message translates to:
+  /// **'Tourist Trips'**
+  String get moduleTouristTrips;
+
+  /// No description provided for @moduleMessages.
+  ///
+  /// In en, this message translates to:
+  /// **'Messages'**
+  String get moduleMessages;
+
+  /// No description provided for @moduleNewsletter.
+  ///
+  /// In en, this message translates to:
+  /// **'Newsletter'**
+  String get moduleNewsletter;
+
+  /// No description provided for @moduleRolesPermissions.
+  ///
+  /// In en, this message translates to:
+  /// **'Roles & Permissions'**
+  String get moduleRolesPermissions;
+
+  /// No description provided for @accessWriteReply.
+  ///
+  /// In en, this message translates to:
+  /// **'Write & Reply'**
+  String get accessWriteReply;
+
+  /// No description provided for @accessRead.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get accessRead;
+
+  /// No description provided for @targetCountryLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Target Country'**
+  String get targetCountryLabel;
+
+  /// No description provided for @passportLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Passport'**
+  String get passportLabel;
+
+  /// No description provided for @submittedOnLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get submittedOnLabel;
+
+  /// No description provided for @proposedNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Proposed Name'**
+  String get proposedNameLabel;
+
+  /// No description provided for @altNamesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Alt'**
+  String get altNamesLabel;
+
+  /// No description provided for @packageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Package'**
+  String get packageLabel;
+
+  /// No description provided for @agentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent'**
+  String get agentLabel;
+
+  /// No description provided for @approvalSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get approvalSubmitted;
+
+  /// No description provided for @approvalUnderReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Under Review'**
+  String get approvalUnderReview;
+
+  /// No description provided for @reviewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Review'**
+  String get reviewButton;
+
+  /// No description provided for @viewManageButton.
+  ///
+  /// In en, this message translates to:
+  /// **'View & Manage'**
+  String get viewManageButton;
+
+  /// No description provided for @submittedWithAge.
+  ///
+  /// In en, this message translates to:
+  /// **'{date} · {days}d'**
+  String submittedWithAge(String date, int days);
+
+  /// No description provided for @approvalApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get approvalApproved;
+
+  /// No description provided for @approvalRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get approvalRejected;
+
+  /// No description provided for @approvalCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get approvalCancelled;
+
+  /// No description provided for @statTotalApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Applications'**
+  String get statTotalApplications;
+
+  /// No description provided for @statApprovedVisas.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved Visas'**
+  String get statApprovedVisas;
+
+  /// No description provided for @statRejectedCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected / Cancelled'**
+  String get statRejectedCancelled;
+
+  /// No description provided for @statSupportedCountries.
+  ///
+  /// In en, this message translates to:
+  /// **'Supported Countries'**
+  String get statSupportedCountries;
+
+  /// No description provided for @eVisaApplicationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Electronic Visa Applications'**
+  String get eVisaApplicationsTitle;
+
+  /// No description provided for @filterSortButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Filter & Sort'**
+  String get filterSortButton;
+
+  /// No description provided for @applicationReviewCenterTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Application Review Center'**
+  String get applicationReviewCenterTitle;
+
+  /// No description provided for @digitalPassportLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'DIGITAL PASSPORT'**
+  String get digitalPassportLabel;
+
+  /// No description provided for @eVisaDeptLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'E-VISA DEPT'**
+  String get eVisaDeptLabel;
+
+  /// No description provided for @fullNameCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'FULL NAME'**
+  String get fullNameCaps;
+
+  /// No description provided for @passportNoCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'PASSPORT NO.'**
+  String get passportNoCaps;
+
+  /// No description provided for @authorityCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'AUTHORITY'**
+  String get authorityCaps;
+
+  /// No description provided for @dateOfBirthCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'DATE OF BIRTH'**
+  String get dateOfBirthCaps;
+
+  /// No description provided for @dateOfExpiryCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'DATE OF EXPIRY'**
+  String get dateOfExpiryCaps;
+
+  /// No description provided for @travelContactDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'TRAVEL & CONTACT DETAILS'**
+  String get travelContactDetailsTitle;
+
+  /// No description provided for @destinationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Destination'**
+  String get destinationLabel;
+
+  /// No description provided for @travelDateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Travel Date'**
+  String get travelDateLabel;
+
+  /// No description provided for @stayDurationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Stay Duration'**
+  String get stayDurationLabel;
+
+  /// No description provided for @visitPurposeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Visit Purpose'**
+  String get visitPurposeLabel;
+
+  /// No description provided for @directContactLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Direct Contact Info'**
+  String get directContactLabel;
+
+  /// No description provided for @applicationDocumentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'APPLICATION DOCUMENTS'**
+  String get applicationDocumentsTitle;
+
+  /// No description provided for @fileSizeKb.
+  ///
+  /// In en, this message translates to:
+  /// **'{size} KB'**
+  String fileSizeKb(int size);
+
+  /// No description provided for @reviewVerificationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'REVIEW & VERIFICATION STATUS'**
+  String get reviewVerificationTitle;
+
+  /// No description provided for @setApplicationStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Set Application Status'**
+  String get setApplicationStatus;
+
+  /// No description provided for @reviewerNotesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Official Reviewer Notes'**
+  String get reviewerNotesLabel;
+
+  /// No description provided for @applyDecisionButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply Decision'**
+  String get applyDecisionButton;
+
+  /// No description provided for @decisionAppliedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Decision applied.'**
+  String get decisionAppliedMessage;
+
+  /// No description provided for @documentPreviewUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Document preview isn\'t available yet.'**
+  String get documentPreviewUnavailable;
+
+  /// No description provided for @activeBusinessSetupRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Active Business Setup Requests'**
+  String get activeBusinessSetupRequests;
+
+  /// No description provided for @totalRequestsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Total: {count} requests'**
+  String totalRequestsCount(int count);
+
+  /// No description provided for @manageCompanyRequestTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Manage Company Request'**
+  String get manageCompanyRequestTitle;
+
+  /// No description provided for @referenceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Ref: {reference}'**
+  String referenceLabel(String reference);
+
+  /// No description provided for @dynamicFormDataTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Dynamic Form Data'**
+  String get dynamicFormDataTitle;
+
+  /// No description provided for @noDynamicData.
+  ///
+  /// In en, this message translates to:
+  /// **'No dynamic data recorded for this application'**
+  String get noDynamicData;
+
+  /// No description provided for @companySetupTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Company Setup'**
+  String get companySetupTitle;
+
+  /// No description provided for @proposedNamesCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'PROPOSED NAMES'**
+  String get proposedNamesCaps;
+
+  /// No description provided for @countryLegalEntityCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'COUNTRY & LEGAL ENTITY'**
+  String get countryLegalEntityCaps;
+
+  /// No description provided for @selectedPackageCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SELECTED PACKAGE'**
+  String get selectedPackageCaps;
+
+  /// No description provided for @businessActivityCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'BUSINESS ACTIVITY'**
+  String get businessActivityCaps;
+
+  /// No description provided for @registeredAddressCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'REGISTERED ADDRESS'**
+  String get registeredAddressCaps;
+
+  /// No description provided for @notAvailableValue.
+  ///
+  /// In en, this message translates to:
+  /// **'(N/A)'**
+  String get notAvailableValue;
+
+  /// No description provided for @capitalDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Capital Details'**
+  String get capitalDetailsTitle;
+
+  /// No description provided for @totalCapitalCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'TOTAL CAPITAL'**
+  String get totalCapitalCaps;
+
+  /// No description provided for @shareValueCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SHARE VALUE'**
+  String get shareValueCaps;
+
+  /// No description provided for @sharesCountCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'SHARES COUNT'**
+  String get sharesCountCaps;
+
+  /// No description provided for @agentOfferPricingTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent Offer & Request Pricing'**
+  String get agentOfferPricingTitle;
+
+  /// No description provided for @agentCodeCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'AGENT / CODE'**
+  String get agentCodeCaps;
+
+  /// No description provided for @basePriceCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'BASE PRICE'**
+  String get basePriceCaps;
+
+  /// No description provided for @discountCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'DISCOUNT'**
+  String get discountCaps;
+
+  /// No description provided for @finalTotalCaps.
+  ///
+  /// In en, this message translates to:
+  /// **'FINAL TOTAL'**
+  String get finalTotalCaps;
+
+  /// No description provided for @amountWithCurrency.
+  ///
+  /// In en, this message translates to:
+  /// **'{amount} {currency}'**
+  String amountWithCurrency(String amount, String currency);
+
+  /// No description provided for @partnersDirectorsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Partners & Directors'**
+  String get partnersDirectorsTitle;
+
+  /// No description provided for @ownershipLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Ownership:'**
+  String get ownershipLabel;
+
+  /// No description provided for @emailColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email:'**
+  String get emailColonLabel;
+
+  /// No description provided for @phoneColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone:'**
+  String get phoneColonLabel;
+
+  /// No description provided for @percentValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value}%'**
+  String percentValue(String value);
+
+  /// No description provided for @documentsVerificationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Documents Verification'**
+  String get documentsVerificationTitle;
+
+  /// No description provided for @documentOwner.
+  ///
+  /// In en, this message translates to:
+  /// **'({name})'**
+  String documentOwner(String name);
+
+  /// No description provided for @previewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Preview'**
+  String get previewButton;
+
+  /// No description provided for @advisorDecisionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Advisor Decision'**
+  String get advisorDecisionTitle;
+
+  /// No description provided for @workflowStatusLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Workflow Status (System) *'**
+  String get workflowStatusLabel;
+
+  /// No description provided for @workflowStatusHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The system enum driving overview stats and dashboard pending counters.'**
+  String get workflowStatusHint;
+
+  /// No description provided for @approvedCompleted.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved / Completed'**
+  String get approvedCompleted;
+
+  /// No description provided for @customerStatusNoteTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Customer-Facing Status Note'**
+  String get customerStatusNoteTitle;
+
+  /// No description provided for @customerStatusNoteHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional free-text note shown to customer without hiding the workflow status.'**
+  String get customerStatusNoteHint;
+
+  /// No description provided for @advisorNotesLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Advisor Notes (Visible to Customer)'**
+  String get advisorNotesLabel;
+
+  /// No description provided for @emailAttachmentTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Email an attachment to the customer'**
+  String get emailAttachmentTitle;
+
+  /// No description provided for @emailAttachmentHint.
+  ///
+  /// In en, this message translates to:
+  /// **'The file is sent only to the email stored on this request and is not saved on the server.'**
+  String get emailAttachmentHint;
+
+  /// No description provided for @attachmentLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Attachment (PDF or image, up to 5MB)'**
+  String get attachmentLabel;
+
+  /// No description provided for @emailSubjectLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email subject (optional)'**
+  String get emailSubjectLabel;
+
+  /// No description provided for @customerMessageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Message to customer (optional)'**
+  String get customerMessageLabel;
+
+  /// No description provided for @sendAttachmentButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Send attachment to customer'**
+  String get sendAttachmentButton;
+
+  /// No description provided for @saveStatusButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Save Status'**
+  String get saveStatusButton;
+
+  /// No description provided for @statusSavedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Status saved.'**
+  String get statusSavedMessage;
+
+  /// No description provided for @attachmentSentMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Attachment sent to the customer.'**
+  String get attachmentSentMessage;
+
+  /// No description provided for @attachmentRequiredError.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose a file to send.'**
+  String get attachmentRequiredError;
+
+  /// No description provided for @attachmentTooLargeError.
+  ///
+  /// In en, this message translates to:
+  /// **'The file must be 5MB or smaller.'**
+  String get attachmentTooLargeError;
+
+  /// No description provided for @attachmentTypeError.
+  ///
+  /// In en, this message translates to:
+  /// **'Only PDF or image files can be sent.'**
+  String get attachmentTypeError;
+
+  /// No description provided for @agentAccountsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent Accounts'**
+  String get agentAccountsTitle;
+
+  /// No description provided for @agentAccountsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New, active & suspended agent accounts'**
+  String get agentAccountsSubtitle;
+
+  /// No description provided for @hotelListingsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review & publish properties'**
+  String get hotelListingsSubtitle;
+
+  /// No description provided for @statNewApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'New Applications'**
+  String get statNewApplications;
+
+  /// No description provided for @newCountValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} new'**
+  String newCountValue(int count);
+
+  /// No description provided for @statApprovedActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved & Active'**
+  String get statApprovedActive;
+
+  /// No description provided for @statRejectedApplications.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected Applications'**
+  String get statRejectedApplications;
+
+  /// No description provided for @statAllAccounts.
+  ///
+  /// In en, this message translates to:
+  /// **'All Accounts'**
+  String get statAllAccounts;
+
+  /// No description provided for @pendingAgentApplicationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'New Agent Applications Pending Review'**
+  String get pendingAgentApplicationsTitle;
+
+  /// No description provided for @accountsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{(1 account)} other{({count} accounts)}}'**
+  String accountsCount(int count);
+
+  /// No description provided for @itemsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{(1 item)} other{({count} items)}}'**
+  String itemsCount(int count);
+
+  /// No description provided for @statTotalListings.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Listings'**
+  String get statTotalListings;
+
+  /// No description provided for @statNewSubmissions.
+  ///
+  /// In en, this message translates to:
+  /// **'New Submissions'**
+  String get statNewSubmissions;
+
+  /// No description provided for @hotelStatusNew.
+  ///
+  /// In en, this message translates to:
+  /// **'New'**
+  String get hotelStatusNew;
+
+  /// No description provided for @filterInReview.
+  ///
+  /// In en, this message translates to:
+  /// **'In Review'**
+  String get filterInReview;
+
+  /// No description provided for @hotelListingApplicationsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Listing Applications'**
+  String get hotelListingApplicationsTitle;
+
+  /// No description provided for @contactWhatsAppLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Contact & WhatsApp'**
+  String get contactWhatsAppLabel;
+
+  /// No description provided for @emailVerificationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Verification'**
+  String get emailVerificationLabel;
+
+  /// No description provided for @unverifiedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Unverified'**
+  String get unverifiedValue;
+
+  /// No description provided for @verifiedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified'**
+  String get verifiedValue;
+
+  /// No description provided for @registrationAuditLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration & Audit'**
+  String get registrationAuditLabel;
+
+  /// No description provided for @viewButton.
+  ///
+  /// In en, this message translates to:
+  /// **'View'**
+  String get viewButton;
+
+  /// No description provided for @approveAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve'**
+  String get approveAction;
+
+  /// No description provided for @rejectAction.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject'**
+  String get rejectAction;
+
+  /// No description provided for @emailMustBeVerifiedHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Email must be verified first'**
+  String get emailMustBeVerifiedHint;
+
+  /// No description provided for @agentStatusPendingEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Email'**
+  String get agentStatusPendingEmail;
+
+  /// No description provided for @agentStatusPendingReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending Review'**
+  String get agentStatusPendingReview;
+
+  /// No description provided for @agentStatusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get agentStatusActive;
+
+  /// No description provided for @agentStatusSuspended.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspended'**
+  String get agentStatusSuspended;
+
+  /// No description provided for @locationLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Location'**
+  String get locationLabel;
+
+  /// No description provided for @ownerContactLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Owner / Contact'**
+  String get ownerContactLabel;
+
+  /// No description provided for @submittedLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get submittedLabel;
+
+  /// No description provided for @pricePerNight.
+  ///
+  /// In en, this message translates to:
+  /// **'{price} / night'**
+  String pricePerNight(String price);
+
+  /// No description provided for @roomsLower.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 room} other{{count} rooms}}'**
+  String roomsLower(int count);
+
+  /// No description provided for @guestsLower.
+  ///
+  /// In en, this message translates to:
+  /// **'{count, plural, =1{1 guest} other{{count} guests}}'**
+  String guestsLower(int count);
+
+  /// No description provided for @registeredOn.
+  ///
+  /// In en, this message translates to:
+  /// **'Registered: {date}'**
+  String registeredOn(String date);
+
+  /// No description provided for @personalAgencyInfoTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Personal & Agency Info'**
+  String get personalAgencyInfoTitle;
+
+  /// No description provided for @agentNameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent Name:'**
+  String get agentNameLabel;
+
+  /// No description provided for @companyNameColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Company Name:'**
+  String get companyNameColonLabel;
+
+  /// No description provided for @emailVerificationColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Verification:'**
+  String get emailVerificationColonLabel;
+
+  /// No description provided for @accountIdLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Account ID:'**
+  String get accountIdLabel;
+
+  /// No description provided for @notVerifiedValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Not verified'**
+  String get notVerifiedValue;
+
+  /// No description provided for @chatWithAgentWhatsApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat with Agent via WhatsApp'**
+  String get chatWithAgentWhatsApp;
+
+  /// No description provided for @chatViaWhatsApp.
+  ///
+  /// In en, this message translates to:
+  /// **'Chat via WhatsApp'**
+  String get chatViaWhatsApp;
+
+  /// No description provided for @administrativeDecisionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Administrative Decision'**
+  String get administrativeDecisionTitle;
+
+  /// No description provided for @decisionApproveActivate.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve & Activate'**
+  String get decisionApproveActivate;
+
+  /// No description provided for @decisionApproveActivateHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Grants full access to agent portal and listing hotels'**
+  String get decisionApproveActivateHint;
+
+  /// No description provided for @decisionSuspendAccount.
+  ///
+  /// In en, this message translates to:
+  /// **'Suspend Account'**
+  String get decisionSuspendAccount;
+
+  /// No description provided for @decisionSuspendAccountHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Temporarily disables agent access and notifies them'**
+  String get decisionSuspendAccountHint;
+
+  /// No description provided for @decisionReturnUnderReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Return Under Review'**
+  String get decisionReturnUnderReview;
+
+  /// No description provided for @decisionReturnUnderReviewHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep on hold for further verification'**
+  String get decisionReturnUnderReviewHint;
+
+  /// No description provided for @decisionRejectApplication.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject Application'**
+  String get decisionRejectApplication;
+
+  /// No description provided for @decisionRejectApplicationHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject with explanation sent via email'**
+  String get decisionRejectApplicationHint;
+
+  /// No description provided for @adminNotesRequiredLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Notes or Reason (Required for rejection):'**
+  String get adminNotesRequiredLabel;
+
+  /// No description provided for @rejectionReasonRequiredError.
+  ///
+  /// In en, this message translates to:
+  /// **'Add a reason before rejecting.'**
+  String get rejectionReasonRequiredError;
+
+  /// No description provided for @emailNotVerifiedError.
+  ///
+  /// In en, this message translates to:
+  /// **'The agent must verify their email before approval.'**
+  String get emailNotVerifiedError;
+
+  /// No description provided for @emailCopiedMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Email copied.'**
+  String get emailCopiedMessage;
+
+  /// No description provided for @copyEmailTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Copy email'**
+  String get copyEmailTooltip;
+
+  /// No description provided for @hotelDescriptionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Description'**
+  String get hotelDescriptionTitle;
+
+  /// No description provided for @locationAddressTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Location & Address'**
+  String get locationAddressTitle;
+
+  /// No description provided for @addressWithCountry.
+  ///
+  /// In en, this message translates to:
+  /// **'{address} ({country})'**
+  String addressWithCountry(String address, String country);
+
+  /// No description provided for @latitudeValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Lat: {value}'**
+  String latitudeValue(String value);
+
+  /// No description provided for @longitudeValue.
+  ///
+  /// In en, this message translates to:
+  /// **'Lng: {value}'**
+  String longitudeValue(String value);
+
+  /// No description provided for @openInGoogleMaps.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in Google Maps'**
+  String get openInGoogleMaps;
+
+  /// No description provided for @roomsCapacityTypesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel Rooms Capacity & Types'**
+  String get roomsCapacityTypesTitle;
+
+  /// No description provided for @totalRoomsCountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Rooms Count:'**
+  String get totalRoomsCountLabel;
+
+  /// No description provided for @primaryRoomTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Primary Room Type:'**
+  String get primaryRoomTypeLabel;
+
+  /// No description provided for @roomTypesPricingLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Room Types & Individual Pricing:'**
+  String get roomTypesPricingLabel;
+
+  /// No description provided for @primaryTag.
+  ///
+  /// In en, this message translates to:
+  /// **'PRIMARY'**
+  String get primaryTag;
+
+  /// No description provided for @ownerInformationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Owner Information'**
+  String get ownerInformationTitle;
+
+  /// No description provided for @fullNameColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Full Name:'**
+  String get fullNameColonLabel;
+
+  /// No description provided for @proposedPriceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Proposed Price:'**
+  String get proposedPriceLabel;
+
+  /// No description provided for @registeredAccountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Registered Account:'**
+  String get registeredAccountLabel;
+
+  /// No description provided for @accountWithEmail.
+  ///
+  /// In en, this message translates to:
+  /// **'{name} ({email})'**
+  String accountWithEmail(String name, String email);
+
+  /// No description provided for @decisionApprovePublish.
+  ///
+  /// In en, this message translates to:
+  /// **'Approve & Publish'**
+  String get decisionApprovePublish;
+
+  /// No description provided for @decisionApprovePublishHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Hotel will be approved and visible for booking'**
+  String get decisionApprovePublishHint;
+
+  /// No description provided for @decisionPutUnderReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Put Under Review'**
+  String get decisionPutUnderReview;
+
+  /// No description provided for @decisionPutUnderReviewHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep on hold for clarification or owner edits'**
+  String get decisionPutUnderReviewHint;
+
+  /// No description provided for @decisionRejectListing.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject Listing'**
+  String get decisionRejectListing;
+
+  /// No description provided for @decisionRejectListingHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Reject the hotel with explanation notes'**
+  String get decisionRejectListingHint;
+
+  /// No description provided for @adminCommentsOptionalLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Admin Comments & Notes (Optional)'**
+  String get adminCommentsOptionalLabel;
+
+  /// No description provided for @photoCounter.
+  ///
+  /// In en, this message translates to:
+  /// **'{current} / {total}'**
+  String photoCounter(int current, int total);
+
+  /// No description provided for @nothingToReview.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing to review here.'**
+  String get nothingToReview;
+
+  /// No description provided for @emailAddressColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Email Address:'**
+  String get emailAddressColonLabel;
+
+  /// No description provided for @phoneNumberColonLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Phone Number:'**
+  String get phoneNumberColonLabel;
+
+  /// No description provided for @facilitiesAndServicesTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Facilities & Services'**
+  String get facilitiesAndServicesTitle;
+
+  /// No description provided for @carListingsOverline.
+  ///
+  /// In en, this message translates to:
+  /// **'FLEET CONTROL'**
+  String get carListingsOverline;
+
+  /// No description provided for @carListingRequestsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Car listing requests'**
+  String get carListingRequestsTitle;
+
+  /// No description provided for @carListingRequestsSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Review vehicle data and private verification documents before publishing.'**
+  String get carListingRequestsSubtitle;
+
+  /// No description provided for @carSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search reference, car, or agent...'**
+  String get carSearchHint;
+
+  /// No description provided for @priceLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Price'**
+  String get priceLabel;
+
+  /// No description provided for @dateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Date'**
+  String get dateLabel;
+
+  /// No description provided for @vehicleSectionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vehicle'**
+  String get vehicleSectionTitle;
+
+  /// No description provided for @vinLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'VIN'**
+  String get vinLabel;
+
+  /// No description provided for @plateLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Plate'**
+  String get plateLabel;
+
+  /// No description provided for @transmissionDriveLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Transmission / Drive'**
+  String get transmissionDriveLabel;
+
+  /// No description provided for @seatsDoorsLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Seats / Doors'**
+  String get seatsDoorsLabel;
+
+  /// No description provided for @fuelLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Fuel'**
+  String get fuelLabel;
+
+  /// No description provided for @agentAndContactTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Agent & contact'**
+  String get agentAndContactTitle;
+
+  /// No description provided for @companyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Company'**
+  String get companyLabel;
+
+  /// No description provided for @nameLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Name'**
+  String get nameLabel;
+
+  /// No description provided for @pricingAndTermsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Pricing & terms'**
+  String get pricingAndTermsTitle;
+
+  /// No description provided for @dailyLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily'**
+  String get dailyLabel;
+
+  /// No description provided for @depositLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Deposit'**
+  String get depositLabel;
+
+  /// No description provided for @mileageLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Mileage'**
+  String get mileageLabel;
+
+  /// No description provided for @registrationAndInsuranceTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration & insurance'**
+  String get registrationAndInsuranceTitle;
+
+  /// No description provided for @privateDocumentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Private documents — administration only'**
+  String get privateDocumentsTitle;
+
+  /// No description provided for @administrationDecisionTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Administration decision'**
+  String get administrationDecisionTitle;
+
+  /// No description provided for @adminNotesOrRejectionHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Administration notes or rejection reason...'**
+  String get adminNotesOrRejectionHint;
+
+  /// No description provided for @saveDecisionButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Save decision'**
+  String get saveDecisionButton;
+
+  /// No description provided for @weeklyDiscountShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Weekly discount'**
+  String get weeklyDiscountShortLabel;
+
+  /// No description provided for @monthlyDiscountShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly discount'**
+  String get monthlyDiscountShortLabel;
+
+  /// No description provided for @registrationExpiryShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Registration expiry'**
+  String get registrationExpiryShortLabel;
+
+  /// No description provided for @insuranceTypeShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance type'**
+  String get insuranceTypeShortLabel;
+
+  /// No description provided for @insuranceCompanyShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance company'**
+  String get insuranceCompanyShortLabel;
+
+  /// No description provided for @insuranceExpiryShortLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Insurance expiry'**
+  String get insuranceExpiryShortLabel;
 }
 
 class _AppLocalizationsDelegate

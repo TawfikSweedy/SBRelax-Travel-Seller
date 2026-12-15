@@ -224,4 +224,26 @@ class AssetPaths {
   static const String moreSupport23 = 'assets/icons/more/support_23.svg';
   static const String moreUser23 = 'assets/icons/more/user_23.svg';
   static const String moreWallet23 = 'assets/icons/more/wallet_23.svg';
+
+  // Manager App
+  static const String managerBellIcon = 'assets/icons/manager/bell.svg';
+  static const String managerPassportIcon = 'assets/icons/manager/passport.svg';
+  static const String managerBriefIcon = 'assets/icons/manager/brief.svg';
+  static const String managerPlaneIcon = 'assets/icons/manager/plane.svg';
+  static const String managerHotelIcon = 'assets/icons/manager/hotel.svg';
+  static const String managerCarIcon = 'assets/icons/manager/car.svg';
+  static const String managerMapIcon = 'assets/icons/manager/map.svg';
+  static const String managerMsgIcon = 'assets/icons/manager/msg.svg';
+  static const String managerMailIcon = 'assets/icons/manager/mail.svg';
+  static const String managerUsersIcon = 'assets/icons/manager/users.svg';
+  static const String managerDown12 = 'assets/icons/manager/down_12.svg';
+  static const String managerArrow12 = 'assets/icons/manager/arrow_12.svg';
+  static const String managerCheck16 = 'assets/icons/manager/check_16.svg';
+  static const String managerX16 = 'assets/icons/manager/x_16.svg';
+  static const String managerMsg16 = 'assets/icons/manager/msg_16.svg';
+  static const String managerDoc13 = 'assets/icons/manager/doc_13.svg';
+  static const String managerPin14 = 'assets/icons/manager/pin_14.svg';
+  static const String managerUsers11 = 'assets/icons/manager/users_11.svg';
+  static const String navApprovalsIcon = 'assets/icons/manager/inbox_23.svg';
+  static const String navModulesIcon = 'assets/icons/manager/grid_23.svg';
 }

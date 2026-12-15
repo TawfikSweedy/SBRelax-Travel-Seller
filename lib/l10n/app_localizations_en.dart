@@ -1341,7 +1341,7 @@ class AppLocalizationsEn extends AppLocalizations {
   String get emailRowLabel => 'Email';
 
   @override
-  String get nationalityLabel => 'Nationality';
+  String get nationalityLabel => 'Nationality:';
 
   @override
   String get ageLabel => 'Age';
@@ -1963,4 +1963,822 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get messageSentMessage =>
       'Your message has been sent. We\'ll get back to you soon.';
+
+  @override
+  String get tabApprovals => 'Approvals';
+
+  @override
+  String get tabModules => 'Modules';
+
+  @override
+  String get tabMessages => 'Messages';
+
+  @override
+  String get adminPortalLabel => 'Admin Portal';
+
+  @override
+  String get superAdminRole => 'Super Admin';
+
+  @override
+  String get allCountries => 'All countries';
+
+  @override
+  String get adminControlPortalTitle => 'Admin Control Portal';
+
+  @override
+  String get adminPortalSubtitle =>
+      'SB Relax Travel & Tourism Management System';
+
+  @override
+  String get pendingTasksTitle => 'Action Required (Pending Tasks)';
+
+  @override
+  String get pendingTasksMessage =>
+      'You have applications paid by clients awaiting your official document review.';
+
+  @override
+  String get eVisasAwaitingReview => 'E-Visas Awaiting Review';
+
+  @override
+  String get companySetupsPending => 'Company Setups Pending';
+
+  @override
+  String get totalPendingLabel => 'TOTAL PENDING';
+
+  @override
+  String get todaysProfitLabel => 'TODAY\'S PROFIT';
+
+  @override
+  String get monthProfitLabel => 'THIS MONTH\'S PROFIT';
+
+  @override
+  String get totalSalesLabel => 'TOTAL SALES';
+
+  @override
+  String usdAmount(String amount) {
+    return 'USD $amount';
+  }
+
+  @override
+  String get recentFlightBookingsTitle => 'Recent Flight Bookings (API Status)';
+
+  @override
+  String flightApiActive(String provider) {
+    return '$provider Active';
+  }
+
+  @override
+  String flightApiInactive(String provider) {
+    return '$provider Offline';
+  }
+
+  @override
+  String get flightStatusConfirmed => 'CONFIRMED';
+
+  @override
+  String get flightStatusPending => 'PENDING';
+
+  @override
+  String get flightStatusExpired => 'EXPIRED';
+
+  @override
+  String get managerSectionComingSoon => 'This section is coming soon.';
+
+  @override
+  String get moduleFlightBookings => 'Flight Bookings';
+
+  @override
+  String get moduleEVisas => 'E-Visas';
+
+  @override
+  String get moduleBusinessSetup => 'Business Setup';
+
+  @override
+  String get moduleHotelListings => 'Hotel Listings';
+
+  @override
+  String get moduleCarListings => 'Car Listings';
+
+  @override
+  String get moduleTouristTrips => 'Tourist Trips';
+
+  @override
+  String get moduleMessages => 'Messages';
+
+  @override
+  String get moduleNewsletter => 'Newsletter';
+
+  @override
+  String get moduleRolesPermissions => 'Roles & Permissions';
+
+  @override
+  String get accessWriteReply => 'Write & Reply';
+
+  @override
+  String get accessRead => 'Read';
+
+  @override
+  String get targetCountryLabel => 'Target Country';
+
+  @override
+  String get passportLabel => 'Passport';
+
+  @override
+  String get submittedOnLabel => 'Submitted';
+
+  @override
+  String get proposedNameLabel => 'Proposed Name';
+
+  @override
+  String get altNamesLabel => 'Alt';
+
+  @override
+  String get packageLabel => 'Package';
+
+  @override
+  String get agentLabel => 'Agent';
+
+  @override
+  String get approvalSubmitted => 'Submitted';
+
+  @override
+  String get approvalUnderReview => 'Under Review';
+
+  @override
+  String get reviewButton => 'Review';
+
+  @override
+  String get viewManageButton => 'View & Manage';
+
+  @override
+  String submittedWithAge(String date, int days) {
+    return '$date · ${days}d';
+  }
+
+  @override
+  String get approvalApproved => 'Approved';
+
+  @override
+  String get approvalRejected => 'Rejected';
+
+  @override
+  String get approvalCancelled => 'Cancelled';
+
+  @override
+  String get statTotalApplications => 'Total Applications';
+
+  @override
+  String get statApprovedVisas => 'Approved Visas';
+
+  @override
+  String get statRejectedCancelled => 'Rejected / Cancelled';
+
+  @override
+  String get statSupportedCountries => 'Supported Countries';
+
+  @override
+  String get eVisaApplicationsTitle => 'Electronic Visa Applications';
+
+  @override
+  String get filterSortButton => 'Filter & Sort';
+
+  @override
+  String get applicationReviewCenterTitle => 'Application Review Center';
+
+  @override
+  String get digitalPassportLabel => 'DIGITAL PASSPORT';
+
+  @override
+  String get eVisaDeptLabel => 'E-VISA DEPT';
+
+  @override
+  String get fullNameCaps => 'FULL NAME';
+
+  @override
+  String get passportNoCaps => 'PASSPORT NO.';
+
+  @override
+  String get authorityCaps => 'AUTHORITY';
+
+  @override
+  String get dateOfBirthCaps => 'DATE OF BIRTH';
+
+  @override
+  String get dateOfExpiryCaps => 'DATE OF EXPIRY';
+
+  @override
+  String get travelContactDetailsTitle => 'TRAVEL & CONTACT DETAILS';
+
+  @override
+  String get destinationLabel => 'Destination';
+
+  @override
+  String get travelDateLabel => 'Travel Date';
+
+  @override
+  String get stayDurationLabel => 'Stay Duration';
+
+  @override
+  String get visitPurposeLabel => 'Visit Purpose';
+
+  @override
+  String get directContactLabel => 'Direct Contact Info';
+
+  @override
+  String get applicationDocumentsTitle => 'APPLICATION DOCUMENTS';
+
+  @override
+  String fileSizeKb(int size) {
+    return '$size KB';
+  }
+
+  @override
+  String get reviewVerificationTitle => 'REVIEW & VERIFICATION STATUS';
+
+  @override
+  String get setApplicationStatus => 'Set Application Status';
+
+  @override
+  String get reviewerNotesLabel => 'Official Reviewer Notes';
+
+  @override
+  String get applyDecisionButton => 'Apply Decision';
+
+  @override
+  String get decisionAppliedMessage => 'Decision applied.';
+
+  @override
+  String get documentPreviewUnavailable =>
+      'Document preview isn\'t available yet.';
+
+  @override
+  String get activeBusinessSetupRequests => 'Active Business Setup Requests';
+
+  @override
+  String totalRequestsCount(int count) {
+    return 'Total: $count requests';
+  }
+
+  @override
+  String get manageCompanyRequestTitle => 'Manage Company Request';
+
+  @override
+  String referenceLabel(String reference) {
+    return 'Ref: $reference';
+  }
+
+  @override
+  String get dynamicFormDataTitle => 'Dynamic Form Data';
+
+  @override
+  String get noDynamicData => 'No dynamic data recorded for this application';
+
+  @override
+  String get companySetupTitle => 'Company Setup';
+
+  @override
+  String get proposedNamesCaps => 'PROPOSED NAMES';
+
+  @override
+  String get countryLegalEntityCaps => 'COUNTRY & LEGAL ENTITY';
+
+  @override
+  String get selectedPackageCaps => 'SELECTED PACKAGE';
+
+  @override
+  String get businessActivityCaps => 'BUSINESS ACTIVITY';
+
+  @override
+  String get registeredAddressCaps => 'REGISTERED ADDRESS';
+
+  @override
+  String get notAvailableValue => '(N/A)';
+
+  @override
+  String get capitalDetailsTitle => 'Capital Details';
+
+  @override
+  String get totalCapitalCaps => 'TOTAL CAPITAL';
+
+  @override
+  String get shareValueCaps => 'SHARE VALUE';
+
+  @override
+  String get sharesCountCaps => 'SHARES COUNT';
+
+  @override
+  String get agentOfferPricingTitle => 'Agent Offer & Request Pricing';
+
+  @override
+  String get agentCodeCaps => 'AGENT / CODE';
+
+  @override
+  String get basePriceCaps => 'BASE PRICE';
+
+  @override
+  String get discountCaps => 'DISCOUNT';
+
+  @override
+  String get finalTotalCaps => 'FINAL TOTAL';
+
+  @override
+  String amountWithCurrency(String amount, String currency) {
+    return '$amount $currency';
+  }
+
+  @override
+  String get partnersDirectorsTitle => 'Partners & Directors';
+
+  @override
+  String get ownershipLabel => 'Ownership:';
+
+  @override
+  String get emailColonLabel => 'Email:';
+
+  @override
+  String get phoneColonLabel => 'Phone:';
+
+  @override
+  String percentValue(String value) {
+    return '$value%';
+  }
+
+  @override
+  String get documentsVerificationTitle => 'Documents Verification';
+
+  @override
+  String documentOwner(String name) {
+    return '($name)';
+  }
+
+  @override
+  String get previewButton => 'Preview';
+
+  @override
+  String get advisorDecisionTitle => 'Advisor Decision';
+
+  @override
+  String get workflowStatusLabel => 'Workflow Status (System) *';
+
+  @override
+  String get workflowStatusHint =>
+      'The system enum driving overview stats and dashboard pending counters.';
+
+  @override
+  String get approvedCompleted => 'Approved / Completed';
+
+  @override
+  String get customerStatusNoteTitle => 'Customer-Facing Status Note';
+
+  @override
+  String get customerStatusNoteHint =>
+      'Optional free-text note shown to customer without hiding the workflow status.';
+
+  @override
+  String get advisorNotesLabel => 'Advisor Notes (Visible to Customer)';
+
+  @override
+  String get emailAttachmentTitle => 'Email an attachment to the customer';
+
+  @override
+  String get emailAttachmentHint =>
+      'The file is sent only to the email stored on this request and is not saved on the server.';
+
+  @override
+  String get attachmentLabel => 'Attachment (PDF or image, up to 5MB)';
+
+  @override
+  String get emailSubjectLabel => 'Email subject (optional)';
+
+  @override
+  String get customerMessageLabel => 'Message to customer (optional)';
+
+  @override
+  String get sendAttachmentButton => 'Send attachment to customer';
+
+  @override
+  String get saveStatusButton => 'Save Status';
+
+  @override
+  String get statusSavedMessage => 'Status saved.';
+
+  @override
+  String get attachmentSentMessage => 'Attachment sent to the customer.';
+
+  @override
+  String get attachmentRequiredError => 'Choose a file to send.';
+
+  @override
+  String get attachmentTooLargeError => 'The file must be 5MB or smaller.';
+
+  @override
+  String get attachmentTypeError => 'Only PDF or image files can be sent.';
+
+  @override
+  String get agentAccountsTitle => 'Agent Accounts';
+
+  @override
+  String get agentAccountsSubtitle => 'New, active & suspended agent accounts';
+
+  @override
+  String get hotelListingsSubtitle => 'Review & publish properties';
+
+  @override
+  String get statNewApplications => 'New Applications';
+
+  @override
+  String newCountValue(int count) {
+    return '$count new';
+  }
+
+  @override
+  String get statApprovedActive => 'Approved & Active';
+
+  @override
+  String get statRejectedApplications => 'Rejected Applications';
+
+  @override
+  String get statAllAccounts => 'All Accounts';
+
+  @override
+  String get pendingAgentApplicationsTitle =>
+      'New Agent Applications Pending Review';
+
+  @override
+  String accountsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '($count accounts)',
+      one: '(1 account)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String itemsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '($count items)',
+      one: '(1 item)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get statTotalListings => 'Total Listings';
+
+  @override
+  String get statNewSubmissions => 'New Submissions';
+
+  @override
+  String get hotelStatusNew => 'New';
+
+  @override
+  String get filterInReview => 'In Review';
+
+  @override
+  String get hotelListingApplicationsTitle => 'Hotel Listing Applications';
+
+  @override
+  String get contactWhatsAppLabel => 'Contact & WhatsApp';
+
+  @override
+  String get emailVerificationLabel => 'Email Verification';
+
+  @override
+  String get unverifiedValue => 'Unverified';
+
+  @override
+  String get verifiedValue => 'Verified';
+
+  @override
+  String get registrationAuditLabel => 'Registration & Audit';
+
+  @override
+  String get viewButton => 'View';
+
+  @override
+  String get approveAction => 'Approve';
+
+  @override
+  String get rejectAction => 'Reject';
+
+  @override
+  String get emailMustBeVerifiedHint => 'Email must be verified first';
+
+  @override
+  String get agentStatusPendingEmail => 'Pending Email';
+
+  @override
+  String get agentStatusPendingReview => 'Pending Review';
+
+  @override
+  String get agentStatusActive => 'Active';
+
+  @override
+  String get agentStatusSuspended => 'Suspended';
+
+  @override
+  String get locationLabel => 'Location';
+
+  @override
+  String get ownerContactLabel => 'Owner / Contact';
+
+  @override
+  String get submittedLabel => 'Submitted';
+
+  @override
+  String pricePerNight(String price) {
+    return '$price / night';
+  }
+
+  @override
+  String roomsLower(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count rooms',
+      one: '1 room',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String guestsLower(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count guests',
+      one: '1 guest',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String registeredOn(String date) {
+    return 'Registered: $date';
+  }
+
+  @override
+  String get personalAgencyInfoTitle => 'Personal & Agency Info';
+
+  @override
+  String get agentNameLabel => 'Agent Name:';
+
+  @override
+  String get companyNameColonLabel => 'Company Name:';
+
+  @override
+  String get emailVerificationColonLabel => 'Email Verification:';
+
+  @override
+  String get accountIdLabel => 'Account ID:';
+
+  @override
+  String get notVerifiedValue => 'Not verified';
+
+  @override
+  String get chatWithAgentWhatsApp => 'Chat with Agent via WhatsApp';
+
+  @override
+  String get chatViaWhatsApp => 'Chat via WhatsApp';
+
+  @override
+  String get administrativeDecisionTitle => 'Administrative Decision';
+
+  @override
+  String get decisionApproveActivate => 'Approve & Activate';
+
+  @override
+  String get decisionApproveActivateHint =>
+      'Grants full access to agent portal and listing hotels';
+
+  @override
+  String get decisionSuspendAccount => 'Suspend Account';
+
+  @override
+  String get decisionSuspendAccountHint =>
+      'Temporarily disables agent access and notifies them';
+
+  @override
+  String get decisionReturnUnderReview => 'Return Under Review';
+
+  @override
+  String get decisionReturnUnderReviewHint =>
+      'Keep on hold for further verification';
+
+  @override
+  String get decisionRejectApplication => 'Reject Application';
+
+  @override
+  String get decisionRejectApplicationHint =>
+      'Reject with explanation sent via email';
+
+  @override
+  String get adminNotesRequiredLabel =>
+      'Admin Notes or Reason (Required for rejection):';
+
+  @override
+  String get rejectionReasonRequiredError => 'Add a reason before rejecting.';
+
+  @override
+  String get emailNotVerifiedError =>
+      'The agent must verify their email before approval.';
+
+  @override
+  String get emailCopiedMessage => 'Email copied.';
+
+  @override
+  String get copyEmailTooltip => 'Copy email';
+
+  @override
+  String get hotelDescriptionTitle => 'Hotel Description';
+
+  @override
+  String get locationAddressTitle => 'Location & Address';
+
+  @override
+  String addressWithCountry(String address, String country) {
+    return '$address ($country)';
+  }
+
+  @override
+  String latitudeValue(String value) {
+    return 'Lat: $value';
+  }
+
+  @override
+  String longitudeValue(String value) {
+    return 'Lng: $value';
+  }
+
+  @override
+  String get openInGoogleMaps => 'Open in Google Maps';
+
+  @override
+  String get roomsCapacityTypesTitle => 'Hotel Rooms Capacity & Types';
+
+  @override
+  String get totalRoomsCountLabel => 'Total Rooms Count:';
+
+  @override
+  String get primaryRoomTypeLabel => 'Primary Room Type:';
+
+  @override
+  String get roomTypesPricingLabel => 'Room Types & Individual Pricing:';
+
+  @override
+  String get primaryTag => 'PRIMARY';
+
+  @override
+  String get ownerInformationTitle => 'Owner Information';
+
+  @override
+  String get fullNameColonLabel => 'Full Name:';
+
+  @override
+  String get proposedPriceLabel => 'Proposed Price:';
+
+  @override
+  String get registeredAccountLabel => 'Registered Account:';
+
+  @override
+  String accountWithEmail(String name, String email) {
+    return '$name ($email)';
+  }
+
+  @override
+  String get decisionApprovePublish => 'Approve & Publish';
+
+  @override
+  String get decisionApprovePublishHint =>
+      'Hotel will be approved and visible for booking';
+
+  @override
+  String get decisionPutUnderReview => 'Put Under Review';
+
+  @override
+  String get decisionPutUnderReviewHint =>
+      'Keep on hold for clarification or owner edits';
+
+  @override
+  String get decisionRejectListing => 'Reject Listing';
+
+  @override
+  String get decisionRejectListingHint =>
+      'Reject the hotel with explanation notes';
+
+  @override
+  String get adminCommentsOptionalLabel => 'Admin Comments & Notes (Optional)';
+
+  @override
+  String photoCounter(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String get nothingToReview => 'Nothing to review here.';
+
+  @override
+  String get emailAddressColonLabel => 'Email Address:';
+
+  @override
+  String get phoneNumberColonLabel => 'Phone Number:';
+
+  @override
+  String get facilitiesAndServicesTitle => 'Facilities & Services';
+
+  @override
+  String get carListingsOverline => 'FLEET CONTROL';
+
+  @override
+  String get carListingRequestsTitle => 'Car listing requests';
+
+  @override
+  String get carListingRequestsSubtitle =>
+      'Review vehicle data and private verification documents before publishing.';
+
+  @override
+  String get carSearchHint => 'Search reference, car, or agent...';
+
+  @override
+  String get priceLabel => 'Price';
+
+  @override
+  String get dateLabel => 'Date';
+
+  @override
+  String get vehicleSectionTitle => 'Vehicle';
+
+  @override
+  String get vinLabel => 'VIN';
+
+  @override
+  String get plateLabel => 'Plate';
+
+  @override
+  String get transmissionDriveLabel => 'Transmission / Drive';
+
+  @override
+  String get seatsDoorsLabel => 'Seats / Doors';
+
+  @override
+  String get fuelLabel => 'Fuel';
+
+  @override
+  String get agentAndContactTitle => 'Agent & contact';
+
+  @override
+  String get companyLabel => 'Company';
+
+  @override
+  String get nameLabel => 'Name';
+
+  @override
+  String get pricingAndTermsTitle => 'Pricing & terms';
+
+  @override
+  String get dailyLabel => 'Daily';
+
+  @override
+  String get depositLabel => 'Deposit';
+
+  @override
+  String get mileageLabel => 'Mileage';
+
+  @override
+  String get registrationAndInsuranceTitle => 'Registration & insurance';
+
+  @override
+  String get privateDocumentsTitle => 'Private documents — administration only';
+
+  @override
+  String get administrationDecisionTitle => 'Administration decision';
+
+  @override
+  String get adminNotesOrRejectionHint =>
+      'Administration notes or rejection reason...';
+
+  @override
+  String get saveDecisionButton => 'Save decision';
+
+  @override
+  String get weeklyDiscountShortLabel => 'Weekly discount';
+
+  @override
+  String get monthlyDiscountShortLabel => 'Monthly discount';
+
+  @override
+  String get registrationExpiryShortLabel => 'Registration expiry';
+
+  @override
+  String get insuranceTypeShortLabel => 'Insurance type';
+
+  @override
+  String get insuranceCompanyShortLabel => 'Insurance company';
+
+  @override
+  String get insuranceExpiryShortLabel => 'Insurance expiry';
 }

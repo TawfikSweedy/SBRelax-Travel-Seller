@@ -29,7 +29,9 @@ class _SplashScreenState extends State<SplashScreen> {
           sl<ILocalStorageService>().getBool(AppConstants.isLoggedInKey) ??
               false;
       if (isLoggedIn) {
-        context.goNamed(AppRouter.mainTabBarRouteName);
+        final role =
+            sl<ILocalStorageService>().getString(AppConstants.userRoleKey);
+        context.goNamed(AppRouter.homeRouteNameFor(role));
       } else {
         context.goNamed(AppRouter.signInRouteName);
       }

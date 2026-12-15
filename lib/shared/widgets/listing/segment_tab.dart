@@ -9,6 +9,7 @@ class SegmentTab extends StatelessWidget {
     required this.tag,
     required this.isSelected,
     required this.onTap,
+    this.fontSize = 12,
     super.key,
   });
 
@@ -16,6 +17,7 @@ class SegmentTab extends StatelessWidget {
   final String tag;
   final bool isSelected;
   final VoidCallback onTap;
+  final double fontSize;
 
   @override
   Widget build(BuildContext context) {
@@ -38,7 +40,7 @@ class SegmentTab extends StatelessWidget {
                   label,
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    fontSize: 12.sp,
+                    fontSize: fontSize.sp,
                     fontWeight: FontWeight.w600,
                     height: 1.2,
                     color:

@@ -37,6 +37,46 @@ import 'package:sb_relax_and_travel_seller/features/hotels/domain/usecases/resto
 import 'package:sb_relax_and_travel_seller/features/hotels/domain/usecases/save_room_inventory_usecase.dart';
 import 'package:sb_relax_and_travel_seller/features/hotels/domain/usecases/submit_hotel_usecase.dart';
 import 'package:sb_relax_and_travel_seller/features/hotels/presentation/bloc/hotels_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/data/datasources/manager_approvals_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/data/repositories/manager_approvals_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/domain/repositories/manager_approvals_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/domain/usecases/get_pending_approvals_usecase.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/presentation/bloc/manager_approvals_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/data/datasources/business_setup_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/data/repositories/business_setup_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/domain/repositories/business_setup_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/domain/usecases/business_setup_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/company_request_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/data/datasources/car_listings_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/data/repositories/car_listings_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/domain/repositories/car_listings_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/domain/usecases/car_listings_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listing_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/data/datasources/e_visas_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/data/repositories/e_visas_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/domain/repositories/e_visas_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/domain/usecases/e_visa_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visa_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/data/datasources/manager_home_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/data/repositories/manager_home_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/domain/repositories/manager_home_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/domain/usecases/get_manager_home_overview_usecase.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/bloc/manager_home_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/data/datasources/hotel_listings_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/data/repositories/hotel_listings_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domain/repositories/hotel_listings_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domain/usecases/hotel_listings_usecases.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/agent_account_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listing_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/data/datasources/manager_modules_remote_datasource.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/data/repositories/manager_modules_repository_impl.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/domain/repositories/manager_modules_repository.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/domain/usecases/get_manager_modules_usecase.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/data/datasources/profile_remote_datasource.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/data/repositories/profile_repository_impl.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/domain/repositories/profile_repository.dart';
@@ -129,6 +169,187 @@ Future<void> initDependencies({
     )
     ..registerFactory<HomeBloc>(
       () => HomeBloc(getHomeOverviewUseCase: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Home
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<ManagerHomeRemoteDataSource>(
+      () => ManagerHomeRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<ManagerHomeRepository>(
+      () => ManagerHomeRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetManagerHomeOverviewUseCase>(
+      () => GetManagerHomeOverviewUseCase(sl()),
+    )
+    ..registerFactory<ManagerHomeBloc>(
+      () => ManagerHomeBloc(getOverview: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Approvals
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<ManagerApprovalsRemoteDataSource>(
+      () => ManagerApprovalsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<ManagerApprovalsRepository>(
+      () => ManagerApprovalsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetPendingApprovalsUseCase>(
+      () => GetPendingApprovalsUseCase(sl()),
+    )
+    ..registerFactory<ManagerApprovalsBloc>(
+      () => ManagerApprovalsBloc(getApprovals: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Modules
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<ManagerModulesRemoteDataSource>(
+      () => ManagerModulesRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<ManagerModulesRepository>(
+      () => ManagerModulesRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetManagerModulesUseCase>(
+      () => GetManagerModulesUseCase(sl()),
+    )
+    ..registerFactory<ManagerModulesBloc>(
+      () => ManagerModulesBloc(getModules: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Business Setup
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<BusinessSetupRemoteDataSource>(
+      () => BusinessSetupRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<BusinessSetupRepository>(
+      () => BusinessSetupRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetBusinessSetupRequestsUseCase>(
+      () => GetBusinessSetupRequestsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetCompanyRequestUseCase>(
+      () => GetCompanyRequestUseCase(sl()),
+    )
+    ..registerLazySingleton<SaveCompanyRequestStatusUseCase>(
+      () => SaveCompanyRequestStatusUseCase(sl()),
+    )
+    ..registerLazySingleton<SendCompanyRequestAttachmentUseCase>(
+      () => SendCompanyRequestAttachmentUseCase(sl()),
+    )
+    ..registerFactory<BusinessSetupsBloc>(
+      () => BusinessSetupsBloc(getRequests: sl()),
+    )
+    ..registerFactory<CompanyRequestBloc>(
+      () => CompanyRequestBloc(
+        getRequest: sl(),
+        saveStatus: sl(),
+        sendAttachment: sl(),
+      ),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Car Listings
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<CarListingsRemoteDataSource>(
+      () => CarListingsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<CarListingsRepository>(
+      () => CarListingsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetCarListingsUseCase>(
+      () => GetCarListingsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetCarListingUseCase>(
+      () => GetCarListingUseCase(sl()),
+    )
+    ..registerLazySingleton<SaveCarDecisionUseCase>(
+      () => SaveCarDecisionUseCase(sl()),
+    )
+    ..registerFactory<CarListingsBloc>(
+      () => CarListingsBloc(getListings: sl()),
+    )
+    ..registerFactory<CarListingReviewBloc>(
+      () => CarListingReviewBloc(getListing: sl(), saveDecision: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager Hotel Listings
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<HotelListingsRemoteDataSource>(
+      () => HotelListingsRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<HotelListingsRepository>(
+      () => HotelListingsRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetAgentAccountsUseCase>(
+      () => GetAgentAccountsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetAgentAccountUseCase>(
+      () => GetAgentAccountUseCase(sl()),
+    )
+    ..registerLazySingleton<ApplyAgentDecisionUseCase>(
+      () => ApplyAgentDecisionUseCase(sl()),
+    )
+    ..registerLazySingleton<GetHotelListingsUseCase>(
+      () => GetHotelListingsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetHotelListingUseCase>(
+      () => GetHotelListingUseCase(sl()),
+    )
+    ..registerLazySingleton<ApplyHotelDecisionUseCase>(
+      () => ApplyHotelDecisionUseCase(sl()),
+    )
+    ..registerFactory<HotelListingsBloc>(
+      () => HotelListingsBloc(getAgentAccounts: sl(), getHotelListings: sl()),
+    )
+    ..registerFactory<AgentAccountReviewBloc>(
+      () => AgentAccountReviewBloc(getAccount: sl(), applyDecision: sl()),
+    )
+    ..registerFactory<HotelListingReviewBloc>(
+      () => HotelListingReviewBloc(getListing: sl(), applyDecision: sl()),
+    )
+    // -------------------------------------------------------------------------
+    // Feature: Manager E-Visas
+    // -------------------------------------------------------------------------
+    ..registerLazySingleton<EVisasRemoteDataSource>(
+      () => EVisasRemoteDataSourceImpl(
+        dioClient: sl(),
+        secureStorageService: sl(),
+      ),
+    )
+    ..registerLazySingleton<EVisasRepository>(
+      () => EVisasRepositoryImpl(remoteDataSource: sl()),
+    )
+    ..registerLazySingleton<GetEVisaApplicationsUseCase>(
+      () => GetEVisaApplicationsUseCase(sl()),
+    )
+    ..registerLazySingleton<GetEVisaApplicationUseCase>(
+      () => GetEVisaApplicationUseCase(sl()),
+    )
+    ..registerLazySingleton<ApplyEVisaDecisionUseCase>(
+      () => ApplyEVisaDecisionUseCase(sl()),
+    )
+    ..registerFactory<EVisasBloc>(
+      () => EVisasBloc(getApplications: sl()),
+    )
+    ..registerFactory<EVisaReviewBloc>(
+      () => EVisaReviewBloc(getApplication: sl(), applyDecision: sl()),
     )
     // -------------------------------------------------------------------------
     // Feature: Hotels

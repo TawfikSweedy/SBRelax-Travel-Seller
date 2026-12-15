@@ -526,7 +526,7 @@
   "fullNameRowLabel": "Full name",
   "phoneRowLabel": "Phone",
   "emailRowLabel": "Email",
-  "nationalityLabel": "Nationality",
+  "nationalityLabel": "Nationality:",
   "ageLabel": "Age",
   "specialRequestsTitle": "Special Requests",
   "priceSummaryTitle": "Price Summary",
@@ -833,5 +833,418 @@
   "yourMessageLabel": "Your Message",
   "yourMessageHint": "Enter your message",
   "sendButton": "Send",
-  "messageSentMessage": "Your message has been sent. We'll get back to you soon."
+  "messageSentMessage": "Your message has been sent. We'll get back to you soon.",
+  "tabApprovals": "Approvals",
+  "tabModules": "Modules",
+  "tabMessages": "Messages",
+  "adminPortalLabel": "Admin Portal",
+  "superAdminRole": "Super Admin",
+  "allCountries": "All countries",
+  "adminControlPortalTitle": "Admin Control Portal",
+  "adminPortalSubtitle": "SB Relax Travel & Tourism Management System",
+  "pendingTasksTitle": "Action Required (Pending Tasks)",
+  "pendingTasksMessage": "You have applications paid by clients awaiting your official document review.",
+  "eVisasAwaitingReview": "E-Visas Awaiting Review",
+  "companySetupsPending": "Company Setups Pending",
+  "totalPendingLabel": "TOTAL PENDING",
+  "todaysProfitLabel": "TODAY'S PROFIT",
+  "monthProfitLabel": "THIS MONTH'S PROFIT",
+  "totalSalesLabel": "TOTAL SALES",
+  "usdAmount": "USD {amount}",
+  "@usdAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "recentFlightBookingsTitle": "Recent Flight Bookings (API Status)",
+  "flightApiActive": "{provider} Active",
+  "@flightApiActive": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "flightApiInactive": "{provider} Offline",
+  "@flightApiInactive": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "flightStatusConfirmed": "CONFIRMED",
+  "flightStatusPending": "PENDING",
+  "flightStatusExpired": "EXPIRED",
+  "managerSectionComingSoon": "This section is coming soon.",
+  "moduleFlightBookings": "Flight Bookings",
+  "moduleEVisas": "E-Visas",
+  "moduleBusinessSetup": "Business Setup",
+  "moduleHotelListings": "Hotel Listings",
+  "moduleCarListings": "Car Listings",
+  "moduleTouristTrips": "Tourist Trips",
+  "moduleMessages": "Messages",
+  "moduleNewsletter": "Newsletter",
+  "moduleRolesPermissions": "Roles & Permissions",
+  "accessWriteReply": "Write & Reply",
+  "accessRead": "Read",
+  "targetCountryLabel": "Target Country",
+  "passportLabel": "Passport",
+  "submittedOnLabel": "Submitted",
+  "proposedNameLabel": "Proposed Name",
+  "altNamesLabel": "Alt",
+  "packageLabel": "Package",
+  "agentLabel": "Agent",
+  "approvalSubmitted": "Submitted",
+  "approvalUnderReview": "Under Review",
+  "reviewButton": "Review",
+  "viewManageButton": "View & Manage",
+  "submittedWithAge": "{date} · {days}d",
+  "@submittedWithAge": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "approvalApproved": "Approved",
+  "approvalRejected": "Rejected",
+  "approvalCancelled": "Cancelled",
+  "statTotalApplications": "Total Applications",
+  "statApprovedVisas": "Approved Visas",
+  "statRejectedCancelled": "Rejected / Cancelled",
+  "statSupportedCountries": "Supported Countries",
+  "eVisaApplicationsTitle": "Electronic Visa Applications",
+  "filterSortButton": "Filter & Sort",
+  "applicationReviewCenterTitle": "Application Review Center",
+  "digitalPassportLabel": "DIGITAL PASSPORT",
+  "eVisaDeptLabel": "E-VISA DEPT",
+  "fullNameCaps": "FULL NAME",
+  "passportNoCaps": "PASSPORT NO.",
+  "authorityCaps": "AUTHORITY",
+  "dateOfBirthCaps": "DATE OF BIRTH",
+  "dateOfExpiryCaps": "DATE OF EXPIRY",
+  "travelContactDetailsTitle": "TRAVEL & CONTACT DETAILS",
+  "destinationLabel": "Destination",
+  "travelDateLabel": "Travel Date",
+  "stayDurationLabel": "Stay Duration",
+  "visitPurposeLabel": "Visit Purpose",
+  "directContactLabel": "Direct Contact Info",
+  "applicationDocumentsTitle": "APPLICATION DOCUMENTS",
+  "fileSizeKb": "{size} KB",
+  "@fileSizeKb": {
+    "placeholders": {
+      "size": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewVerificationTitle": "REVIEW & VERIFICATION STATUS",
+  "setApplicationStatus": "Set Application Status",
+  "reviewerNotesLabel": "Official Reviewer Notes",
+  "applyDecisionButton": "Apply Decision",
+  "decisionAppliedMessage": "Decision applied.",
+  "documentPreviewUnavailable": "Document preview isn't available yet.",
+  "activeBusinessSetupRequests": "Active Business Setup Requests",
+  "totalRequestsCount": "Total: {count} requests",
+  "@totalRequestsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "manageCompanyRequestTitle": "Manage Company Request",
+  "referenceLabel": "Ref: {reference}",
+  "@referenceLabel": {
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "dynamicFormDataTitle": "Dynamic Form Data",
+  "noDynamicData": "No dynamic data recorded for this application",
+  "companySetupTitle": "Company Setup",
+  "proposedNamesCaps": "PROPOSED NAMES",
+  "countryLegalEntityCaps": "COUNTRY & LEGAL ENTITY",
+  "selectedPackageCaps": "SELECTED PACKAGE",
+  "businessActivityCaps": "BUSINESS ACTIVITY",
+  "registeredAddressCaps": "REGISTERED ADDRESS",
+  "notAvailableValue": "(N/A)",
+  "capitalDetailsTitle": "Capital Details",
+  "totalCapitalCaps": "TOTAL CAPITAL",
+  "shareValueCaps": "SHARE VALUE",
+  "sharesCountCaps": "SHARES COUNT",
+  "agentOfferPricingTitle": "Agent Offer & Request Pricing",
+  "agentCodeCaps": "AGENT / CODE",
+  "basePriceCaps": "BASE PRICE",
+  "discountCaps": "DISCOUNT",
+  "finalTotalCaps": "FINAL TOTAL",
+  "amountWithCurrency": "{amount} {currency}",
+  "@amountWithCurrency": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "currency": {
+        "type": "String"
+      }
+    }
+  },
+  "partnersDirectorsTitle": "Partners & Directors",
+  "ownershipLabel": "Ownership:",
+  "emailColonLabel": "Email:",
+  "phoneColonLabel": "Phone:",
+  "percentValue": "{value}%",
+  "@percentValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "documentsVerificationTitle": "Documents Verification",
+  "documentOwner": "({name})",
+  "@documentOwner": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "previewButton": "Preview",
+  "advisorDecisionTitle": "Advisor Decision",
+  "workflowStatusLabel": "Workflow Status (System) *",
+  "workflowStatusHint": "The system enum driving overview stats and dashboard pending counters.",
+  "approvedCompleted": "Approved / Completed",
+  "customerStatusNoteTitle": "Customer-Facing Status Note",
+  "customerStatusNoteHint": "Optional free-text note shown to customer without hiding the workflow status.",
+  "advisorNotesLabel": "Advisor Notes (Visible to Customer)",
+  "emailAttachmentTitle": "Email an attachment to the customer",
+  "emailAttachmentHint": "The file is sent only to the email stored on this request and is not saved on the server.",
+  "attachmentLabel": "Attachment (PDF or image, up to 5MB)",
+  "emailSubjectLabel": "Email subject (optional)",
+  "customerMessageLabel": "Message to customer (optional)",
+  "sendAttachmentButton": "Send attachment to customer",
+  "saveStatusButton": "Save Status",
+  "statusSavedMessage": "Status saved.",
+  "attachmentSentMessage": "Attachment sent to the customer.",
+  "attachmentRequiredError": "Choose a file to send.",
+  "attachmentTooLargeError": "The file must be 5MB or smaller.",
+  "attachmentTypeError": "Only PDF or image files can be sent.",
+  "agentAccountsTitle": "Agent Accounts",
+  "agentAccountsSubtitle": "New, active & suspended agent accounts",
+  "hotelListingsSubtitle": "Review & publish properties",
+  "statNewApplications": "New Applications",
+  "newCountValue": "{count} new",
+  "@newCountValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statApprovedActive": "Approved & Active",
+  "statRejectedApplications": "Rejected Applications",
+  "statAllAccounts": "All Accounts",
+  "pendingAgentApplicationsTitle": "New Agent Applications Pending Review",
+  "accountsCount": "{count, plural, =1{(1 account)} other{({count} accounts)}}",
+  "@accountsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "itemsCount": "{count, plural, =1{(1 item)} other{({count} items)}}",
+  "@itemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "statTotalListings": "Total Listings",
+  "statNewSubmissions": "New Submissions",
+  "hotelStatusNew": "New",
+  "filterInReview": "In Review",
+  "hotelListingApplicationsTitle": "Hotel Listing Applications",
+  "contactWhatsAppLabel": "Contact & WhatsApp",
+  "emailVerificationLabel": "Email Verification",
+  "unverifiedValue": "Unverified",
+  "verifiedValue": "Verified",
+  "registrationAuditLabel": "Registration & Audit",
+  "viewButton": "View",
+  "approveAction": "Approve",
+  "rejectAction": "Reject",
+  "emailMustBeVerifiedHint": "Email must be verified first",
+  "agentStatusPendingEmail": "Pending Email",
+  "agentStatusPendingReview": "Pending Review",
+  "agentStatusActive": "Active",
+  "agentStatusSuspended": "Suspended",
+  "locationLabel": "Location",
+  "ownerContactLabel": "Owner / Contact",
+  "submittedLabel": "Submitted",
+  "pricePerNight": "{price} / night",
+  "@pricePerNight": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "roomsLower": "{count, plural, =1{1 room} other{{count} rooms}}",
+  "@roomsLower": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "guestsLower": "{count, plural, =1{1 guest} other{{count} guests}}",
+  "@guestsLower": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "registeredOn": "Registered: {date}",
+  "@registeredOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "personalAgencyInfoTitle": "Personal & Agency Info",
+  "agentNameLabel": "Agent Name:",
+  "companyNameColonLabel": "Company Name:",
+  "emailVerificationColonLabel": "Email Verification:",
+  "accountIdLabel": "Account ID:",
+  "notVerifiedValue": "Not verified",
+  "chatWithAgentWhatsApp": "Chat with Agent via WhatsApp",
+  "chatViaWhatsApp": "Chat via WhatsApp",
+  "administrativeDecisionTitle": "Administrative Decision",
+  "decisionApproveActivate": "Approve & Activate",
+  "decisionApproveActivateHint": "Grants full access to agent portal and listing hotels",
+  "decisionSuspendAccount": "Suspend Account",
+  "decisionSuspendAccountHint": "Temporarily disables agent access and notifies them",
+  "decisionReturnUnderReview": "Return Under Review",
+  "decisionReturnUnderReviewHint": "Keep on hold for further verification",
+  "decisionRejectApplication": "Reject Application",
+  "decisionRejectApplicationHint": "Reject with explanation sent via email",
+  "adminNotesRequiredLabel": "Admin Notes or Reason (Required for rejection):",
+  "rejectionReasonRequiredError": "Add a reason before rejecting.",
+  "emailNotVerifiedError": "The agent must verify their email before approval.",
+  "emailCopiedMessage": "Email copied.",
+  "copyEmailTooltip": "Copy email",
+  "hotelDescriptionTitle": "Hotel Description",
+  "locationAddressTitle": "Location & Address",
+  "addressWithCountry": "{address} ({country})",
+  "@addressWithCountry": {
+    "placeholders": {
+      "address": {
+        "type": "String"
+      },
+      "country": {
+        "type": "String"
+      }
+    }
+  },
+  "latitudeValue": "Lat: {value}",
+  "@latitudeValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "longitudeValue": "Lng: {value}",
+  "@longitudeValue": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "openInGoogleMaps": "Open in Google Maps",
+  "roomsCapacityTypesTitle": "Hotel Rooms Capacity & Types",
+  "totalRoomsCountLabel": "Total Rooms Count:",
+  "primaryRoomTypeLabel": "Primary Room Type:",
+  "roomTypesPricingLabel": "Room Types & Individual Pricing:",
+  "primaryTag": "PRIMARY",
+  "ownerInformationTitle": "Owner Information",
+  "fullNameColonLabel": "Full Name:",
+  "proposedPriceLabel": "Proposed Price:",
+  "registeredAccountLabel": "Registered Account:",
+  "accountWithEmail": "{name} ({email})",
+  "@accountWithEmail": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "email": {
+        "type": "String"
+      }
+    }
+  },
+  "decisionApprovePublish": "Approve & Publish",
+  "decisionApprovePublishHint": "Hotel will be approved and visible for booking",
+  "decisionPutUnderReview": "Put Under Review",
+  "decisionPutUnderReviewHint": "Keep on hold for clarification or owner edits",
+  "decisionRejectListing": "Reject Listing",
+  "decisionRejectListingHint": "Reject the hotel with explanation notes",
+  "adminCommentsOptionalLabel": "Admin Comments & Notes (Optional)",
+  "photoCounter": "{current} / {total}",
+  "@photoCounter": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "nothingToReview": "Nothing to review here.",
+  "emailAddressColonLabel": "Email Address:",
+  "phoneNumberColonLabel": "Phone Number:",
+  "facilitiesAndServicesTitle": "Facilities & Services",
+  "carListingsOverline": "FLEET CONTROL",
+  "carListingRequestsTitle": "Car listing requests",
+  "carListingRequestsSubtitle": "Review vehicle data and private verification documents before publishing.",
+  "carSearchHint": "Search reference, car, or agent...",
+  "priceLabel": "Price",
+  "dateLabel": "Date",
+  "vehicleSectionTitle": "Vehicle",
+  "vinLabel": "VIN",
+  "plateLabel": "Plate",
+  "transmissionDriveLabel": "Transmission / Drive",
+  "seatsDoorsLabel": "Seats / Doors",
+  "fuelLabel": "Fuel",
+  "agentAndContactTitle": "Agent & contact",
+  "companyLabel": "Company",
+  "nameLabel": "Name",
+  "pricingAndTermsTitle": "Pricing & terms",
+  "dailyLabel": "Daily",
+  "depositLabel": "Deposit",
+  "mileageLabel": "Mileage",
+  "registrationAndInsuranceTitle": "Registration & insurance",
+  "privateDocumentsTitle": "Private documents — administration only",
+  "administrationDecisionTitle": "Administration decision",
+  "adminNotesOrRejectionHint": "Administration notes or rejection reason...",
+  "saveDecisionButton": "Save decision",
+  "weeklyDiscountShortLabel": "Weekly discount",
+  "monthlyDiscountShortLabel": "Monthly discount",
+  "registrationExpiryShortLabel": "Registration expiry",
+  "insuranceTypeShortLabel": "Insurance type",
+  "insuranceCompanyShortLabel": "Insurance company",
+  "insuranceExpiryShortLabel": "Insurance expiry"
 }

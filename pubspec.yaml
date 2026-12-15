@@ -51,6 +51,7 @@ flutter:
     - assets/icons/nav/
     - assets/icons/requests/
     - assets/icons/more/
+    - assets/icons/manager/
   fonts:
     # Open Sans (SIL OFL, see assets/fonts/open_sans/OFL.txt). The design's
     # Segoe UI screens use it too: Segoe UI can't be bundled without a licence.

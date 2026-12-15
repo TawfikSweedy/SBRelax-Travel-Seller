@@ -114,7 +114,9 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
       body: BlocConsumer<AuthBloc, AuthState>(
         listener: (context, state) {
           if (state is AuthAuthenticated) {
-            context.goNamed(AppRouter.mainTabBarRouteName);
+            context.goNamed(
+              AppRouter.homeRouteNameFor(state.session.user.role),
+            );
           } else if (state is AuthOtpResent) {
             _startTimer();
             ScaffoldMessenger.of(context)
@@ -141,19 +143,10 @@ class _VerifyEmailScreenState extends State<VerifyEmailScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.center,
                 children: <Widget>[
-                  Container(
+                  SvgPicture.asset(
+                    AssetPaths.authMailCircleIcon,
                     width: 80.w,
                     height: 80.w,
-                    decoration: const BoxDecoration(
-                      color: AppColors.primaryLight,
-                      shape: BoxShape.circle,
-                    ),
-                    alignment: Alignment.center,
-                    child: SvgPicture.asset(
-                      AssetPaths.authMailCircleIcon,
-                      width: 36.w,
-                      height: 36.w,
-                    ),
                   ),
                   SizedBox(height: 24.h),
                   Text(

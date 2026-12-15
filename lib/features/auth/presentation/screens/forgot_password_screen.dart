@@ -90,19 +90,10 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: <Widget>[
-                    Container(
+                    SvgPicture.asset(
+                      AssetPaths.authLockResetIcon,
                       width: 80.w,
                       height: 80.w,
-                      decoration: const BoxDecoration(
-                        color: AppColors.primaryLight,
-                        shape: BoxShape.circle,
-                      ),
-                      alignment: Alignment.center,
-                      child: SvgPicture.asset(
-                        AssetPaths.authLockResetIcon,
-                        width: 36.w,
-                        height: 36.w,
-                      ),
                     ),
                     SizedBox(height: 24.h),
                     Text(

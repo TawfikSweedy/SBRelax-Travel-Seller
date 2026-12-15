@@ -52,4 +52,19 @@ class AppColors {
   static const Color verifiedOnDark = Color(0xFF7FE3D6);
   static const Color profileGradientMid = Color(0xFF063A52);
   static const Color profileGradientEnd = Color(0xFF00796B);
+  static const Color attention = Color(0xFFFF6427);
+  static const Color passportBlue = Color(0xFF2D6CDF);
+  static const Color neutralBadge = Color(0xFFF2F2F2);
+  static const Color cardShadow = Color(0x40C3C3C3);
+  static const Color moduleNavy = Color(0xFFEAF0F6);
+  static const Color moduleOrange = Color(0xFFFFF0E9);
+  static const Color moduleYellow = Color(0xFFFFF8DB);
+  static const Color whatsApp = Color(0xFF16A34A);
+  static const Color whatsAppLight = Color(0xFFF0FDF4);
+  static const Color rejectLight = Color(0xFFFEF2F2);
+  static const Color disabledSurface = Color(0xFFF3F4F6);
+  static const Color chipBorder = Color(0xFFE5E7EB);
+  static const Color facilityHighlight = Color(0xFFE0F2FE);
+  static const Color facilityHighlightBorder = Color(0xFF7DD3FC);
+  static const Color facilityHighlightText = Color(0xFF0369A1);
 }

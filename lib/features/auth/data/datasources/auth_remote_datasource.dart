@@ -37,27 +37,45 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
 
   final DioClient dioClient;
 
-  // TODO(backend): remove dummy account when real auth APIs are ready.
+  // TODO(backend): remove dummy accounts when real auth APIs are ready.
   static const String dummyEmail = 'agent@sbrelax.com';
+  static const String dummyManagerEmail = 'manager@sbrelax.com';
   static const String dummyPassword = '123456';
   static const String dummyOtpCode = '1234';
 
+  static bool _isDummy(String email) =>
+      email == dummyEmail || email == dummyManagerEmail;
+
+  static String _dummyRole(String email) =>
+      email == dummyManagerEmail ? 'manager' : 'agent';
+
+  static AuthSessionModel _dummySession(String email) {
+    final isManager = _dummyRole(email) == 'manager';
+    return AuthSessionModel(
+      accessToken: 'dummy_access_token',
+      refreshToken: 'dummy_refresh_token',
+      user: UserModel(
+        id: isManager ? 'dummy-2' : 'dummy-1',
+        firstName: 'SB',
+        lastName: isManager ? 'Manager' : 'Agent',
+        email: email,
+        role: _dummyRole(email),
+        companyName: 'SB Relax Travel',
+        phone: '+201000000000',
+      ),
+    );
+  }
+
   @override
   Future<AuthSessionModel> signIn(SignInRequestModel request) async {
-    if (request.email == dummyEmail && request.password == dummyPassword) {
-      return AuthSessionModel(
-        accessToken: 'dummy_access_token',
-        refreshToken: 'dummy_refresh_token',
-        user: UserModel(
-          id: 'dummy-1',
-          firstName: 'SB',
-          lastName: 'Agent',
-          email: dummyEmail,
-          role: request.role,
-          companyName: 'SB Relax Travel',
-          phone: '+201000000000',
-        ),
-      );
+    if (_isDummy(request.email) && request.password == dummyPassword) {
+      if (_dummyRole(request.email) != request.role) {
+        throw ServerException(
+          message: 'This account is not registered as ${request.role}.',
+          statusCode: 403,
+        );
+      }
+      return _dummySession(request.email);
     }
 
     final response = await dioClient.post(
@@ -73,7 +91,7 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
 
   @override
   Future<void> signUp(SignUpRequestModel request) async {
-    if (request.email == dummyEmail) {
+    if (_isDummy(request.email)) {
       return;
     }
     await dioClient.post(
@@ -87,26 +105,14 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
     required String email,
     required String code,
   }) async {
-    if (email == dummyEmail) {
+    if (_isDummy(email)) {
       if (code != dummyOtpCode) {
         throw const ServerException(
           message: 'Invalid code. Please check and try again.',
           statusCode: 400,
         );
       }
-      return const AuthSessionModel(
-        accessToken: 'dummy_access_token',
-        refreshToken: 'dummy_refresh_token',
-        user: UserModel(
-          id: 'dummy-1',
-          firstName: 'SB',
-          lastName: 'Agent',
-          email: dummyEmail,
-          role: 'agent',
-          companyName: 'SB Relax Travel',
-          phone: '+201000000000',
-        ),
-      );
+      return _dummySession(email);
     }
 
     final response = await dioClient.post(
@@ -122,7 +128,7 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
 
   @override
   Future<void> resendOtp({required String email}) async {
-    if (email == dummyEmail) {
+    if (_isDummy(email)) {
       return;
     }
     await dioClient.post(
@@ -133,7 +139,7 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
 
   @override
   Future<void> forgotPassword({required String email}) async {
-    if (email == dummyEmail) {
+    if (_isDummy(email)) {
       return;
     }
     await dioClient.post(
@@ -147,7 +153,7 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
     required String email,
     required String code,
   }) async {
-    if (email == dummyEmail) {
+    if (_isDummy(email)) {
       if (code != dummyOtpCode) {
         throw const ServerException(
           message: 'Invalid code. Please check and try again.',
@@ -168,7 +174,7 @@ class AuthRemoteDataSourceImpl implements AuthRemoteDataSource {
     required String code,
     required String newPassword,
   }) async {
-    if (email == dummyEmail) {
+    if (_isDummy(email)) {
       return;
     }
     await dioClient.post(

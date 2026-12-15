@@ -1356,7 +1356,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get emailRowLabel => 'البريد الإلكتروني';
 
   @override
-  String get nationalityLabel => 'الجنسية';
+  String get nationalityLabel => 'الجنسية:';
 
   @override
   String get ageLabel => 'العمر';
@@ -1991,4 +1991,825 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get messageSentMessage => 'تم إرسال رسالتك، وسنتواصل معك قريبًا.';
+
+  @override
+  String get tabApprovals => 'الموافقات';
+
+  @override
+  String get tabModules => 'الأقسام';
+
+  @override
+  String get tabMessages => 'الرسائل';
+
+  @override
+  String get adminPortalLabel => 'بوابة الإدارة';
+
+  @override
+  String get superAdminRole => 'مدير عام';
+
+  @override
+  String get allCountries => 'كل الدول';
+
+  @override
+  String get adminControlPortalTitle => 'بوابة تحكم الإدارة';
+
+  @override
+  String get adminPortalSubtitle => 'نظام إدارة SB Relax للسفر والسياحة';
+
+  @override
+  String get pendingTasksTitle => 'مطلوب إجراء (مهام معلّقة)';
+
+  @override
+  String get pendingTasksMessage =>
+      'لديك طلبات دفعها العملاء بانتظار مراجعتك الرسمية للمستندات.';
+
+  @override
+  String get eVisasAwaitingReview => 'تأشيرات إلكترونية بانتظار المراجعة';
+
+  @override
+  String get companySetupsPending => 'تأسيس شركات معلّق';
+
+  @override
+  String get totalPendingLabel => 'إجمالي المعلّق';
+
+  @override
+  String get todaysProfitLabel => 'ربح اليوم';
+
+  @override
+  String get monthProfitLabel => 'ربح هذا الشهر';
+
+  @override
+  String get totalSalesLabel => 'إجمالي المبيعات';
+
+  @override
+  String usdAmount(String amount) {
+    return '$amount USD';
+  }
+
+  @override
+  String get recentFlightBookingsTitle => 'أحدث حجوزات الطيران (حالة الـ API)';
+
+  @override
+  String flightApiActive(String provider) {
+    return '$provider نشط';
+  }
+
+  @override
+  String flightApiInactive(String provider) {
+    return '$provider متوقف';
+  }
+
+  @override
+  String get flightStatusConfirmed => 'مؤكد';
+
+  @override
+  String get flightStatusPending => 'معلّق';
+
+  @override
+  String get flightStatusExpired => 'منتهي';
+
+  @override
+  String get managerSectionComingSoon => 'هذا القسم قريبًا.';
+
+  @override
+  String get moduleFlightBookings => 'حجوزات الطيران';
+
+  @override
+  String get moduleEVisas => 'التأشيرات الإلكترونية';
+
+  @override
+  String get moduleBusinessSetup => 'تأسيس الشركات';
+
+  @override
+  String get moduleHotelListings => 'قوائم الفنادق';
+
+  @override
+  String get moduleCarListings => 'قوائم السيارات';
+
+  @override
+  String get moduleTouristTrips => 'الرحلات السياحية';
+
+  @override
+  String get moduleMessages => 'الرسائل';
+
+  @override
+  String get moduleNewsletter => 'النشرة البريدية';
+
+  @override
+  String get moduleRolesPermissions => 'الأدوار والصلاحيات';
+
+  @override
+  String get accessWriteReply => 'كتابة ورد';
+
+  @override
+  String get accessRead => 'قراءة';
+
+  @override
+  String get targetCountryLabel => 'الدولة المستهدفة';
+
+  @override
+  String get passportLabel => 'جواز السفر';
+
+  @override
+  String get submittedOnLabel => 'تاريخ التقديم';
+
+  @override
+  String get proposedNameLabel => 'الاسم المقترح';
+
+  @override
+  String get altNamesLabel => 'أسماء بديلة';
+
+  @override
+  String get packageLabel => 'الباقة';
+
+  @override
+  String get agentLabel => 'الوكيل';
+
+  @override
+  String get approvalSubmitted => 'مُقدَّم';
+
+  @override
+  String get approvalUnderReview => 'قيد المراجعة';
+
+  @override
+  String get reviewButton => 'مراجعة';
+
+  @override
+  String get viewManageButton => 'عرض وإدارة';
+
+  @override
+  String submittedWithAge(String date, int days) {
+    return '$date · $days يوم';
+  }
+
+  @override
+  String get approvalApproved => 'موافق عليه';
+
+  @override
+  String get approvalRejected => 'مرفوض';
+
+  @override
+  String get approvalCancelled => 'ملغي';
+
+  @override
+  String get statTotalApplications => 'إجمالي الطلبات';
+
+  @override
+  String get statApprovedVisas => 'تأشيرات موافق عليها';
+
+  @override
+  String get statRejectedCancelled => 'مرفوض / ملغي';
+
+  @override
+  String get statSupportedCountries => 'الدول المدعومة';
+
+  @override
+  String get eVisaApplicationsTitle => 'طلبات التأشيرة الإلكترونية';
+
+  @override
+  String get filterSortButton => 'فلترة وترتيب';
+
+  @override
+  String get applicationReviewCenterTitle => 'مركز مراجعة الطلبات';
+
+  @override
+  String get digitalPassportLabel => 'جواز سفر رقمي';
+
+  @override
+  String get eVisaDeptLabel => 'قسم التأشيرات';
+
+  @override
+  String get fullNameCaps => 'الاسم الكامل';
+
+  @override
+  String get passportNoCaps => 'رقم الجواز';
+
+  @override
+  String get authorityCaps => 'جهة الإصدار';
+
+  @override
+  String get dateOfBirthCaps => 'تاريخ الميلاد';
+
+  @override
+  String get dateOfExpiryCaps => 'تاريخ الانتهاء';
+
+  @override
+  String get travelContactDetailsTitle => 'تفاصيل السفر والتواصل';
+
+  @override
+  String get destinationLabel => 'الوجهة';
+
+  @override
+  String get travelDateLabel => 'تاريخ السفر';
+
+  @override
+  String get stayDurationLabel => 'مدة الإقامة';
+
+  @override
+  String get visitPurposeLabel => 'غرض الزيارة';
+
+  @override
+  String get directContactLabel => 'بيانات التواصل';
+
+  @override
+  String get applicationDocumentsTitle => 'مستندات الطلب';
+
+  @override
+  String fileSizeKb(int size) {
+    return '$size ك.ب';
+  }
+
+  @override
+  String get reviewVerificationTitle => 'حالة المراجعة والتحقق';
+
+  @override
+  String get setApplicationStatus => 'تحديد حالة الطلب';
+
+  @override
+  String get reviewerNotesLabel => 'ملاحظات المراجع الرسمية';
+
+  @override
+  String get applyDecisionButton => 'تطبيق القرار';
+
+  @override
+  String get decisionAppliedMessage => 'تم تطبيق القرار.';
+
+  @override
+  String get documentPreviewUnavailable => 'معاينة المستند غير متاحة حاليًا.';
+
+  @override
+  String get activeBusinessSetupRequests => 'طلبات تأسيس الشركات النشطة';
+
+  @override
+  String totalRequestsCount(int count) {
+    return 'الإجمالي: $count طلب';
+  }
+
+  @override
+  String get manageCompanyRequestTitle => 'إدارة طلب الشركة';
+
+  @override
+  String referenceLabel(String reference) {
+    return 'المرجع: $reference';
+  }
+
+  @override
+  String get dynamicFormDataTitle => 'بيانات النموذج الديناميكية';
+
+  @override
+  String get noDynamicData => 'لا توجد بيانات ديناميكية مسجلة لهذا الطلب';
+
+  @override
+  String get companySetupTitle => 'تأسيس الشركة';
+
+  @override
+  String get proposedNamesCaps => 'الأسماء المقترحة';
+
+  @override
+  String get countryLegalEntityCaps => 'الدولة والكيان القانوني';
+
+  @override
+  String get selectedPackageCaps => 'الباقة المختارة';
+
+  @override
+  String get businessActivityCaps => 'النشاط التجاري';
+
+  @override
+  String get registeredAddressCaps => 'العنوان المسجل';
+
+  @override
+  String get notAvailableValue => '(غير متاح)';
+
+  @override
+  String get capitalDetailsTitle => 'تفاصيل رأس المال';
+
+  @override
+  String get totalCapitalCaps => 'إجمالي رأس المال';
+
+  @override
+  String get shareValueCaps => 'قيمة السهم';
+
+  @override
+  String get sharesCountCaps => 'عدد الأسهم';
+
+  @override
+  String get agentOfferPricingTitle => 'عرض الوكيل وتسعير الطلب';
+
+  @override
+  String get agentCodeCaps => 'الوكيل / الكود';
+
+  @override
+  String get basePriceCaps => 'السعر الأساسي';
+
+  @override
+  String get discountCaps => 'الخصم';
+
+  @override
+  String get finalTotalCaps => 'الإجمالي النهائي';
+
+  @override
+  String amountWithCurrency(String amount, String currency) {
+    return '$amount $currency';
+  }
+
+  @override
+  String get partnersDirectorsTitle => 'الشركاء والمديرون';
+
+  @override
+  String get ownershipLabel => 'نسبة الملكية:';
+
+  @override
+  String get emailColonLabel => 'البريد الإلكتروني:';
+
+  @override
+  String get phoneColonLabel => 'الهاتف:';
+
+  @override
+  String percentValue(String value) {
+    return '$value%';
+  }
+
+  @override
+  String get documentsVerificationTitle => 'التحقق من المستندات';
+
+  @override
+  String documentOwner(String name) {
+    return '($name)';
+  }
+
+  @override
+  String get previewButton => 'معاينة';
+
+  @override
+  String get advisorDecisionTitle => 'قرار المستشار';
+
+  @override
+  String get workflowStatusLabel => 'حالة سير العمل (النظام) *';
+
+  @override
+  String get workflowStatusHint =>
+      'حالة النظام التي تعتمد عليها الإحصائيات وعدادات المهام المعلقة في لوحة التحكم.';
+
+  @override
+  String get approvedCompleted => 'تمت الموافقة / مكتمل';
+
+  @override
+  String get customerStatusNoteTitle => 'ملاحظة الحالة للعميل';
+
+  @override
+  String get customerStatusNoteHint =>
+      'ملاحظة اختيارية تظهر للعميل دون إخفاء حالة سير العمل.';
+
+  @override
+  String get advisorNotesLabel => 'ملاحظات المستشار (تظهر للعميل)';
+
+  @override
+  String get emailAttachmentTitle => 'إرسال مرفق للعميل بالبريد';
+
+  @override
+  String get emailAttachmentHint =>
+      'يُرسل الملف فقط إلى البريد المسجل في هذا الطلب ولا يُحفظ على الخادم.';
+
+  @override
+  String get attachmentLabel => 'المرفق (PDF أو صورة، حتى 5 ميجابايت)';
+
+  @override
+  String get emailSubjectLabel => 'عنوان البريد (اختياري)';
+
+  @override
+  String get customerMessageLabel => 'رسالة للعميل (اختياري)';
+
+  @override
+  String get sendAttachmentButton => 'إرسال المرفق للعميل';
+
+  @override
+  String get saveStatusButton => 'حفظ الحالة';
+
+  @override
+  String get statusSavedMessage => 'تم حفظ الحالة.';
+
+  @override
+  String get attachmentSentMessage => 'تم إرسال المرفق للعميل.';
+
+  @override
+  String get attachmentRequiredError => 'اختر ملفًا لإرساله.';
+
+  @override
+  String get attachmentTooLargeError => 'يجب ألا يتجاوز حجم الملف 5 ميجابايت.';
+
+  @override
+  String get attachmentTypeError => 'يمكن إرسال ملفات PDF أو الصور فقط.';
+
+  @override
+  String get agentAccountsTitle => 'حسابات الوكلاء';
+
+  @override
+  String get agentAccountsSubtitle =>
+      'حسابات الوكلاء الجديدة والنشطة والموقوفة';
+
+  @override
+  String get hotelListingsSubtitle => 'مراجعة العقارات ونشرها';
+
+  @override
+  String get statNewApplications => 'طلبات جديدة';
+
+  @override
+  String newCountValue(int count) {
+    return '$count جديد';
+  }
+
+  @override
+  String get statApprovedActive => 'معتمد ونشط';
+
+  @override
+  String get statRejectedApplications => 'طلبات مرفوضة';
+
+  @override
+  String get statAllAccounts => 'كل الحسابات';
+
+  @override
+  String get pendingAgentApplicationsTitle =>
+      'طلبات وكلاء جديدة بانتظار المراجعة';
+
+  @override
+  String accountsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '($count حساب)',
+      few: '($count حسابات)',
+      two: '(حسابان)',
+      one: '(حساب واحد)',
+      zero: '(لا حسابات)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String itemsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '($count عنصر)',
+      few: '($count عناصر)',
+      two: '(عنصران)',
+      one: '(عنصر واحد)',
+      zero: '(لا عناصر)',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get statTotalListings => 'إجمالي القوائم';
+
+  @override
+  String get statNewSubmissions => 'طلبات مقدمة جديدة';
+
+  @override
+  String get hotelStatusNew => 'جديد';
+
+  @override
+  String get filterInReview => 'قيد المراجعة';
+
+  @override
+  String get hotelListingApplicationsTitle => 'طلبات إدراج الفنادق';
+
+  @override
+  String get contactWhatsAppLabel => 'التواصل وواتساب';
+
+  @override
+  String get emailVerificationLabel => 'تأكيد البريد';
+
+  @override
+  String get unverifiedValue => 'غير مؤكد';
+
+  @override
+  String get verifiedValue => 'مؤكد';
+
+  @override
+  String get registrationAuditLabel => 'التسجيل والتدقيق';
+
+  @override
+  String get viewButton => 'عرض';
+
+  @override
+  String get approveAction => 'اعتماد';
+
+  @override
+  String get rejectAction => 'رفض';
+
+  @override
+  String get emailMustBeVerifiedHint => 'يجب تأكيد البريد أولاً';
+
+  @override
+  String get agentStatusPendingEmail => 'بانتظار تأكيد البريد';
+
+  @override
+  String get agentStatusPendingReview => 'بانتظار المراجعة';
+
+  @override
+  String get agentStatusActive => 'نشط';
+
+  @override
+  String get agentStatusSuspended => 'موقوف';
+
+  @override
+  String get locationLabel => 'الموقع';
+
+  @override
+  String get ownerContactLabel => 'المالك / التواصل';
+
+  @override
+  String get submittedLabel => 'تاريخ التقديم';
+
+  @override
+  String pricePerNight(String price) {
+    return '$price / الليلة';
+  }
+
+  @override
+  String roomsLower(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count غرفة',
+      few: '$count غرف',
+      two: 'غرفتان',
+      one: 'غرفة واحدة',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String guestsLower(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count ضيف',
+      few: '$count ضيوف',
+      two: 'ضيفان',
+      one: 'ضيف واحد',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String registeredOn(String date) {
+    return 'التسجيل: $date';
+  }
+
+  @override
+  String get personalAgencyInfoTitle => 'البيانات الشخصية والوكالة';
+
+  @override
+  String get agentNameLabel => 'اسم الوكيل:';
+
+  @override
+  String get companyNameColonLabel => 'اسم الشركة:';
+
+  @override
+  String get emailVerificationColonLabel => 'تأكيد البريد:';
+
+  @override
+  String get accountIdLabel => 'معرّف الحساب:';
+
+  @override
+  String get notVerifiedValue => 'غير مؤكد';
+
+  @override
+  String get chatWithAgentWhatsApp => 'تواصل مع الوكيل عبر واتساب';
+
+  @override
+  String get chatViaWhatsApp => 'محادثة عبر واتساب';
+
+  @override
+  String get administrativeDecisionTitle => 'القرار الإداري';
+
+  @override
+  String get decisionApproveActivate => 'اعتماد وتفعيل';
+
+  @override
+  String get decisionApproveActivateHint =>
+      'يمنح وصولاً كاملاً لبوابة الوكيل وإدراج الفنادق';
+
+  @override
+  String get decisionSuspendAccount => 'إيقاف الحساب';
+
+  @override
+  String get decisionSuspendAccountHint =>
+      'يعطّل وصول الوكيل مؤقتاً ويُبلغه بذلك';
+
+  @override
+  String get decisionReturnUnderReview => 'إعادة للمراجعة';
+
+  @override
+  String get decisionReturnUnderReviewHint => 'تعليق الطلب لمزيد من التحقق';
+
+  @override
+  String get decisionRejectApplication => 'رفض الطلب';
+
+  @override
+  String get decisionRejectApplicationHint => 'رفض مع إرسال التوضيح عبر البريد';
+
+  @override
+  String get adminNotesRequiredLabel =>
+      'ملاحظات الإدارة أو السبب (مطلوب عند الرفض):';
+
+  @override
+  String get rejectionReasonRequiredError => 'أضف سبباً قبل الرفض.';
+
+  @override
+  String get emailNotVerifiedError => 'يجب أن يؤكد الوكيل بريده قبل الاعتماد.';
+
+  @override
+  String get emailCopiedMessage => 'تم نسخ البريد.';
+
+  @override
+  String get copyEmailTooltip => 'نسخ البريد';
+
+  @override
+  String get hotelDescriptionTitle => 'وصف الفندق';
+
+  @override
+  String get locationAddressTitle => 'الموقع والعنوان';
+
+  @override
+  String addressWithCountry(String address, String country) {
+    return '$address ($country)';
+  }
+
+  @override
+  String latitudeValue(String value) {
+    return 'خط العرض: $value';
+  }
+
+  @override
+  String longitudeValue(String value) {
+    return 'خط الطول: $value';
+  }
+
+  @override
+  String get openInGoogleMaps => 'فتح في خرائط Google';
+
+  @override
+  String get roomsCapacityTypesTitle => 'سعة الغرف وأنواعها';
+
+  @override
+  String get totalRoomsCountLabel => 'إجمالي عدد الغرف:';
+
+  @override
+  String get primaryRoomTypeLabel => 'نوع الغرفة الأساسي:';
+
+  @override
+  String get roomTypesPricingLabel => 'أنواع الغرف وأسعارها:';
+
+  @override
+  String get primaryTag => 'أساسي';
+
+  @override
+  String get ownerInformationTitle => 'بيانات المالك';
+
+  @override
+  String get fullNameColonLabel => 'الاسم الكامل:';
+
+  @override
+  String get proposedPriceLabel => 'السعر المقترح:';
+
+  @override
+  String get registeredAccountLabel => 'الحساب المسجّل:';
+
+  @override
+  String accountWithEmail(String name, String email) {
+    return '$name ($email)';
+  }
+
+  @override
+  String get decisionApprovePublish => 'اعتماد ونشر';
+
+  @override
+  String get decisionApprovePublishHint => 'سيتم اعتماد الفندق وإتاحته للحجز';
+
+  @override
+  String get decisionPutUnderReview => 'وضع قيد المراجعة';
+
+  @override
+  String get decisionPutUnderReviewHint =>
+      'تعليق لحين التوضيح أو تعديلات المالك';
+
+  @override
+  String get decisionRejectListing => 'رفض الإدراج';
+
+  @override
+  String get decisionRejectListingHint => 'رفض الفندق مع ملاحظات توضيحية';
+
+  @override
+  String get adminCommentsOptionalLabel => 'تعليقات وملاحظات الإدارة (اختياري)';
+
+  @override
+  String photoCounter(int current, int total) {
+    return '$current / $total';
+  }
+
+  @override
+  String get nothingToReview => 'لا يوجد ما يحتاج مراجعة هنا.';
+
+  @override
+  String get emailAddressColonLabel => 'البريد الإلكتروني:';
+
+  @override
+  String get phoneNumberColonLabel => 'رقم الهاتف:';
+
+  @override
+  String get facilitiesAndServicesTitle => 'المرافق والخدمات';
+
+  @override
+  String get carListingsOverline => 'إدارة الأسطول';
+
+  @override
+  String get carListingRequestsTitle => 'طلبات إدراج السيارات';
+
+  @override
+  String get carListingRequestsSubtitle =>
+      'راجع بيانات المركبة ومستندات التحقق الخاصة قبل النشر.';
+
+  @override
+  String get carSearchHint => 'ابحث بالمرجع أو السيارة أو الوكيل...';
+
+  @override
+  String get priceLabel => 'السعر';
+
+  @override
+  String get dateLabel => 'التاريخ';
+
+  @override
+  String get vehicleSectionTitle => 'المركبة';
+
+  @override
+  String get vinLabel => 'رقم الهيكل (VIN)';
+
+  @override
+  String get plateLabel => 'رقم اللوحة';
+
+  @override
+  String get transmissionDriveLabel => 'ناقل الحركة / الدفع';
+
+  @override
+  String get seatsDoorsLabel => 'المقاعد / الأبواب';
+
+  @override
+  String get fuelLabel => 'الوقود';
+
+  @override
+  String get agentAndContactTitle => 'الوكيل والتواصل';
+
+  @override
+  String get companyLabel => 'الشركة';
+
+  @override
+  String get nameLabel => 'الاسم';
+
+  @override
+  String get pricingAndTermsTitle => 'الأسعار والشروط';
+
+  @override
+  String get dailyLabel => 'يومي';
+
+  @override
+  String get depositLabel => 'التأمين المسترد';
+
+  @override
+  String get mileageLabel => 'حد الكيلومترات';
+
+  @override
+  String get registrationAndInsuranceTitle => 'التسجيل والتأمين';
+
+  @override
+  String get privateDocumentsTitle => 'مستندات خاصة — للإدارة فقط';
+
+  @override
+  String get administrationDecisionTitle => 'قرار الإدارة';
+
+  @override
+  String get adminNotesOrRejectionHint => 'ملاحظات الإدارة أو سبب الرفض...';
+
+  @override
+  String get saveDecisionButton => 'حفظ القرار';
+
+  @override
+  String get weeklyDiscountShortLabel => 'خصم أسبوعي';
+
+  @override
+  String get monthlyDiscountShortLabel => 'خصم شهري';
+
+  @override
+  String get registrationExpiryShortLabel => 'انتهاء التسجيل';
+
+  @override
+  String get insuranceTypeShortLabel => 'نوع التأمين';
+
+  @override
+  String get insuranceCompanyShortLabel => 'شركة التأمين';
+
+  @override
+  String get insuranceExpiryShortLabel => 'انتهاء التأمين';
 }

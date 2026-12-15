@@ -37,6 +37,31 @@ class ApiEndpoints {
   // Seller Home endpoints
   // TODO(backend): confirm home overview endpoint.
   static const String homeOverview = '/seller/home/overview';
+  static const String managerHomeOverview = '/admin/home/overview';
+  static const String managerApprovals = '/admin/approvals/pending';
+  static const String managerModules = '/admin/modules';
+  static const String managerEVisas = '/admin/e-visas';
+  static String managerEVisa(String id) => '/admin/e-visas/$id';
+  static String managerEVisaDecision(String id) =>
+      '/admin/e-visas/$id/decision';
+  static const String managerBusinessSetups = '/admin/business-setups';
+  static String managerBusinessSetup(String id) => '/admin/business-setups/$id';
+  static String managerBusinessSetupStatus(String id) =>
+      '/admin/business-setups/$id/status';
+  static String managerBusinessSetupEmail(String id) =>
+      '/admin/business-setups/$id/email-attachment';
+  static const String managerAgentAccounts = '/admin/agent-accounts';
+  static String managerAgentAccount(String id) => '/admin/agent-accounts/$id';
+  static String managerAgentAccountDecision(String id) =>
+      '/admin/agent-accounts/$id/decision';
+  static const String managerCarListings = '/admin/car-listings';
+  static String managerCarListing(String id) => '/admin/car-listings/$id';
+  static String managerCarListingDecision(String id) =>
+      '/admin/car-listings/$id/decision';
+  static const String managerHotelListings = '/admin/hotel-listings';
+  static String managerHotelListing(String id) => '/admin/hotel-listings/$id';
+  static String managerHotelListingDecision(String id) =>
+      '/admin/hotel-listings/$id/decision';
 
   // Seller Hotels endpoints
   // TODO(backend): confirm hotels endpoints.

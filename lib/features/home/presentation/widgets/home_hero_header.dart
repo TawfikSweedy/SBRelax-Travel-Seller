@@ -106,23 +106,11 @@ class HomeHeroHeader extends StatelessWidget {
                           InkWell(
                             onTap: onRefresh,
                             borderRadius: BorderRadius.circular(18.r),
-                            child: Container(
+                            // The SVG carries its own translucent circle.
+                            child: SvgPicture.asset(
+                              AssetPaths.homeRefreshIcon,
                               width: 36.w,
                               height: 36.w,
-                              decoration: BoxDecoration(
-                                color: AppColors.white.withValues(alpha: 0.12),
-                                shape: BoxShape.circle,
-                              ),
-                              alignment: Alignment.center,
-                              child: SvgPicture.asset(
-                                AssetPaths.homeRefreshIcon,
-                                width: 18.w,
-                                height: 18.w,
-                                colorFilter: const ColorFilter.mode(
-                                  AppColors.white,
-                                  BlendMode.srcIn,
-                                ),
-                              ),
                             ),
                           ),
                           SizedBox(width: 10.w),

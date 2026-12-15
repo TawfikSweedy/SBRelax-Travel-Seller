@@ -55,7 +55,9 @@ class _SignInScreenState extends State<SignInScreen> {
       body: BlocConsumer<AuthBloc, AuthState>(
         listener: (context, state) {
           if (state is AuthAuthenticated) {
-            context.goNamed(AppRouter.mainTabBarRouteName);
+            context.goNamed(
+              AppRouter.homeRouteNameFor(state.session.user.role),
+            );
           } else if (state is AuthError) {
             ScaffoldMessenger.of(context)
               ..hideCurrentSnackBar()

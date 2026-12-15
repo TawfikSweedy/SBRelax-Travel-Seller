@@ -27,6 +27,46 @@ import 'package:sb_relax_and_travel_seller/features/hotels/presentation/bloc/hot
 import 'package:sb_relax_and_travel_seller/features/hotels/presentation/screens/add_hotel_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/hotels/presentation/screens/hotel_details_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/main_tab_bar/presentation/screens/main_tab_bar_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/presentation/bloc/manager_approvals_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/presentation/bloc/manager_approvals_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_approvals/presentation/screens/manager_approvals_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/business_setups_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/company_request_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/bloc/company_request_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/screens/business_setups_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_business_setup/presentation/screens/company_request_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listing_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listing_review_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/bloc/car_listings_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/screens/car_listing_review_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_car_listings/presentation/screens/car_listings_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visa_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visa_review_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/bloc/e_visas_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/screens/e_visa_review_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_e_visas/presentation/screens/e_visas_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/bloc/manager_home_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/bloc/manager_home_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_home/presentation/screens/manager_home_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domain/entities/agent_account_entities.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/domain/entities/hotel_listing_entities.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/agent_account_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/agent_account_review_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listing_review_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listing_review_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listings_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/bloc/hotel_listings_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/screens/agent_account_review_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/screens/hotel_listing_review_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_hotel_listings/presentation/screens/hotel_listings_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_main_tab_bar/presentation/screens/manager_main_tab_bar_screen.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_main_tab_bar/presentation/widgets/manager_coming_soon_view.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_bloc.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/bloc/manager_modules_event.dart';
+import 'package:sb_relax_and_travel_seller/features/manager_modules/presentation/screens/manager_modules_screen.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/notification_settings_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/profile_bloc.dart';
 import 'package:sb_relax_and_travel_seller/features/profile/presentation/bloc/profile_event.dart';
@@ -145,6 +185,42 @@ class ProfilePassArgs {
   final ProfileBloc profileBloc;
 }
 
+class EVisaReviewPassArgs {
+  const EVisaReviewPassArgs({required this.applicationId});
+
+  final String applicationId;
+}
+
+class AgentAccountPassArgs {
+  const AgentAccountPassArgs({required this.agentId, this.initialDecision});
+
+  final String agentId;
+
+  /// Preselected option, e.g. from a card's quick approve/reject button.
+  final AgentDecision? initialDecision;
+}
+
+class HotelReviewPassArgs {
+  const HotelReviewPassArgs({required this.hotelId, this.initialDecision});
+
+  final String hotelId;
+
+  /// Preselected option, e.g. from a card's quick approve/reject button.
+  final HotelDecision? initialDecision;
+}
+
+class CarReviewPassArgs {
+  const CarReviewPassArgs({required this.carId});
+
+  final String carId;
+}
+
+class CompanyRequestPassArgs {
+  const CompanyRequestPassArgs({required this.requestId});
+
+  final String requestId;
+}
+
 class AppRouter {
   const AppRouter._();
 
@@ -157,6 +233,26 @@ class AppRouter {
   static const String resetPasswordRouteName = 'reset_password';
   static const String passwordUpdatedRouteName = 'password_updated';
   static const String mainTabBarRouteName = 'main_tab_bar';
+  static const String managerMainTabBarRouteName = 'manager_main_tab_bar';
+  static const String managerApprovalsRouteName = 'manager_approvals';
+  static const String managerModulesRouteName = 'manager_modules';
+  static const String managerMessagesRouteName = 'manager_messages';
+  static const String managerMoreRouteName = 'manager_more';
+  static const String managerEVisasRouteName = 'manager_e_visas';
+  static const String managerEVisaReviewRouteName = 'manager_e_visa_review';
+  static const String managerBusinessSetupsRouteName =
+      'manager_business_setups';
+  static const String managerCompanyRequestRouteName =
+      'manager_company_request';
+  static const String managerHotelListingsRouteName = 'manager_hotel_listings';
+  static const String managerAgentAccountRouteName = 'manager_agent_account';
+  static const String managerHotelReviewRouteName = 'manager_hotel_review';
+  static const String managerCarListingsRouteName = 'manager_car_listings';
+  static const String managerCarReviewRouteName = 'manager_car_review';
+
+  /// Home route for a signed-in user's role.
+  static String homeRouteNameFor(String? role) =>
+      role == 'manager' ? managerMainTabBarRouteName : mainTabBarRouteName;
   static const String hotelDetailsRouteName = 'hotel_details';
   static const String carDetailsRouteName = 'car_details';
   static const String addHotelRouteName = 'add_hotel';
@@ -252,6 +348,210 @@ class AppRouter {
         path: '/password-updated',
         name: passwordUpdatedRouteName,
         builder: (context, state) => const PasswordUpdatedScreen(),
+      ),
+      StatefulShellRoute.indexedStack(
+        builder: (context, state, navigationShell) => MultiBlocProvider(
+          providers: <BlocProvider<dynamic>>[
+            BlocProvider<ManagerHomeBloc>(
+              create: (_) =>
+                  sl<ManagerHomeBloc>()..add(const LoadManagerHome()),
+            ),
+            BlocProvider<ManagerApprovalsBloc>(
+              create: (_) =>
+                  sl<ManagerApprovalsBloc>()..add(const LoadManagerApprovals()),
+            ),
+            BlocProvider<ManagerModulesBloc>(
+              create: (_) =>
+                  sl<ManagerModulesBloc>()..add(const LoadManagerModules()),
+            ),
+            BlocProvider<ProfileBloc>(create: (_) => sl<ProfileBloc>()),
+          ],
+          child: ManagerMainTabBarScreen(navigationShell: navigationShell),
+        ),
+        branches: <StatefulShellBranch>[
+          StatefulShellBranch(
+            routes: <RouteBase>[
+              GoRoute(
+                path: '/manager-main-tab-bar',
+                name: managerMainTabBarRouteName,
+                builder: (context, state) => ManagerHomeScreen(
+                  onOpenApprovals: () =>
+                      context.goNamed(managerApprovalsRouteName),
+                ),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: <RouteBase>[
+              GoRoute(
+                path: '/manager/approvals',
+                name: managerApprovalsRouteName,
+                builder: (context, state) => const ManagerApprovalsScreen(),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: <RouteBase>[
+              GoRoute(
+                path: '/manager/modules',
+                name: managerModulesRouteName,
+                builder: (context, state) => const ManagerModulesScreen(),
+                routes: <RouteBase>[
+                  GoRoute(
+                    path: 'business-setup',
+                    name: managerBusinessSetupsRouteName,
+                    builder: (context, state) =>
+                        BlocProvider<BusinessSetupsBloc>(
+                      create: (_) => sl<BusinessSetupsBloc>()
+                        ..add(const LoadBusinessSetups()),
+                      child: const BusinessSetupsScreen(),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'hotel-listings',
+                    name: managerHotelListingsRouteName,
+                    builder: (context, state) =>
+                        BlocProvider<HotelListingsBloc>(
+                      create: (_) => sl<HotelListingsBloc>()
+                        ..add(const LoadHotelListings()),
+                      child: const HotelListingsScreen(),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'car-listings',
+                    name: managerCarListingsRouteName,
+                    builder: (context, state) => BlocProvider<CarListingsBloc>(
+                      create: (_) =>
+                          sl<CarListingsBloc>()..add(const LoadCarListings()),
+                      child: const CarListingsScreen(),
+                    ),
+                  ),
+                  GoRoute(
+                    path: 'e-visas',
+                    name: managerEVisasRouteName,
+                    builder: (context, state) => BlocProvider<EVisasBloc>(
+                      create: (_) => sl<EVisasBloc>()..add(const LoadEVisas()),
+                      child: const EVisasScreen(),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: <RouteBase>[
+              GoRoute(
+                path: '/manager/messages',
+                name: managerMessagesRouteName,
+                builder: (context, state) =>
+                    ManagerComingSoonView(title: context.l10n.tabMessages),
+              ),
+            ],
+          ),
+          StatefulShellBranch(
+            routes: <RouteBase>[
+              GoRoute(
+                path: '/manager/more',
+                name: managerMoreRouteName,
+                builder: (context, state) => ManagerComingSoonView(
+                  title: context.l10n.tabMore,
+                  showLogOut: true,
+                ),
+              ),
+            ],
+          ),
+        ],
+      ),
+      GoRoute(
+        path: '/manager/company-request',
+        name: managerCompanyRequestRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! CompanyRequestPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<CompanyRequestBloc>(
+            create: (_) => sl<CompanyRequestBloc>()
+              ..add(LoadCompanyRequest(args.requestId)),
+            child: CompanyRequestScreen(requestId: args.requestId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/agent-account',
+        name: managerAgentAccountRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! AgentAccountPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<AgentAccountReviewBloc>(
+            create: (_) => sl<AgentAccountReviewBloc>()
+              ..add(
+                LoadAgentAccountReview(
+                  args.agentId,
+                  initialDecision: args.initialDecision,
+                ),
+              ),
+            child: AgentAccountReviewScreen(
+              agentId: args.agentId,
+              initialDecision: args.initialDecision,
+            ),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/hotel-review',
+        name: managerHotelReviewRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! HotelReviewPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<HotelListingReviewBloc>(
+            create: (_) => sl<HotelListingReviewBloc>()
+              ..add(
+                LoadHotelListingReview(
+                  args.hotelId,
+                  initialDecision: args.initialDecision,
+                ),
+              ),
+            child: HotelListingReviewScreen(
+              hotelId: args.hotelId,
+              initialDecision: args.initialDecision,
+            ),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/car-review',
+        name: managerCarReviewRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! CarReviewPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<CarListingReviewBloc>(
+            create: (_) => sl<CarListingReviewBloc>()
+              ..add(LoadCarListingReview(args.carId)),
+            child: CarListingReviewScreen(carId: args.carId),
+          );
+        },
+      ),
+      GoRoute(
+        path: '/manager/e-visa-review',
+        name: managerEVisaReviewRouteName,
+        builder: (context, state) {
+          final args = state.extra;
+          if (args is! EVisaReviewPassArgs) {
+            return const _RouteErrorScreen();
+          }
+          return BlocProvider<EVisaReviewBloc>(
+            create: (_) =>
+                sl<EVisaReviewBloc>()..add(LoadEVisaReview(args.applicationId)),
+            child: EVisaReviewScreen(applicationId: args.applicationId),
+          );
+        },
       ),
       GoRoute(
         path: '/main-tab-bar',

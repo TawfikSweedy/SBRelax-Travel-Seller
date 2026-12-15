@@ -27,19 +27,10 @@ class PasswordUpdatedScreen extends StatelessWidget {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: <Widget>[
-                Container(
+                SvgPicture.asset(
+                  AssetPaths.authSuccessCheckIcon,
                   width: 80.w,
                   height: 80.w,
-                  decoration: const BoxDecoration(
-                    color: AppColors.successLight,
-                    shape: BoxShape.circle,
-                  ),
-                  alignment: Alignment.center,
-                  child: SvgPicture.asset(
-                    AssetPaths.authSuccessCheckIcon,
-                    width: 36.w,
-                    height: 36.w,
-                  ),
                 ),
                 SizedBox(height: 24.h),
                 Text(
